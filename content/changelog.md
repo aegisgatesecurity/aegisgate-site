@@ -12,6 +12,12 @@ type: "changelog"
 ## Changelog
 
 
+## v6.1.0 — 2026-12-07 — Distroless Runtime
+
+> **v6.1.0 (patch)** — the shipped runtime base image moves from `debian:bookworm-slim` to `gcr.io/distroless/static-debian12:nonroot`. The binary is CGO_ENABLED=0 static Go and links none of the base image's libraries; the runtime carries no shell, no package manager, and runs as non-root (UID 65532). All 30 open code-scanning alerts (glibc, openssl, libseccomp, PAM, libstdc++, xz advisories) are resolved without a single formal accept; the SBOM delta is verified — zero system-library components in the shipped image.
+
+> **Deployment note:** the in-image HEALTHCHECK is removed (distroless ships no wget). Health probing is owned by the orchestrator: use k8s liveness/readiness probes against the proxy port, or `docker run --health-cmd` from the host. The dashboard remains loopback-only by design (unchanged hardening).
+
 ## v6.0.0 — 2026-11-27 — Product Consolidation, Behavioral Baseline, Adversarial Hardening
 
 > **v6.0.0 (major)** — the AegisGate product family is consolidated into the Platform as a single air-gap-safe product; the withdrawn neural ML layer is fully quarantined behind the `aegisgate_ml` build tag (**breaking**: `AEGISGATE_ML_*` environment variables and ML config fields are removed); a statistical behavioral baseline joins the stack in monitor-only mode. Kali live-fire: evasion suite 5/5, overall 15/17. Validation: 123 packages ×5 + upstream module 60 ×5 green, race- and fuzz-clean.
