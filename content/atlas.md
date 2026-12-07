@@ -95,7 +95,7 @@ ATLAS organizes 66 techniques into 14 tactics. AegisGate provides comprehensive 
 | Technique | Coverage |
 |-----------|----------|
 | Supply Chain Compromise | mTLS, signature verification, MCP/ACP server validation |
-| Exploit Public-Facing Application | Input validation, 820 threat patterns |
+| Exploit Public-Facing Application | Input validation, 626 threat patterns |
 | Phishing (AI-specific) | Prompt injection detection across all pillars |
 
 ### Execution
@@ -182,7 +182,7 @@ ATLAS organizes 66 techniques into 14 tactics. AegisGate provides comprehensive 
 
 | Feature | Community | Developer | Professional | Enterprise |
 |---------|-----------|-----------|-------------|-----------|
-| HTTP threat scanning (820 patterns) | ✅ | ✅ | ✅ | ✅ |
+| HTTP threat scanning (626 patterns) | ✅ | ✅ | ✅ | ✅ |
 | MCP 8 guardrails | ✅ | ✅ | ✅ | ✅ |
 | A2A 8 guardrails | — | ✅ | ✅ | ✅ |
 | ACP protocol security | ✅ | ✅ | ✅ | ✅ |
