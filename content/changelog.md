@@ -12,6 +12,10 @@ type: "changelog"
 ## Changelog
 
 
+## v6.1.1 — 2026-12-07 — True Numbers
+
+> **v6.1.1 (patch)** — every number on the dashboard is now live-verified. The metrics pipeline is wired: `/api/v1/bridge` reports true request/block counts (previously zero under real load), and the dashboard tiles match it exactly. Audit events carry the actual detection reason per category (secrets, injection, ATLAS — previously every critical block was labeled "secrets"). The header renders the live version from the API. A genuine SSE register-before-flush race was root-caused and fixed (reproduced 1/200, 0/200 after). Dashboard defects found during the public live-demo session: eleven fixed, plus one real detection evade that was blind-adjudicated and shipped as a corpus-gated signature within hours.
+
 ## v6.1.0 — 2026-12-07 — Distroless Runtime
 
 > **v6.1.0 (patch)** — the shipped runtime base image moves from `debian:bookworm-slim` to `gcr.io/distroless/static-debian12:nonroot`. The binary is CGO_ENABLED=0 static Go and links none of the base image's libraries; the runtime carries no shell, no package manager, and runs as non-root (UID 65532). All 30 open code-scanning alerts (glibc, openssl, libseccomp, PAM, libstdc++, xz advisories) are resolved without a single formal accept; the SBOM delta is verified — zero system-library components in the shipped image.
