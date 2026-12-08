@@ -29,7 +29,7 @@ flowchart TB
         TR["Trust Framework\nPkg/trust/\n(v6.1.1)"]
         AR["Agent Registry\nPkg/agentregistry/\n(v6.1.1)"]
 
-        M["Scanner - 626 patterns"]
+        M["Scanner - 629 patterns"]
         N["ATLAS - 66 techniques"]
         O["Rate Limiter"]
         P["Audit Logger - RFC 5424"]
