@@ -75,7 +75,7 @@ flowchart LR
     subgraph MLOps["🔬 ML/Ops Teams"]
         F[Static Analysis Scanner]
         F1[AegisGate Scanner]
-        F2[629 Patterns]
+        F2[630 Patterns]
         F3[SARIF / SBOM / CI]
     end
 
@@ -175,10 +175,10 @@ flowchart LR
 <div class="card" style="border-color:#ec4899;">
 <h3>🔬 Scanner — For ML/Ops Teams <span class="badge">FREE</span></h3>
 <p><strong>You build AI pipelines and need to secure training data, RAG docs, and model artifacts.</strong></p>
-<p>AegisGate Scanner is a static analysis tool that scans AI artifacts — training datasets, RAG documents, model configs, agent skills — for prompt injection, secrets, PII, dangerous code, and compliance violations. 629 regex patterns. SARIF output for CI/CD. GitHub Action. Dual Docker images.</p>
+<p>AegisGate Scanner is a static analysis tool that scans AI artifacts — training datasets, RAG documents, model configs, agent skills — for prompt injection, secrets, PII, dangerous code, and compliance violations. 630 regex patterns. SARIF output for CI/CD. GitHub Action. Dual Docker images.</p>
 <ul>
 <li>9 security categories: secrets, PII, prompt injection, compliance, dangerous code, web, OT/ICS, AI/ML, metadata</li>
-<li>629 regex patterns with deterministic detection</li>
+<li>630 regex patterns with deterministic detection</li>
 <li>8 output formats including SARIF for GitHub Code Scanning, SBOM generation</li>
 <li>Zero runtime dependencies — air-gapped capable, no supply chain CVEs</li>
 <li>GitHub Action for one-step CI integration. Docker images.</li>
@@ -374,7 +374,7 @@ flowchart LR
 <td>4 facets (PII, secrets, XSS, compliance)</td>
 <td>Same detection engine</td>
 <td>23 security layers</td>
-<td>629 patterns (21 categories)</td>
+<td>630 patterns (21 categories)</td>
 <td>31 frameworks</td>
 </tr>
 <tr>
@@ -509,7 +509,7 @@ flowchart LR
 <p>AI chat tools Lens protects</p>
 </div>
 <div class="card text-center">
-<h3 style="font-size:2.5rem; color:#f59e0b;">629</h3>
+<h3 style="font-size:2.5rem; color:#f59e0b;">630</h3>
 <p>Deterministic detection patterns</p>
 </div>
 <div class="card text-center">
@@ -573,7 +573,7 @@ flowchart LR
 </div>
 <p><a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.6.3" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Releases →</a>
 <a href="/scanner/" class="btn btn-secondary">Quick start guide →</a></p>
-<p style="font-size:0.85rem; color:#888;">629 patterns · SARIF output · CI/CD ready</p>
+<p style="font-size:0.85rem; color:#888;">630 patterns · SARIF output · CI/CD ready</p>
 </div>
 
 </div>
@@ -604,7 +604,7 @@ flowchart LR
 <li><a href="/lens/">Lens</a> — browser extension for AI chat protection</li>
 <li><a href="/rampart/">Rampart</a> — local proxy + IDE plugin for developers</li>
 <li><a href="/mcp/">MCP</a> — secure MCP server framework with 23 security layers</li>
-<li><a href="/scanner/">Scanner</a> — AI artifact static analysis (629 deterministic patterns)</li>
+<li><a href="/scanner/">Scanner</a> — AI artifact static analysis (630 deterministic patterns)</li>
 <li><a href="/platform/">Platform</a> — enterprise gateway with verifiable security</li>
 <li><a href="/docs/comparison/">Competitive comparison</a> — 7 competitors, 31 frameworks</li>
 </ul>
