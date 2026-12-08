@@ -1,6 +1,6 @@
 ---
 title: "AegisGate Scanner — Antivirus for AI Artifacts"
-description: "Free, open-source static analysis scanner for AI artifacts. 629 regex patterns across 12 security categories. Detects prompt injection, secrets, PII, dangerous code, compliance violations, and OT/ICS exposure in RAG docs, training data, model configs, and agent skills."
+description: "Free, open-source static analysis scanner for AI artifacts. 630 regex patterns across 12 security categories. Detects prompt injection, secrets, PII, dangerous code, compliance violations, and OT/ICS exposure in RAG docs, training data, model configs, and agent skills."
 type: "landing"
 mermaid: true
 ---
@@ -14,7 +14,7 @@ mermaid: true
      AEGISGATE SCANNER — AI ARTIFACT STATIC ANALYSIS
      ============================================================ -->
 
-> **🛡️ AegisGate Scanner v0.6.3 is LIVE** — 629 regex patterns (neural ML withdrawn 2026-11-23), 8 output formats, SARIF, SBOM, GitHub Action, dual Docker images. [View on GitHub](https://github.com/aegisgatesecurity/aegisgate-scanner) (free, open source, Apache 2.0).
+> **🛡️ AegisGate Scanner v0.6.3 is LIVE** — 630 regex patterns (neural ML withdrawn 2026-11-23), 8 output formats, SARIF, SBOM, GitHub Action, dual Docker images. [View on GitHub](https://github.com/aegisgatesecurity/aegisgate-scanner) (free, open source, Apache 2.0).
 
 <div class="alert alert-success alert-center">
 <strong>🛡️ AegisGate Scanner</strong> is a <strong>free, open-source static analysis scanner</strong> for AI artifacts. It detects prompt injection, secrets, PII, dangerous code, compliance violations, and OT/ICS exposure — before they reach production.
@@ -56,7 +56,7 @@ Scanner uses a two-layer deterministic detection pipeline: keyword pre-filter �
 | 🤖 AI/ML Security | 18 | Model poisoning, data exfiltration, membership inference, model inversion, adversarial examples |
 | 📊 Metadata Rules | 21+247 | Explicit + fallback rules for artifact classification (HuggingFace, PyTorch, ONNX, etc.) |
 
-**Total: 629 regex patterns across 12 categories** (ML detection withdrawn 2026-11-23)
+**Total: 630 regex patterns across 12 categories** (ML detection withdrawn 2026-11-23)
 
 ---
 
@@ -180,7 +180,7 @@ docker run --rm -v $(pwd):/data aegisgatesecurity/scanner:lite scan /data/
 - **Baseline suppression** — silence known/accepted findings
 
 ### Detection Engine
-- **Deterministic regex + ATLAS** — 629 patterns, no model required
+- **Deterministic regex + ATLAS** — 630 patterns, no model required
 - **ML detection withdrawn 2026-11-23** — see [/changelog/](/changelog/)
 
 ---
