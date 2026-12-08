@@ -61,7 +61,7 @@ Your browser does not support the video tag.
 </div>
 
 <div style="text-align: center; margin: 1.5rem 0;">
-<p style="color: var(--text-secondary); font-size: 1rem;">Watch Rampart intercept AI traffic from VS Code, detect hardcoded secrets, and protect your coding workflow.</p>
+<p style="color: var(--text-secondary); font-size: 1rem;">Default install, zero config: a developer pastes a customer's email and phone into an AI prompt — Rampart blocks it with a 403 before it leaves the laptop, names the categories (pii, pii_email, pii_phone_intl), and fires an OS notification. Recorded on a default v0.11.3 install.</p>
 </div>
 
 ---
