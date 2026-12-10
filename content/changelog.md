@@ -12,6 +12,15 @@ type: "changelog"
 ## Changelog
 
 
+## v6.2.0 — 2026-12-10 — Post-Quantum Complete + The Cairn-Lineage Adjudicated Bundle
+
+> **v6.2.0 (minor)** — the post-quantum program is complete: hybrid X25519MLKEM768 on TLS 1.3 (the default minimum everywhere), and ML-DSA-65 dual-signing on all six signing surfaces (evidence, licenses, Rampart CA, MCP auth, Lens entitlement, CLI) behind verify-first field-compatibility windows, with the shared `pkg/pqcsign` envelope library. Ships the founder-adjudicated ARTEX/Cairn-lineage IOC bundle as first-class platform data: 341 approved IOCs (15 rejected, 9 deferred), signed, publisher-pinned, with a 90-day time-box on all 204 infrastructure IPs. Full 5x5 gate on the release commit: 5/5 green, main + upstream modules, zero FAIL.
+
+### Also in this release wave
+- **AegisGate Rampart v0.12.0** — 90% per-package coverage hard floor (31 packages, no exemptions), PII blocks by default, PQC TLS 1.3 + ML-DSA-65 MITM CA rotation, detection parity synced to the full platform pattern set.
+- **AegisGate Scanner v0.7.0** — 90% per-package coverage floor (14/14), ML excision (pure-Go build), multilingual injection (R22 `pi_multilingual_directive`), ARTEX IOC candidate pipeline; pattern counts corrected to 630 distinct named / 632 definitions / 573 canonical.
+- **AegisGate MCP v1.9.0** — PQC TLS 1.3 default + ML-DSA-65 request auth (dual-verify/dual-sign with 2027-06-30 classical cutoff), ML excision, 90% per-package coverage floor.
+
 ## AegisGate Lens v0.9.0 — 2026-12-09 — Entitlement Trust Anchor, Post-Quantum ML-DSA
 
 > **Lens v0.9.0 (minor, security)** — Lens for Business entitlement attestation verification is anchored to an embedded frozen keyset (keyId-matched, fail-closed on unknown/mismatch; payload-carried keys are ignored — forged self-asserted attestations are rejected, unanchored attestations degrade gracefully to unentitled). Attestations verify an ML-DSA-65 (FIPS-204) leg via WebCrypto feature-detect (Chrome 155+) with ECDSA P-256 fallback; ML-DSA feature-detect telemetry reports on IOC pulls. Detection behavior and consumer features unchanged; ML remains withdrawn (regex-only).
