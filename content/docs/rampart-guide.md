@@ -20,7 +20,7 @@ weight: 440
 | **Language** | Go (single static binary, zero runtime dependencies) |
 | **Detection latency** | ~5 ms per request |
 | **Throughput** | 235 requests/second |
-| **Test functions** | 1,412 (81.3% coverage) |
+| **Test functions** | 2,014 across 161 test files, 31 packages (95.1% mean coverage) |
 | **AI endpoints intercepted** | 27 |
 | **LLM presets** | 10 |
 | **Crash rate** | 0.0000% |
@@ -1101,4 +1101,4 @@ go build -o rampart ./cmd/rampart
 go test ./... -cover
 ```
 
-With 1,412 test functions and 81.3% coverage, the test suite ensures reliability across all detection layers.
+With 2,014 test functions across 161 test files and 95.1% mean coverage, the test suite ensures reliability across all detection layers.
