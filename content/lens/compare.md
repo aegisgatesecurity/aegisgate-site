@@ -14,12 +14,12 @@ weight: 10
 <!-- If you change any number below, update the repo FIRST, then propagate to all surfaces. -->
 
 <div class="alert alert-info">
-<strong>🛡️ AegisGate Lens v0.6.0</strong> &mdash; <em>canonical facts (source: <a href="https://github.com/aegisgatesecurity/aegisgate-lens">aegisgate-lens repo</a>)</em>
+<strong>🛡️ AegisGate Lens v0.9.0</strong> &mdash; <em>canonical facts (source: <a href="https://github.com/aegisgatesecurity/aegisgate-lens">aegisgate-lens repo</a>)</em>
 
 <ul>
 <li><strong>10 AI providers</strong>: ChatGPT, Claude, Gemini, Copilot, DuckDuckGo, Perplexity, Mistral, Grok, DeepSeek, Meta AI</li>
-<li><strong>Detection facets</strong>: PII (65), secrets (41), XSS (12), compliance (24), OT/ICS (9) — 223 regex patterns. ~~ML adversarial~~ withdrawn 2026-11-23</li>
-<li><strong>492 Node tests</strong> pass; ML perf/stress tests skip (weights withdrawn)</li>
+<li><strong>Detection facets</strong>: PII (77), secrets (70), XSS (12), compliance (96), OT/ICS (9), attack (65) — 329 regex patterns across 6 facets. ~~ML adversarial~~ withdrawn 2026-11-23</li>
+<li><strong>922 Node tests</strong> pass (907 pass, 0 fail; 15 ML perf/stress skip with weights withdrawn)</li>
 <li><s>100% adversarial detection (ML)</s> — ML withdrawn 2026-11-23; <strong>2.31% regex FPR</strong> on 6,500 WildChat prompts (regex, unaffected)</li>
 <li><strong>~0.3ms regex</strong> (p50 0.076ms). ML latency claim — withdrawn 2026-11-23</li>
 <li><strong>100% on-device</strong>, zero network egress by default</li>
@@ -115,7 +115,7 @@ Both products share the same detection corpus (PII, secrets, XSS, compliance, OT
 - **Platform**: Privacy-by-default for detection. Logging is opt-in.
 
 ### Test coverage
-- **Lens**: 492 automated Node tests (ML perf/stress skip with weights withdrawn). Zero external dependencies, zero WASM binaries.
+- **Lens**: 922 automated Node tests (907 pass, 0 fail; 15 ML perf/stress skip with weights withdrawn). Zero external dependencies, zero WASM binaries.
 - **Platform**: 11,654+ tests, 83.1% coverage. Zero external dependencies. All tests in `go test` (Go 1.26+ stdlib).
 
 ### Source code
