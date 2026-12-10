@@ -15,7 +15,7 @@ mermaid: true
      Plain language. No jargon. Install buttons.
      ============================================================ -->
 
-> **🆕 AegisGate Lens v0.8.0 is LIVE** — Now with deterministic regex injection detection. [Install on the Chrome Web Store](https://chromewebstore.google.com/detail/aegisgate-lens/lkioinepjpjfdhiggaomoafnhagfcjip) (free, forever) or [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/aegisgate-lens/).
+> **🆕 AegisGate Lens v0.9.0 — released 2026-12-09.** Security fix: Lens for Business entitlement attestations now verify against an embedded trust keyset (fail-closed — forged, self-asserted attestations are rejected), with post-quantum ML-DSA-65 dual-verification and ECDSA fallback. [Install on the Chrome Web Store](https://chromewebstore.google.com/detail/aegisgate-lens/lkioinepjpjfdhiggaomoafnhagfcjip) (free, forever) or [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/aegisgate-lens/).
 
 <div class="alert alert-info alert-center" style="font-size:0.9rem;">
 <strong>Patent pending</strong> &mdash; detection pipeline technology (US Provisional App. No. 64/153,576).
@@ -86,16 +86,16 @@ flowchart LR
         A[AI Chat Input]
     end
 
-    subgraph Lens["AegisGate Lens v0.8.0"]
+    subgraph Lens["AegisGate Lens v0.9.0"]
         direction TB
         
-        subgraph Facet1["PII Detection (65 patterns)"]
+        subgraph Facet1["PII Detection (77 patterns)"]
             F1[SSN, Email, Phone]
             F1a[Credit Card + Luhn]
             F1b[Passport, Tax ID]
         end
         
-        subgraph Facet2["Secrets Detection (41 patterns)"]
+        subgraph Facet2["Secrets Detection (70 patterns)"]
             F2[AWS, GitHub, OpenAI]
             F2a[Stripe, Slack Tokens]
             F2b[RSA Keys, OAuth]
@@ -107,16 +107,25 @@ flowchart LR
             F3b[Polyglot Payloads]
         end
         
-        subgraph Facet4["Compliance (24 patterns)"]
+        subgraph Facet4["Compliance (96 patterns)"]
             F4[HIPAA, GDPR]
             F4a[PCI-DSS, EU AI Act]
             F4b[OWASP LLM Top 10]
         end
         
-        subgraph Facet5["ML Adversarial — WITHDRAWN 2026-11-23"]
-            F5[CharCNN-BiLSTM (removed)]
-            F5a[Model weights deleted]
-            F5b[Regex-only detection]
+        subgraph Facet5["OT/ICS Protocols (9 patterns)"]
+            F5[Modbus, DNP3, OPC-UA]
+        end
+        
+        subgraph Facet6["Attack Patterns (65 patterns)"]
+            F6[Instruction override, obfuscation]
+            F6a[Exfiltration staging]
+        end
+        
+        subgraph Facet7["ML Adversarial — WITHDRAWN 2026-11-23"]
+            F7[CharCNN-BiLSTM (removed)]
+            F7a[Model weights deleted]
+            F7b[Regex-only detection]
         end
     end
 
@@ -261,38 +270,41 @@ The banner is **non-blocking** — it doesn't prevent you from sending. It just 
 The content below is for developers, security engineers, and anyone who wants to understand how Lens works under the hood.
 
 <details>
-<summary><strong>📖 Canonical facts (v0.8.0)</strong></summary>
+<summary><strong>📖 Canonical facts (v0.9.0)</strong></summary>
 
 Source: [aegisgate-lens repo](https://github.com/aegisgatesecurity/aegisgate-lens)
 
 - **10 AI providers**: ChatGPT, Claude, Gemini, Copilot, DuckDuckGo, Perplexity, Mistral, Grok, DeepSeek, Meta AI
-- **Detection facets**: PII (65), secrets (41), XSS (12), compliance (24), OT/ICS (9) — 223 detection patterns (regex + IOC + Rampart bridge). ~~ML adversarial (Char CNN-BiLSTM)~~ — withdrawn 2026-11-23 (docs/ML-WITHDRAWN.md)
-- **492 Node tests** pass; ML perf/stress tests skip (weights withdrawn)
+- **Detection facets**: 6 regex facets — PII (77), secrets (70), XSS (12), compliance (96), OT/ICS (9), attack (65) — 329 regex patterns. ~~ML adversarial (Char CNN-BiLSTM)~~ — withdrawn 2026-11-23 (docs/ML-WITHDRAWN.md)
+- **922 automated Node tests** (907 pass, 0 fail; 15 ML perf/stress skip with weights withdrawn)
 - ~~100% adversarial detection~~ — ML withdrawn 2026-11-23 (docs/ML-WITHDRAWN.md)
 - **2.31% regex FPR** on 6,500 WildChat prompts (regex, unaffected); ~~81.8% ML benign pass-through~~ (withdrawn)
 - ~~~5ms ML detection~~ — ML withdrawn 2026-11-23
 - **100% on-device**, zero network egress by default
+- **Lens for Business attestations are keyset-anchored** (v0.9.0): verification trusts only an embedded frozen keyset, fail-closed on unknown/mismatched keys — no self-asserted key is ever accepted
 - **12 privacy non-negotiables**, Apache 2.0, zero external dependencies
 - **Free, forever**
 
 </details>
 
 <details>
-<summary><strong>🧠 How the 5-facet detection engine works</strong></summary>
+<summary><strong>🧠 How the 6-facet detection engine works</strong></summary>
 
 Lens injects a content script into the 10 supported AI providers. As you type a prompt, the content script:
 
-1. **Detects** with 4 regex facets (synchronous, ~0.3ms):
-   - **PII**: SSN, email, phone, credit card (Luhn-validated), DOB, address, driver's license, passport, tax ID, bank account, IP address (55 patterns)
-   - **Secrets**: API keys (AWS, GitHub, OpenAI, Stripe, Slack), RSA private keys, OAuth tokens, database credentials (41 patterns)
+1. **Detects** with 6 regex facets (synchronous, ~0.3ms):
+   - **PII**: SSN, email, phone, credit card (Luhn-validated), DOB, address, driver's license, passport, tax ID, bank account, IP address (77 patterns)
+   - **Secrets**: API keys (AWS, GitHub, OpenAI, Stripe, Slack), RSA private keys, OAuth tokens, database credentials (70 patterns)
    - **XSS**: `<script>` tags, event handlers, `javascript:` URLs, SVG-based XSS, DOM clobbering, polyglot payloads (12 patterns)
-   - **Compliance**: 43 patterns including OWASP LLM Top 10, MITRE ATLAS, EU AI Act, NIST CSF, ISO 27001, CCPA, LGPD, PIPEDA, POPIA
+   - **Compliance**: 96 patterns including OWASP LLM Top 10, MITRE ATLAS, EU AI Act, NIST CSF, ISO 27001, CCPA, LGPD, PIPEDA, POPIA
+   - **OT/ICS protocols**: Modbus, DNP3, OPC-UA (9 patterns)
+   - **Attack patterns**: instruction override, obfuscation, exfiltration staging (65 patterns)
 2. ~~**Enriches** with on-device ML (asynchronous, ~5ms)~~ **— ML withdrawn 2026-11-23.** The on-device ML facet (Char CNN-BiLSTM) was removed after its training corpus failed a label audit. Lens runs regex detection only; deterministic detection is unaffected.
 3. **Warns** via a non-blocking banner at the top of the page that explains what was detected, why it matters, and what to do about it (3 options: Cancel, Edit & Resend, Send Anyway).
 4. **Never sends** your prompt to any server — not even opt-in. The only data Lens may send is anonymous, hashed metadata (detection category, no text) when you explicitly opt in to help improve detection.
 5. **Stores nothing** by default. No keystroke logging, no prompt caching, no history.
 
-See the [architecture overview](/lens/architecture/) for details on the 5-facet detection system.
+See the [architecture overview](/lens/architecture/) for details on the 6-facet detection system.
 
 </details>
 
@@ -315,21 +327,22 @@ Lens **never** sends or stores:
 12. ❌ IP addresses (when self-hosted) — only the Gateway server IP if you use the optional opt-in telemetry
 
 If we ever change any of these, the change will be:
-- Documented in [SECURITY.md](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.8.0/docs/SECURITY.md)
+- Documented in [SECURITY.md](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.9.0/docs/SECURITY.md)
 - Disclosed in the release notes
 - Announced via the [Lens GitHub Issues](https://github.com/aegisgatesecurity/aegisgate-lens/issues)
 
 </details>
 
 <details>
-<summary><strong>🧪 What's new in v0.8.0</strong></summary>
+<summary><strong>🧪 What's new in v0.9.0</strong></summary>
 
-- **🔗 Rampart Bridge** — Cross-product signal correlation with AegisGate Rampart. Lens detections can now be correlated with Rampart proxy events for enhanced threat intelligence.
-- **📡 IOC Pull** — Fetches Indicator of Compromise (IOC) updates from Platform or the Cloudflare Worker community endpoint. SHA-256 fingerprints of known threats, air-gap compatible, opt-in only.
-- **🔍 223 detection patterns** — Expanded from 151 to 223 patterns including IOC and Rampart bridge signals.
+- **🔐 Entitlement trust anchor (security fix)** — Lens for Business attestation verification was self-asserted (the verification key traveled inside the signed payload, so anyone could forge an attestation with any key). Verification now anchors to an embedded frozen keyset: payload-carried keys are ignored, unknown/mismatched keyIds fail closed to the unentitled state. Forged attestations are rejected; existing unanchored attestations degrade gracefully.
+- **🧬 Post-quantum ML-DSA-65 dual-verify** — attestations verify an ML-DSA-65 (FIPS-204) leg when the browser's WebCrypto supports it (Chrome 155+), with ECDSA P-256 fallback for older browsers.
+- **📡 PQC telemetry** — ML-DSA feature-detect result reported on IOC pulls (never blocks or fails a pull), feeding the Platform PQ-verify-ratio dashboard.
+- **🔍 329 regex patterns** — PII (77), secrets (70), XSS (12), compliance (96), OT/ICS (9), attack (65). Deterministic, on-device, sub-millisecond.
 - ~~**🧠 ML threat detector**~~ — WITHDRAWN 2026-11-23: the Char CNN-BiLSTM model was removed after a training-corpus label audit failure. See docs/ML-WITHDRAWN.md in the lens repo.
 - **🔍 10 AI providers** — ChatGPT, Claude, Gemini, Copilot, DuckDuckGo, Perplexity, Mistral, Grok, DeepSeek, Meta AI.
-- **📦 4.2MB** — Pure JS, no WASM, strict CSP: `script-src 'self'` only.
+- **📦 ~1.8MB** — Pure JS, no WASM, strict CSP: `script-src 'self'` only (4.2MB → ~1.8MB after ML weights removal).
 
 </details>
 
@@ -338,7 +351,7 @@ If we ever change any of these, the change will be:
 ## Resources
 
 - 📜 **[Privacy Policy](/lens/privacy/)** — the full text of what Lens does and doesn't collect
-- 🏗️ **[Architecture](/lens/architecture/)** — how the 5-facet detection system works
+- 🏗️ **[Architecture](/lens/architecture/)** — how the 6-facet detection system works
 - 🔒 **[Security Model](/lens/security/)** — content security policy, ML withdrawal notice, vulnerability disclosure
 - 📋 **[Changelog](/lens/changelog/)** — what changed in each version
 - ⚖️ **[Lens vs Platform](/lens/compare/)** — when to use Lens alone, when to add Platform

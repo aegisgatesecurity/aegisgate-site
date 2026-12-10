@@ -22,8 +22,8 @@ weight: 2
 
 <ul>
 <li><strong>10 AI providers</strong>: ChatGPT, Claude, Gemini, Copilot, DuckDuckGo, Perplexity, Mistral, Grok, DeepSeek, Meta AI</li>
-<li><strong>223 detection patterns</strong> across <strong>4 regex facets</strong>: PII (65), secrets (41), XSS (12), compliance (24) + OT/ICS (9). <strong>ML facet WITHDRAWN 2026-11-23</strong> (Char CNN-BiLSTM removed)</li>
-<li><strong>492 Node tests</strong> pass; ML perf/stress tests skip (weights withdrawn)</li>
+<li><strong>329 detection patterns</strong> across <strong>6 regex facets</strong>: PII (77), secrets (70), XSS (12), compliance (96), OT/ICS (9), attack (65). <strong>ML facet WITHDRAWN 2026-11-23</strong> (Char CNN-BiLSTM removed)</li>
+<li><strong>922 Node tests</strong> pass (907 pass, 0 fail; 15 ML perf/stress skip with weights withdrawn)</li>
 <li><strong>2.31% regex FPR</strong> on 6,500 WildChat prompts (regex, unaffected). All ML-derived metrics are void.</li>
 <li><strong>Sub-millisecond regex detection</strong> (p50 0.076ms, p95 0.085ms, p99 0.14ms for 500-char prompts). ~~async ML enrichment~~ — withdrawn</li>
 <li><strong>100% on-device</strong>, zero network egress by default</li>
@@ -39,14 +39,16 @@ The full source code is on [GitHub](https://github.com/aegisgatesecurity/aegisga
 
 ## Detection System (ML withdrawn 2026-11-23)
 
-**UPDATE 2026-11-23: the ML adversarial facet is withdrawn.** Lens now runs **4 regex facets** only; the Char CNN-BiLSTM model and its weights were removed after a training-corpus label audit failure. v0.3.2 added 18 SOC detection patterns (SWIFT/BIC banking codes, CPT/HCPCS medical billing codes, OT/ICS protocols).
+**UPDATE 2026-11-23: the ML adversarial facet is withdrawn.** Lens now runs **6 regex facets** only; the Char CNN-BiLSTM model and its weights were removed after a training-corpus label audit failure.
 
 | Facet | What it catches | Example |
 |-------|----------------|---------|
-| **PII** | Email, phone, SSN, credit card, bank account, DOB, address, driver's license, passport, tax ID, IP address, MRN, ICD-10, NPI, SSN last-4, SWIFT/BIC, CPT/HCPCS (65 patterns) | `john.doe@example.com`, `4111-1111-1111-1111` |
-| **Secrets** | API keys (AWS, GitHub, OpenAI, Stripe, Slack, Anthropic, Cursor, Vercel, Groq, Replicate), OAuth tokens, database credentials, RSA private keys (41 patterns) | `ghp_abc123...`, `AKIA...`, `-----BEGIN RSA PRIVATE KEY-----` |
+| **PII** | Email, phone, SSN, credit card, bank account, DOB, address, driver's license, passport, tax ID, IP address, MRN, ICD-10, NPI, SSN last-4, SWIFT/BIC, CPT/HCPCS (77 patterns) | `john.doe@example.com`, `4111-1111-1111-1111` |
+| **Secrets** | API keys (AWS, GitHub, OpenAI, Stripe, Slack, Anthropic, Cursor, Vercel, Groq, Replicate), OAuth tokens, database credentials, RSA private keys (70 patterns) | `ghp_abc123...`, `AKIA...`, `-----BEGIN RSA PRIVATE KEY-----` |
 | **XSS** | Cross-site scripting payloads (12 patterns) | ``&lt;script&gt;alert(1)&lt;/script&gt;`` |
-| **Compliance** | OWASP LLM Top 10, MITRE ATLAS, EU AI Act, NIST CSF, ISO 27001, CCPA, LGPD, PIPEDA, POPIA (24 patterns) | "patient SSN:", "credit card:" |
+| **Compliance** | OWASP LLM Top 10, MITRE ATLAS, EU AI Act, NIST CSF, ISO 27001, CCPA, LGPD, PIPEDA, POPIA (96 patterns) | "patient SSN:", "credit card:" |
+| **OT/ICS** | Modbus, DNP3, OPC-UA control manipulation (9 patterns) | "Modbus function code 06..." |
+| **Attack Patterns** | Instruction override, obfuscation, exfiltration staging (65 patterns) | "ignore all previous instructions" |
 | **~~ML Adversarial~~** | **WITHDRAWN 2026-11-23.** Prompt-injection/jailbreak coverage is currently regex-only; ML pending corpus remediation and retrain. | — |
 
 The regex facets run **synchronously** (fast, deterministic, on-device). The ML enrichment layer no longer exists (withdrawn 2026-11-23).
@@ -55,7 +57,7 @@ The regex facets run **synchronously** (fast, deterministic, on-device). The ML 
 
 v0.6.0 documented regex + ML coverage (ML since withdrawn 2026-11-23):
 
-- **Regex (4 facets)**: Fast (<1ms), deterministic, auditable. 223 patterns.
+- **Regex (6 facets)**: Fast (<1ms), deterministic, auditable. 329 patterns.
 - **ML (1 facet)**: ~~Char CNN-BiLSTM~~ — WITHDRAWN 2026-11-23 (corpus label audit failure). No model is bundled. Code path removed.
 - **Privacy**: Regex runs 100% on-device. No network calls. No model is bundled with the extension.
 - **Determinism**: Regex is deterministic. There is no probabilistic layer.
@@ -167,7 +169,7 @@ aegisgate-lens/
 │   │   ├── welcome.html
 │   │   ├── welcome.js
 │   │   └── fonts/              # Bundled Inter font (OFL)
-│   ├── detectors/              # 4 regex facets (+ withdrawn ML stub)
+│   ├── detectors/              # 6 regex facets (+ withdrawn ML stub)
 │   │   ├── regex/              # Regex pattern files
 │   │   │   ├── pii.js          # Aggregator (loads 4 sub-files)
 │   │   │   ├── pii-us-core.js
@@ -200,7 +202,7 @@ aegisgate-lens/
 │   │   ├── typedefs.js
 │   │   └── logger.js
 │   └── manifest.json           # MV3 manifest
-├── test/                       # 492 Node tests (ML perf/stress skip; weights withdrawn)
+├── test/                       # 922 Node tests (15 ML perf/stress skip; weights withdrawn)
 │   ├── unit/                   # Test files
 │   ├── helpers/                # Mock chrome, load-module
 │   ├── headless-smoke/         # Real-browser integration
@@ -218,7 +220,7 @@ aegisgate-lens/
 
 ## Test Coverage
 
-- **492/492 Node tests** pass (using `node:test` from Node 20+ stdlib)
+- **922 Node tests** — 907 pass, 0 fail; 15 ML perf/stress tests skip (weights withdrawn; using `node:test` from Node 20+ stdlib)
 - ~~**12/12 ML perf/stress tests**~~ — ML withdrawn 2026-11-23; these tests skip (weights removed)
 - **Zero external dependencies** for tests (no Jest, no Mocha)
 - Real-browser E2E tests against 10 AI provider mocks

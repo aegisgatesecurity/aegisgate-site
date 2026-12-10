@@ -19,7 +19,7 @@ mermaid: true
 <div class="project-badges">
     <a href="https://github.com/aegisgatesecurity/aegisgate-platform/releases/tag/v6.1.1" target="_blank" rel="noopener noreferrer"><img src="/img/badges/platform-version.svg?v=6.1.1" alt="Platform Version" width="119" height="20" loading="lazy"></a>
     <a href="https://github.com/aegisgatesecurity/aegisgate-mcp/releases/tag/v1.8.2" target="_blank" rel="noopener noreferrer"><img src="/img/badges/mcp-version.svg?v=1.8.2" alt="MCP Version" width="97" height="20" loading="lazy"></a>
-    <a href="https://github.com/aegisgatesecurity/aegisgate-lens/releases/tag/v0.8.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/lens-version.svg?v=0.8.0" alt="Lens Version" width="119" height="20" loading="lazy"></a>
+    <a href="https://github.com/aegisgatesecurity/aegisgate-lens/releases/tag/v0.9.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/lens-version.svg?v=0.9.0" alt="Lens Version" width="119" height="20" loading="lazy"></a>
     <a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.11.3" target="_blank" rel="noopener noreferrer"><img src="/img/badges/rampart-version.svg?v=0.11.3" alt="Rampart Version" width="119" height="20" loading="lazy"></a>
     <a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.6.3" target="_blank" rel="noopener noreferrer"><img src="/img/badges/scanner-version.svg?v=0.6.3" alt="Scanner Version" width="119" height="20" loading="lazy"></a>
     <a href="https://github.com/aegisgatesecurity/aegisgate-platform" target="_blank" rel="noopener noreferrer"><img src="/img/badges/license.svg" alt="License" width="108" height="20" loading="lazy"></a>
