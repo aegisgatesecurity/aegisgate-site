@@ -13,14 +13,14 @@ type: "landing"
      MCP STANDALONE SERVER FRAMEWORK
      ============================================================ -->
 
-> **🛡️ AegisGate MCP v1.8.2 is LIVE** — 23 security layers, Streamable HTTP transport with SSE streaming, server-initiated notifications, resource subscriptions, resource templates, tool poisoning detection, ML threat detection, zero dependencies. [View on GitHub](https://github.com/aegisgatesecurity/aegisgate-mcp) (free, open source, Apache 2.0).
+> **🛡️ AegisGate MCP v1.9.0 is LIVE** — 23 security layers, Streamable HTTP transport with SSE streaming, server-initiated notifications, resource subscriptions, resource templates, tool poisoning detection, pure-Go (CGO-free) build, zero dependencies. [View on GitHub](https://github.com/aegisgatesecurity/aegisgate-mcp) (free, open source, Apache 2.0).
 
 <div class="alert alert-success alert-center">
 <strong>🛡️ AegisGate MCP</strong> is a <strong>free, open-source MCP server framework</strong> built for security-first AI agent deployments.
 23 layers of defense, zero external dependencies, signed releases.
 <br><br>
 <a href="https://github.com/aegisgatesecurity/aegisgate-mcp" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub →</a>
-<a href="https://github.com/aegisgatesecurity/aegisgate-mcp/releases/tag/v1.8.2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download v1.8.2 →</a>
+<a href="https://github.com/aegisgatesecurity/aegisgate-mcp/releases/tag/v1.9.0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download v1.9.0 →</a>
 </div>
 
 ---
@@ -59,23 +59,20 @@ AegisGate MCP is a standalone MCP server framework that applies **23 security la
 | stdio | `--transport stdio` | Standard MCP stdin/stdout for local clients |
 | HTTP | `--transport http` | Streamable HTTP (MCP 2025-06-18) with `Mcp-Session-Id` session management and SSE streaming |
 
-## What's New in v1.8.2
+## What's New in v1.9.0
 
-- **Pattern Expansion (30→91)** — 61 new regex patterns across prompt injection, PII, secrets, compliance, and OWASP 2025 categories
-- **Tool Code Scanner** — Scans MCP tool definitions for dangerous functions, injection vectors, and suspicious patterns at registration time
-- **Platform Forwarder** — Forwards security events to AegisGate Platform for centralized telemetry and SIEM integration
-- **Evasion Detection (L2.5)** — 15 regex patterns detecting encoding, splitting, obfuscation, and semantic evasion
-- **Elicitation Support** — Server-asks-client across all 3 transports via `elicitation/create`
-- **Per-Tool Rate Limiting** — `MaxCallsPerToolPerSession` with per-tool overrides
-- **SSE Reconnection** — `Last-Event-ID` header with ring buffer replay
-- **643 tests** (611 unit/integration + 32 load/stress), 14 benchmarks, 3 fuzz targets, 92.0% coverage
+- **PQC TLS 1.3 by default** — hybrid X25519MLKEM768 key exchange on every listener; `--tls-min-version` / `MCP_TLS_MIN_VERSION` keeps a 1.2 escape hatch for legacy clients (regression-guarded)
+- **ML-DSA-65 request authentication** — post-quantum dual-verify + dual-sign on the request path (classical-only requests keep verifying until the 2027-06-30 cutoff; pqcEnvelope requests verify strictly, fail-closed); `SignRequestDual` SDK-side dual-signing; vendored `internal/pqcsign` kept drift-free by a committed sha256 sync manifest
+- **ML excision complete** — the withdrawn neural code path is deleted (internal/ml, vendored ONNX Runtime, empty models/); the build is pure Go (CGO_ENABLED=0) and the CGO build mode no longer exists; the live EvasionDetector (L2.5, regex, default-on) moves to `internal/evasion` with `/metrics` counters
+- **90% per-package coverage hard floor** — every package ≥ 90% (root 92.2%, cmd/mcp-server 93.3%, internal/evasion 92.4%, textnorm 92.7%/91.9%); the old first-line-only coverage gate is replaced by a per-package gate cross-checked against `go list ./...`
+- **Elicitation, per-tool rate limiting, SSE replay** — server-asks-client across all 3 transports, `MaxCallsPerToolPerSession` per-tool overrides, `Last-Event-ID` ring-buffer reconnection
 - **Race detector clean** — CI runs `go test -race` on every PR
 
 ## Quick Start
 
 ```bash
 # Download signed binary
-wget https://github.com/aegisgatesecurity/aegisgate-mcp/releases/download/v1.8.2/mcp-server-linux-amd64
+wget https://github.com/aegisgatesecurity/aegisgate-mcp/releases/download/v1.9.0/mcp-server-linux-amd64
 chmod +x mcp-server-linux-amd64
 
 # Run with demo tools
