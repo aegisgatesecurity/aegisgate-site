@@ -147,7 +147,7 @@ We will coordinate disclosure with the reporter. We do not pursue legal action a
 ## See Also
 
 - [Privacy Policy](/lens/privacy/) — what we collect, what we don't
-- [Architecture](/lens/architecture/) — how the 5-facet detection system works
+- [Architecture](/lens/architecture/) — how the 6-facet detection system works
 - [ML Model Card](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.6.0/docs/MODEL-CARD.md) — **withdrawn 2026-11-23**; historical record only, all metrics void
 - [Lens SECURITY.md on GitHub](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.6.0/docs/SECURITY.md)
 

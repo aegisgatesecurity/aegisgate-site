@@ -14,15 +14,15 @@ weight: 4
 <!-- If you change any number below, update the repo FIRST, then propagate to all surfaces. -->
 
 <div class="alert alert-info">
-<strong>🛡️ AegisGate Lens v0.8.0</strong> &mdash; <em>canonical facts (source: <a href="https://github.com/aegisgatesecurity/aegisgate-lens">aegisgate-lens repo</a>)</em>
+<strong>🛡️ AegisGate Lens v0.9.0</strong> &mdash; <em>canonical facts (source: <a href="https://github.com/aegisgatesecurity/aegisgate-lens">aegisgate-lens repo</a>)</em>
 
 <ul>
 <li><strong>10 AI providers</strong>: ChatGPT, Claude, Gemini, Copilot, DuckDuckGo, Perplexity, Mistral, Grok, DeepSeek, Meta AI</li>
-<li><strong>5 detection facets</strong>: PII (55), secrets (41), XSS (12), compliance (62), IOC + Rampart (54), ML adversarial (1 model)</li>
-<li><strong>504 automated tests</strong>: 492/492 Node + 12/12 ML perf/stress</li>
-<li><strong>100% adversarial detection</strong> (10/10 prompt injection patterns caught by ML model)</li>
-<li><strong>100% on-device</strong>, zero network egress by default, ML inference included</li>
+<li><strong>6 regex detection facets</strong>: PII (77), Secrets (70), XSS (12), Compliance (96), OT/ICS (9), Attack (65) — 329 regex patterns. ML is withdrawn (2026-11-23); regex is the only detection layer</li>
+<li><strong>922 automated tests</strong> (907 pass, 0 fail; 15 ML perf/stress skip with weights withdrawn)</li>
+<li><strong>100% on-device</strong>, zero network egress by default</li>
 <li><strong>12 privacy non-negotiables</strong>, Apache 2.0, zero external dependencies, zero WASM binaries</li>
+<li><strong>Lens for Business attestations are keyset-anchored</strong> — verification trusts only an embedded frozen keyset, fail-closed on unknown/mismatched keys; no self-asserted key is ever accepted</li>
 <li><strong>Free, forever</strong></li>
 </ul>
 </div>
@@ -30,9 +30,22 @@ weight: 4
 
 # AegisGate Lens — Changelog
 
-The full source-of-truth changelog is at [github.com/aegisgatesecurity/aegisgate-lens/blob/v0.8.0/CHANGELOG.md](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.8.0/CHANGELOG.md). This page mirrors the recent versions.
+The full source-of-truth changelog is at [github.com/aegisgatesecurity/aegisgate-lens/blob/v0.9.0/CHANGELOG.md](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.9.0/CHANGELOG.md). This page mirrors the recent versions.
 
 ---
+
+## [v0.9.0] - 2026-12-09 - Entitlement Trust Anchor, Post-Quantum ML-DSA, PQC Telemetry
+
+> **v0.9.0** fixes a critical Lens for Business entitlement security flaw and adds post-quantum attestation verification. Consumer features and detection behavior are unchanged; ML remains withdrawn (v0.7.1) — regex is the only detection layer.
+
+### Critical Fix: Entitlement Attestation Trust Anchor
+- Attestation verification was self-asserted (the public key traveled inside the signed payload — anyone could forge an attestation with any key). Verification now anchors to an embedded frozen keyset (`src/entitlement-keyset.js`): keyId-matched, fail-closed on unknown/mismatch; payload-carried keys are ignored. Forged attestations are rejected; existing unanchored attestations degrade gracefully to the unentitled state.
+
+### Post-Quantum: ML-DSA-65 Dual-Sign + WebCrypto Feature-Detect
+- Entitlement attestations now verify an ML-DSA-65 (FIPS-204) leg when the browser supports WebCrypto ML-DSA (Chrome 155+), with ECDSA P-256 fallback for older browsers. Cross-language (Go/JS) canonical-bytes verification proven with shared fixtures.
+
+### Telemetry
+- ML-DSA feature-detect reported on IOC pulls (never blocks or fails a pull), feeding the Platform PQ-verify-ratio dashboard.
 
 ## [v0.8.0] - 2026-11-27 - Platform Correlation, Business Tier, Audit Export
 
@@ -172,8 +185,8 @@ Pre-1.0 versions (0.x.y) may include breaking changes in MINOR versions (per the
 ## See Also
 
 - [GitHub Releases](https://github.com/aegisgatesecurity/aegisgate-lens/releases) — full version history with signed artifacts
-- [SECURITY.md](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.7.0/docs/SECURITY.md) — vulnerability disclosure policy
-- [Architecture](/lens/architecture/) — how the 5-facet detection system works
-- [ML Model Card](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.7.0/docs/MODEL-CARD.md) — ML architecture, evaluation, limitations
+- [SECURITY.md](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.9.0/docs/SECURITY.md) — vulnerability disclosure policy
+- [Architecture](/lens/architecture/) — how the 6-facet detection system works
+- [ML withdrawal](https://github.com/aegisgatesecurity/aegisgate-lens/blob/main/docs/ML-WITHDRAWN.md) — the neural ML layer was withdrawn 2026-11-23; the ML model card is superseded by this notice
 
 Report issues at the [Lens GitHub Issues](https://github.com/aegisgatesecurity/aegisgate-lens/issues).

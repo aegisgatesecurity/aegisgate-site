@@ -12,6 +12,10 @@ type: "changelog"
 ## Changelog
 
 
+## AegisGate Lens v0.9.0 — 2026-12-09 — Entitlement Trust Anchor, Post-Quantum ML-DSA
+
+> **Lens v0.9.0 (minor, security)** — Lens for Business entitlement attestation verification is anchored to an embedded frozen keyset (keyId-matched, fail-closed on unknown/mismatch; payload-carried keys are ignored — forged self-asserted attestations are rejected, unanchored attestations degrade gracefully to unentitled). Attestations verify an ML-DSA-65 (FIPS-204) leg via WebCrypto feature-detect (Chrome 155+) with ECDSA P-256 fallback; ML-DSA feature-detect telemetry reports on IOC pulls. Detection behavior and consumer features unchanged; ML remains withdrawn (regex-only).
+
 ## v6.1.1 — 2026-12-07 — True Numbers
 
 > **v6.1.1 (patch)** — every number on the dashboard is now live-verified. The metrics pipeline is wired: `/api/v1/bridge` reports true request/block counts (previously zero under real load), and the dashboard tiles match it exactly. Audit events carry the actual detection reason per category (secrets, injection, ATLAS — previously every critical block was labeled "secrets"). The header renders the live version from the API. A genuine SSE register-before-flush race was root-caused and fixed (reproduced 1/200, 0/200 after). Dashboard defects found during the public live-demo session: eleven fixed, plus one real detection evade that was blind-adjudicated and shipped as a corpus-gated signature within hours.
