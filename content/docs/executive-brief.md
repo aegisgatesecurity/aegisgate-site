@@ -96,7 +96,7 @@ Free and open-source (Apache 2.0). Community support via [GitHub Discussions](ht
 | False positive rate | WITHDRAWN 2026-11-23 |
 | Evasion resistance | Void (ML withdrawn 2026-11-23) |
 | Binary size | 19.1 MB |
-| Test count | ~11,000 (Platform) + 538 (Lens) + 1,412 (Rampart) |
+| Test count | ~11,000 (Platform) + 538 (Lens) + 2,014 (Rampart) |
 
 ### What's Needed Before Enterprise Procurement
 
