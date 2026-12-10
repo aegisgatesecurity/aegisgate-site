@@ -15,12 +15,12 @@ mermaid: true
      Plain language. "What is this and do I need it?"
      ============================================================ -->
 
-> **⚡ AegisGate Rampart v0.11.3 is LIVE** — Local proxy, IDE plugins for VS Code/Cursor and JetBrains, real-time detection. [Download from GitHub](https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.11.3) (free, open source, Apache 2.0).
+> **⚡ AegisGate Rampart v0.12.0 is LIVE** — Local proxy, IDE plugins for VS Code/Cursor and JetBrains, real-time detection. [Download from GitHub](https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.12.0) (free, open source, Apache 2.0).
 
 <div class="alert alert-success alert-center">
 <strong>⚡ AegisGate Rampart</strong> is <strong>free and open source</strong>. No account required. No cloud calls. All detection happens locally on your machine.
 <br><br>
-<a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.11.3" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Rampart v0.11.3 →</a>
+<a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.12.0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Rampart v0.12.0 →</a>
 <a href="/rampart/#quick-start" class="btn btn-secondary">Quick start guide &rarr;</a>
 </div>
 
@@ -61,7 +61,7 @@ Your browser does not support the video tag.
 </div>
 
 <div style="text-align: center; margin: 1.5rem 0;">
-<p style="color: var(--text-secondary); font-size: 1rem;">Default install, zero config: a developer pastes a customer's email and phone into an AI prompt — Rampart blocks it with a 403 before it leaves the laptop, names the categories (pii, pii_email, pii_phone_intl), and fires an OS notification. Recorded on a default v0.11.3 install.</p>
+<p style="color: var(--text-secondary); font-size: 1rem;">Default install, zero config: a developer pastes a customer's email and phone into an AI prompt — Rampart blocks it with a 403 before it leaves the laptop, names the categories (pii, pii_email, pii_phone_intl), and fires an OS notification. Recorded on a default v0.12.0 install.</p>
 </div>
 
 ---
@@ -87,7 +87,7 @@ flowchart TD
         NV[Neovim / LSP]
     end
 
-    subgraph Rampart["AegisGate Rampart v0.11.3"]
+    subgraph Rampart["AegisGate Rampart v0.12.0"]
         direction TB
         
         subgraph PluginMode["IDE Plugin Mode"]
@@ -242,7 +242,7 @@ chmod +x aegisgate-rampart
 docker run -d \
   -p 8443:8443 \
   -p 9090:9090 \
-  ghcr.io/aegisgatesecurity/aegisgate-rampart:v0.11.3
+  ghcr.io/aegisgatesecurity/aegisgate-rampart:v0.12.0
 ```
 
 ---
@@ -257,8 +257,8 @@ Rampart runs inside your editor as a Language Server (LSP). As you type prompts 
 
 | Editor | Plugin | Status |
 |--------|--------|--------|
-| **VS Code / Cursor** | [aegisgate-rampart-ext](https://github.com/aegisgatesecurity/aegisgate-rampart-ext) | v0.4.0, published (IDE plugins — Rampart core is v0.11.3) |
-| **JetBrains (IntelliJ, PyCharm, etc.)** | [aegisgate-rampart-jetbrains](https://github.com/aegisgatesecurity/aegisgate-rampart-jetbrains) | v0.4.0, published (IDE plugins — Rampart core is v0.11.3) |
+| **VS Code / Cursor** | [aegisgate-rampart-ext](https://github.com/aegisgatesecurity/aegisgate-rampart-ext) | v0.4.0, published (IDE plugins — Rampart core is v0.12.0) |
+| **JetBrains (IntelliJ, PyCharm, etc.)** | [aegisgate-rampart-jetbrains](https://github.com/aegisgatesecurity/aegisgate-rampart-jetbrains) | v0.4.0, published (IDE plugins — Rampart core is v0.12.0) |
 | **Neovim / Emacs / Helix / Sublime** | Rampart-LSP (generic LSP server) | Available via `rampart-lsp` binary |
 
 The LSP server uses JSON-RPC 2.0 over stdio — it works with any editor that supports LSP.
@@ -325,7 +325,7 @@ Your AI tool (Copilot/Cursor/API) → Rampart proxy (localhost:8443) → AI mode
 
 ## Download
 
-### Release Assets (v0.11.3)
+### Release Assets (v0.12.0)
 
 | Platform | Asset | Architecture |
 |----------|-------|-------------|
@@ -336,10 +336,10 @@ Your AI tool (Copilot/Cursor/API) → Rampart proxy (localhost:8443) → AI mode
 | Linux | `aegisgate-rampart-linux-amd64.deb` | Debian/Ubuntu |
 | Linux | `aegisgate-rampart-linux-amd64.rpm` | RHEL/Fedora |
 | Windows | `aegisgate-rampart-windows-amd64.zip` | x86_64 |
-| Docker | `ghcr.io/aegisgatesecurity/aegisgate-rampart:v0.11.3` | Multi-arch (cosign-signed) |
+| Docker | `ghcr.io/aegisgatesecurity/aegisgate-rampart:v0.12.0` | Multi-arch (cosign-signed) |
 
 <p>
-<a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.11.3" target="_blank" rel="noopener noreferrer" class="btn btn-primary">All 13 assets on GitHub →</a>
+<a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.12.0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">All 13 assets on GitHub →</a>
 <a href="https://github.com/aegisgatesecurity/aegisgate-rampart" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source code →</a>
 </p>
 
@@ -451,7 +451,7 @@ Yes. Apache 2.0 license. Free for personal and commercial use. No restrictions, 
 </details>
 
 <details>
-<summary><strong>Canonical facts (v0.11.3)</strong></summary>
+<summary><strong>Canonical facts (v0.12.0)</strong></summary>
 
 Source: [aegisgate-rampart repo](https://github.com/aegisgatesecurity/aegisgate-rampart)
 
@@ -460,7 +460,7 @@ Source: [aegisgate-rampart repo](https://github.com/aegisgatesecurity/aegisgate-
 - **MITM block mode**: Blocks malicious prompts before they reach the AI model
 - **CA key encryption**: Encrypted at rest with passphrase — no plaintext keys on disk
 - **Audit log redaction**: PII and secrets stripped from logs before writing
-- **1,412 test functions**, 81.3% coverage
+- **2,014 test functions** across 161 test files, 31 packages, 95.1% mean coverage
 - **13 release assets**: macOS (Intel + ARM), Linux (deb + rpm), Windows, Docker (multi-arch, signed)
 - **Apache 2.0**, zero external dependencies for core functionality
 
