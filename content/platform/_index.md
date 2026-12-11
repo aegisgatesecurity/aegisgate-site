@@ -13,8 +13,8 @@ mermaid: true
 <!-- Source of truth: https://github.com/aegisgatesecurity/aegisgate-platform -->
 
 <div class="alert alert-success alert-center">
-<strong>🏢 AegisGate Platform v6.0.0</strong> — free and open source (Apache 2.0). Self-hosted, air-gapped, zero data collection. <a href="https://demo.aegisgatesecurity.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-left:12px">🚀 Try the Live Demo</a>
-<a href="https://github.com/aegisgatesecurity/aegisgate-platform/releases/tag/v6.0.0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="margin-left:12px">Download v6.0.0 →</a>
+<strong>🏢 AegisGate Platform v6.2.1</strong> — free and open source (Apache 2.0). Self-hosted, air-gapped, zero data collection. <a href="https://demo.aegisgatesecurity.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-left:12px">🚀 Try the Live Demo</a>
+<a href="https://github.com/aegisgatesecurity/aegisgate-platform/releases/tag/v6.2.1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="margin-left:12px">Download v6.2.1 →</a>
 </div>
 
 ---
@@ -60,7 +60,7 @@ Your browser does not support the video tag.
 
 ## Seven Pillars of AI Security
 
-Platform v6.0.0 protects every AI interaction across seven security pillars:
+Platform v6.2.1 protects every AI interaction across seven security pillars:
 
 <div class="card-grid card-grid-2x2">
 <div class="card">
@@ -109,7 +109,7 @@ Platform v6.0.0 protects every AI interaction across seven security pillars:
 </ul>
 </div>
 <div class="card" style="border-color:#a855f7;">
-<h3>📋 Agent Registry <span class="badge">v6.0.0</span></h3>
+<h3>📋 Agent Registry <span class="badge">SINCE v6.0.0</span></h3>
 <ul>
 <li>6-source agent discovery (RBAC, MCP, A2A, AIBOM, Correlation, Intent Signing)</li>
 <li>5-state lifecycle: provisioned → active → dormant → quarantined → revoked</li>
@@ -125,7 +125,7 @@ Platform v6.0.0 protects every AI interaction across seven security pillars:
 <li>0% false positive rate (deterministic)</li>
 <li>See <a href="/changelog/">changelog</a> for the withdrawal notice</li>
 <div class="card" style="border-color:#22c55e;">
-<h3>📊 Behavioral Baseline <span class="badge">NEW v6.0.0</span></h3>
+<h3>📊 Behavioral Baseline <span class="badge">SINCE v6.0.0</span></h3>
 <ul>
 <li>Per-agent statistical self-baselining (EWMA + z-score)</li>
 <li>Monitor-only; zero labeled-data dependency</li>
@@ -148,7 +148,7 @@ flowchart TD
         C[Applications]
     end
 
-    subgraph Platform["AegisGate Platform v6.0.0"]
+    subgraph Platform["AegisGate Platform v6.2.1"]
         direction TB
         P1["🌐 HTTP API — 820 patterns, PII, Secrets"]
         P2["🔗 MCP — Session auth, 8 guardrails"]
@@ -345,7 +345,7 @@ docker run -d \
   -p 8082:8082 \
   -p 8083:8083 \
   -p 8443:8443 \
-  ghcr.io/aegisgatesecurity/aegisgate-platform:v6.0.0
+  ghcr.io/aegisgatesecurity/aegisgate-platform:v6.2.1
 ```
 
 ### Bare Metal
@@ -422,7 +422,7 @@ For the full technical architecture — six-pillar internals, Trust Framework AP
 
 <p>
 <a href="https://github.com/aegisgatesecurity/aegisgate-platform" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Source code →</a>
-<a href="https://github.com/aegisgatesecurity/aegisgate-platform/releases/tag/v6.0.0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Release notes →</a>
+<a href="https://github.com/aegisgatesecurity/aegisgate-platform/releases/tag/v6.2.1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Release notes →</a>
 <a href="/docs/" class="btn btn-secondary">Documentation →</a>
 <a href="/compliance/" class="btn btn-secondary">Compliance →</a>
 <a href="/tech/" class="btn btn-secondary">Technical architecture →</a>

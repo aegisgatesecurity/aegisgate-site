@@ -17,11 +17,11 @@ mermaid: true
 
 <div class="hero-badges-wrapper">
 <div class="project-badges">
-    <a href="https://github.com/aegisgatesecurity/aegisgate-platform/releases/tag/v6.2.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/platform-version.svg?v=6.2.0" alt="Platform Version" width="119" height="20" loading="lazy"></a>
-    <a href="https://github.com/aegisgatesecurity/aegisgate-mcp/releases/tag/v1.9.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/mcp-version.svg?v=1.9.0" alt="MCP Version" width="97" height="20" loading="lazy"></a>
+    <a href="https://github.com/aegisgatesecurity/aegisgate-platform/releases/tag/v6.2.1" target="_blank" rel="noopener noreferrer"><img src="/img/badges/platform-version.svg?v=6.2.1" alt="Platform Version" width="119" height="20" loading="lazy"></a>
+    <a href="https://github.com/aegisgatesecurity/aegisgate-mcp/releases/tag/v1.10.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/mcp-version.svg?v=1.10.0" alt="MCP Version" width="104" height="20" loading="lazy"></a>
     <a href="https://github.com/aegisgatesecurity/aegisgate-lens/releases/tag/v0.9.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/lens-version.svg?v=0.9.0" alt="Lens Version" width="119" height="20" loading="lazy"></a>
-    <a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.12.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/rampart-version.svg?v=0.12.0" alt="Rampart Version" width="119" height="20" loading="lazy"></a>
-    <a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.7.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/scanner-version.svg?v=0.7.0" alt="Scanner Version" width="119" height="20" loading="lazy"></a>
+    <a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.12.1" target="_blank" rel="noopener noreferrer"><img src="/img/badges/rampart-version.svg?v=0.12.1" alt="Rampart Version" width="119" height="20" loading="lazy"></a>
+    <a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.7.1" target="_blank" rel="noopener noreferrer"><img src="/img/badges/scanner-version.svg?v=0.7.1" alt="Scanner Version" width="119" height="20" loading="lazy"></a>
     <a href="https://github.com/aegisgatesecurity/aegisgate-platform" target="_blank" rel="noopener noreferrer"><img src="/img/badges/license.svg" alt="License" width="108" height="20" loading="lazy"></a>
 </div>
 </div>
@@ -148,7 +148,7 @@ flowchart LR
 <li>Free and open source (Apache 2.0). No account needed. No data collected.</li>
 </ul>
 <p class="card-actions">
-<a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.12.0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Rampart →</a>
+<a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.12.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Rampart →</a>
 <a href="/rampart/" class="btn btn-secondary">Learn more →</a>
 </p>
 </div>
@@ -160,13 +160,14 @@ flowchart LR
 <p>AegisGate MCP is a standalone MCP server framework that applies 23 security layers to every JSON-RPC request — prompt injection detection, tool poisoning prevention, evasion detection, and response scanning. Zero external dependencies. Works with any MCP client.</p>
 <ul>
 <li>23 security layers: regex, ATLAS compliance, evasion, tool poisoning, RBAC, rate limiting, audit logging</li>
+<li>NEW v1.10.0 — the iocguard: MCP guards its own protocol traffic against 350 vendored adversary fingerprints (hexstrike/loop/strix) from the 2,224-indicator founder-adjudicated bundle — monitor-severity telemetry, enforce off by default</li>
 <li>Streamable HTTP, TCP, and stdio transports with SSE streaming and elicitation support</li>
 <li>Zero dependencies — air-gapped deployment, no supply chain CVEs, single Go binary</li>
 <li>Published to MCP Registry: <code>io.github.aegisgatesecurity/aegisgate-mcp</code></li>
 <li>Free and open source (Apache 2.0). No telemetry. No data egress.</li>
 </ul>
 <p class="card-actions">
-<a href="https://github.com/aegisgatesecurity/aegisgate-mcp/releases/tag/v1.9.0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download MCP v1.9.0 →</a>
+<a href="https://github.com/aegisgatesecurity/aegisgate-mcp/releases/tag/v1.10.0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download MCP v1.10.0 →</a>
 <a href="/mcp/" class="btn btn-secondary">Learn more →</a>
 </p>
 </div>
@@ -185,7 +186,7 @@ flowchart LR
 <li>Patent pending — US Provisional App. No. 64/174,824</li>
 </ul>
 <p class="card-actions">
-<a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.7.0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Scanner v0.7.0 →</a>
+<a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.7.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Scanner v0.7.1 →</a>
 <a href="/scanner/" class="btn btn-secondary">Learn more →</a>
 </p>
 </div>
@@ -197,6 +198,7 @@ flowchart LR
 <p>Platform is a self-hosted AI security gateway that sits between your users and any AI service. It scans all AI traffic — HTTP APIs, MCP, agent-to-agent protocols, and AI responses — with 31 compliance frameworks, SIEM/SOAR integration, and a web UI.</p>
 <ul>
 <li>6 attack surfaces: HTTP API, MCP, A2A, ACP, Response, Trust Framework</li>
+<li>Ships the 2,224-indicator founder-adjudicated IOC bundle as first-class platform data (2026-12-11)</li>
 <li>31 compliance frameworks (HIPAA, SOC 2, EU AI Act, FedRAMP, and more)</li>
 <li>SIEM integration (11 platforms), SOAR integration (4 platforms)</li>
 <li>Web UI, multi-tenant, air-gapped deployment, single 19.1MB Go binary</li>
@@ -548,7 +550,7 @@ flowchart LR
 <div class="card text-center" style="border-color:#f59e0b;">
 <h3>⚡ Download Rampart</h3>
 <p>Free local proxy + IDE plugin. macOS, Linux, Windows.</p>
-<p><a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.12.0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Releases →</a></p>
+<p><a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.12.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Releases →</a></p>
 <p style="font-size:0.85rem; color:#888;">VS Code, JetBrains, Neovim, any LSP editor</p>
 </div>
 
@@ -558,9 +560,9 @@ flowchart LR
 <div class="command-box">
 <button class="copy-btn">Copy</button>
 <pre>docker run -d -p 3000:3000 \
-  ghcr.io/aegisgatesecurity/aegisgate-mcp:1.8.0</pre>
+  ghcr.io/aegisgatesecurity/aegisgate-mcp:1.10.0</pre>
 </div>
-<p><a href="https://github.com/aegisgatesecurity/aegisgate-mcp/releases/tag/v1.9.0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Releases →</a></p>
+<p><a href="https://github.com/aegisgatesecurity/aegisgate-mcp/releases/tag/v1.10.0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Releases →</a></p>
 <p style="font-size:0.85rem; color:#888;">Streamable HTTP, TCP, or stdio transport</p>
 </div>
 
@@ -571,7 +573,7 @@ flowchart LR
 <button class="copy-btn">Copy</button>
 <pre>aegisgate-scanner scan ./training-data/</pre>
 </div>
-<p><a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.7.0" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Releases →</a>
+<p><a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.7.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Releases →</a>
 <a href="/scanner/" class="btn btn-secondary">Quick start guide →</a></p>
 <p style="font-size:0.85rem; color:#888;">630 patterns · SARIF output · CI/CD ready</p>
 </div>
