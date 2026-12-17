@@ -54,7 +54,7 @@ flowchart LR
     subgraph Individual["🛡️ Individual Users"]
         A[Browser Extension]
         A1[Lens]
-        A2[10 AI Chat Tools]
+        A2[14 AI Chat Tools]
         A3[Zero Data Collection]
     end
 
@@ -123,7 +123,7 @@ flowchart LR
 <p><strong>You use ChatGPT, Claude, or other AI chat tools.</strong></p>
 <p>Lens is a free browser extension that watches what you type into AI chat sites. If you're about to send your Social Security number, a password, an API key, or a prompt injection attack — it warns you <em>before</em> you click send.</p>
 <ul>
-<li>Works with 10 AI chat tools (ChatGPT, Claude, Gemini, Copilot, and more)</li>
+<li>Works with 14 AI chat tools (ChatGPT, Claude, Gemini, Copilot, NotebookLM, Qwen, Kimi, Doubao, and more)</li>
 <li>Detects PII, passwords, API keys, XSS, compliance risks, and adversarial attacks</li>
 <li>100% on-device — nothing ever leaves your browser</li>
 <li>Free forever. No account needed. No data collected.</li>
