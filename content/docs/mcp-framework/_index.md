@@ -21,7 +21,7 @@ AegisGate MCP is a free, open-source MCP server framework with 23 security layer
 ## Quick Start
 
 ```bash
-git clone https://github.com/aegisgatesecurity/aegisgate-mcp.git
+git clone --branch v1.10.0 https://github.com/aegisgatesecurity/aegisgate-mcp.git
 cd aegisgate-mcp
 go build -o mcp-server ./cmd/mcp-server
 ./mcp-server --demo
