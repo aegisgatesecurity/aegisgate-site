@@ -14,12 +14,12 @@ weight: 10
 <!-- If you change any number below, update the repo FIRST, then propagate to all surfaces. -->
 
 <div class="alert alert-info">
-<strong>🛡️ AegisGate Lens v0.9.0</strong> &mdash; <em>canonical facts (source: <a href="https://github.com/aegisgatesecurity/aegisgate-lens">aegisgate-lens repo</a>)</em>
+<strong>🛡️ AegisGate Lens v0.10.0</strong> &mdash; <em>canonical facts (source: <a href="https://github.com/aegisgatesecurity/aegisgate-lens">aegisgate-lens repo</a>)</em>
 
 <ul>
-<li><strong>10 AI providers</strong>: ChatGPT, Claude, Gemini, Copilot, DuckDuckGo, Perplexity, Mistral, Grok, DeepSeek, Meta AI</li>
-<li><strong>Detection facets</strong>: PII (77), secrets (70), XSS (12), compliance (96), OT/ICS (9), attack (65) — 329 regex patterns across 6 facets. ~~ML adversarial~~ withdrawn 2026-11-23</li>
-<li><strong>922 Node tests</strong> pass (907 pass, 0 fail; 15 ML perf/stress skip with weights withdrawn)</li>
+<li><strong>14 AI providers, 25 host patterns</strong>: ChatGPT, Claude, Gemini, Copilot, DuckDuckGo, Perplexity, Mistral, DeepSeek, Meta AI, Qwen (chat.qwen.ai + Tongyi mainland), Kimi (kimi.com + kimi.moonshot.cn), NotebookLM, Doubao, plus the docs/community surfaces (X in-app Grok deliberately not covered — opt-in planned)</li>
+<li><strong>Detection facets</strong>: PII (77), secrets (70), XSS (12), compliance (101), OT/ICS (9), attack (65) — 334 regex patterns across 6 facets. ~~ML adversarial~~ withdrawn 2026-11-23</li>
+<li><strong>943 unit+e2e tests</strong> pass, 0 fail (15 pre-existing ML-era skips); integration 44/44</li>
 <li><s>100% adversarial detection (ML)</s> — ML withdrawn 2026-11-23; <strong>2.31% regex FPR</strong> on 6,500 WildChat prompts (regex, unaffected)</li>
 <li><strong>~0.3ms regex</strong> (p50 0.076ms). ML latency claim — withdrawn 2026-11-23</li>
 <li><strong>100% on-device</strong>, zero network egress by default</li>
