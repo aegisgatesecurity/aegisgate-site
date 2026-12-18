@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="480" y="42" text-anchor="middle" font-size="22" font-weight="bold" fill="#111">The validation arc: how the census earned its numbers</text>
+  <text x="480" y="66" text-anchor="middle" font-size="13" fill="#555">Five passes over the same frozen corpus; every step below is receipted in the reproducibility table.</text>
+
+  <!-- Step 1 -->
+  <rect x="60" y="110" width="190" height="150" fill="#f4f6f8" stroke="#555" stroke-width="1.5" rx="8"/>
+  <text x="155" y="138" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">1 — The census</text>
+  <text x="155" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#111">1,034</text>
+  <text x="155" y="184" text-anchor="middle" font-size="12" fill="#555">skill-rot findings</text>
+  <text x="155" y="204" text-anchor="middle" font-size="12" fill="#555">(769 Low / 265 Medium)</text>
+  <text x="155" y="232" text-anchor="middle" font-size="11" fill="#555">before validation —</text>
+  <text x="155" y="246" text-anchor="middle" font-size="11" fill="#555">a count is not a truth</text>
+
+  <!-- arrow -->
+  <line x1="255" y1="185" x2="290" y2="185" stroke="#555" stroke-width="2"/>
+  <polygon points="290,179 302,185 290,191" fill="#555"/>
+
+  <!-- Step 2 -->
+  <rect x="302" y="110" width="190" height="150" fill="#fdf1f0" stroke="#c0392b" stroke-width="1.5" rx="8"/>
+  <text x="397" y="138" text-anchor="middle" font-size="14" font-weight="bold" fill="#c0392b">2 — Adjudication</text>
+  <text x="397" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#c0392b">47 / 50</text>
+  <text x="397" y="184" text-anchor="middle" font-size="12" fill="#555">hand-checked against source</text>
+  <text x="397" y="210" text-anchor="middle" font-size="12" font-weight="bold" fill="#c0392b">3 FPs — one root cause:</text>
+  <text x="397" y="226" text-anchor="middle" font-size="11" fill="#555">@scope/pkg@latest pinned,</text>
+  <text x="397" y="240" text-anchor="middle" font-size="11" fill="#555">misread as unpinned</text>
+
+  <!-- arrow -->
+  <line x1="497" y1="185" x2="532" y2="185" stroke="#555" stroke-width="2"/>
+  <polygon points="532,179 544,185 532,191" fill="#555"/>
+
+  <!-- Step 3 -->
+  <rect x="544" y="110" width="190" height="150" fill="#fff8e6" stroke="#b8860b" stroke-width="1.5" rx="8"/>
+  <text x="639" y="138" text-anchor="middle" font-size="14" font-weight="bold" fill="#b8860b">3 — The fix</text>
+  <text x="639" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#111">1 line</text>
+  <text x="639" y="184" text-anchor="middle" font-size="12" fill="#555">Index → LastIndex (pin check)</text>
+  <text x="639" y="208" text-anchor="middle" font-size="11" fill="#555">+ regression test for the exact</text>
+  <text x="639" y="222" text-anchor="middle" font-size="11" fill="#555">FP shape; re-scan of the SAME</text>
+  <text x="639" y="236" text-anchor="middle" font-size="11" fill="#555">frozen corpus</text>
+
+  <!-- arrow -->
+  <line x1="739" y1="185" x2="774" y2="185" stroke="#555" stroke-width="2"/>
+  <polygon points="774,179 786,185 774,191" fill="#555"/>
+
+  <!-- Step 4 -->
+  <rect x="786" y="110" width="190" height="150" fill="#eaf4ea" stroke="#2e7d32" stroke-width="1.5" rx="8"/>
+  <text x="881" y="138" text-anchor="middle" font-size="14" font-weight="bold" fill="#2e7d32">4 — Verified census</text>
+  <text x="881" y="164" text-anchor="middle" font-size="26" font-weight="bold" fill="#2e7d32">965</text>
+  <text x="881" y="184" text-anchor="middle" font-size="12" fill="#555">85 FP-shape findings silenced</text>
+  <text x="881" y="210" text-anchor="middle" font-size="12" font-weight="bold" fill="#2e7d32">fresh random-50: 50/50</text>
+  <text x="881" y="232" text-anchor="middle" font-size="11" fill="#555">new draw, same method,</text>
+  <text x="881" y="246" text-anchor="middle" font-size="11" fill="#555">every check true</text>
+
+  <!-- Zero-drift strip -->
+  <rect x="60" y="300" width="916" height="90" fill="#f4f6f8" stroke="#555" stroke-width="1" rx="8"/>
+  <text x="90" y="332" font-size="15" font-weight="bold" fill="#111">Zero collateral drift — the fix touched exactly one failure shape:</text>
+  <text x="90" y="356" font-size="13" fill="#333">Shipped-pattern control: 74,696 → 74,696 (reproduced to the digit, five passes)   |   MCP class: 16 → 16   |   Every other rule: unchanged</text>
+  <text x="90" y="376" font-size="12" fill="#555">Any drift outside the named FP shape would have been a regression — caught before publication, not after.</text>
+
+  <!-- Bottom takeaway -->
+  <text x="480" y="440" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">"A post that claims 50/50 from a single pass is a claim.</text>
+  <text x="480" y="462" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">A post that shows 47/50 → fix → 50/50 is the receipts culture applied to itself."</text>
+  <text x="480" y="492" text-anchor="middle" font-size="12" fill="#555">AegisGate Scanner · PR #58 · merged 2026-12-18 after the full 17-check CI gauntlet</text>
+</svg>
