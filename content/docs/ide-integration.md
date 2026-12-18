@@ -123,7 +123,7 @@ The extension displays deterministic regex/ATLAS detections from Rampart (ML det
 
 ```bash
 git clone https://github.com/aegisgatesecurity/aegisgate-rampart-jetbrains
-cd aegisgate-rampart-jetbrains
+cd aegisgate-rampart-jetbrains && git checkout 0687a00e7ac9
 ./gradlew buildPlugin
 # Install the .zip from build/distributions/ via:
 # Settings → Plugins → ⚙️ → Install Plugin from Disk

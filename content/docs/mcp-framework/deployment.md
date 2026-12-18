@@ -110,7 +110,7 @@ AegisGate MCP is designed for air-gapped environments. The repository contains e
 
 ```bash
 # On a connected machine
-git clone https://github.com/aegisgatesecurity/aegisgate-mcp.git
+git clone --branch v1.10.0 https://github.com/aegisgatesecurity/aegisgate-mcp.git
 cd aegisgate-mcp
 go build -o mcp-server ./cmd/mcp-server
 

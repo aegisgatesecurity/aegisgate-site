@@ -1093,7 +1093,7 @@ Yes! Rampart is open source and welcomes contributions. See the [contributing gu
 
 ```bash
 # Build from source
-git clone https://github.com/AegisGateSecurity/rampart.git
+git clone --branch v0.12.1 https://github.com/aegisgatesecurity/aegisgate-rampart.git
 cd rampart
 go build -o rampart ./cmd/rampart
 
