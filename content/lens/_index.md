@@ -15,7 +15,7 @@ mermaid: true
      Plain language. No jargon. Install buttons.
      ============================================================ -->
 
-> **🆕 AegisGate Lens v0.9.0 — released 2026-12-09.** Security fix: Lens for Business entitlement attestations now verify against an embedded trust keyset (fail-closed — forged, self-asserted attestations are rejected), with post-quantum ML-DSA-65 dual-verification and ECDSA fallback. [Install on the Chrome Web Store](https://chromewebstore.google.com/detail/aegisgate-lens/lkioinepjpjfdhiggaomoafnhagfcjip) (free, forever) or [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/aegisgate-lens/).
+> **🆕 AegisGate Lens v0.10.0 — released 2026-12-17.** Phase 1 provider coverage: NotebookLM (live-verified selectors), Qwen, Kimi, and Doubao — with mainland hosts (tongyi.aliyun.com, kimi.moonshot.cn) included. **14 providers, 25 host patterns, 334 on-device patterns.** X in-app Grok deferred to a future opt-in release rather than blanket site access. [Install on the Chrome Web Store](https://chromewebstore.google.com/detail/aegisgate-lens/lkioinepjpjfdhiggaomoafnhagfcjip) (free, forever) or [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/aegisgate-lens/).
 
 <div class="alert alert-info alert-center" style="font-size:0.9rem;">
 <strong>Patent pending</strong> &mdash; detection pipeline technology (US Provisional App. No. 64/153,576).
@@ -86,7 +86,7 @@ flowchart LR
         A[AI Chat Input]
     end
 
-    subgraph Lens["AegisGate Lens v0.9.0"]
+    subgraph Lens["AegisGate Lens v0.10.0"]
         direction TB
         
         subgraph Facet1["PII Detection (77 patterns)"]
@@ -270,7 +270,7 @@ The banner is **non-blocking** — it doesn't prevent you from sending. It just 
 The content below is for developers, security engineers, and anyone who wants to understand how Lens works under the hood.
 
 <details>
-<summary><strong>📖 Canonical facts (v0.9.0)</strong></summary>
+<summary><strong>📖 Canonical facts (v0.10.0)</strong></summary>
 
 Source: [aegisgate-lens repo](https://github.com/aegisgatesecurity/aegisgate-lens)
 
@@ -327,22 +327,19 @@ Lens **never** sends or stores:
 12. ❌ IP addresses (when self-hosted) — only the Gateway server IP if you use the optional opt-in telemetry
 
 If we ever change any of these, the change will be:
-- Documented in [SECURITY.md](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.9.0/docs/SECURITY.md)
+- Documented in [SECURITY.md](https://github.com/aegisgatesecurity/aegisgate-lens/blob/v0.10.0/docs/SECURITY.md)
 - Disclosed in the release notes
 - Announced via the [Lens GitHub Issues](https://github.com/aegisgatesecurity/aegisgate-lens/issues)
 
 </details>
 
 <details>
-<summary><strong>🧪 What's new in v0.9.0</strong></summary>
+<summary><strong>🧪 What's new in v0.10.0</strong></summary>
 
-- **🔐 Entitlement trust anchor (security fix)** — Lens for Business attestation verification was self-asserted (the verification key traveled inside the signed payload, so anyone could forge an attestation with any key). Verification now anchors to an embedded frozen keyset: payload-carried keys are ignored, unknown/mismatched keyIds fail closed to the unentitled state. Forged attestations are rejected; existing unanchored attestations degrade gracefully.
-- **🧬 Post-quantum ML-DSA-65 dual-verify** — attestations verify an ML-DSA-65 (FIPS-204) leg when the browser's WebCrypto supports it (Chrome 155+), with ECDSA P-256 fallback for older browsers.
-- **📡 PQC telemetry** — ML-DSA feature-detect result reported on IOC pulls (never blocks or fails a pull), feeding the Platform PQ-verify-ratio dashboard.
-- **🔍 329 regex patterns** — PII (77), secrets (70), XSS (12), compliance (96), OT/ICS (9), attack (65). Deterministic, on-device, sub-millisecond.
-- ~~**🧠 ML threat detector**~~ — WITHDRAWN 2026-11-23: the Char CNN-BiLSTM model was removed after a training-corpus label audit failure. See docs/ML-WITHDRAWN.md in the lens repo.
-- **🔍 10 AI providers** — ChatGPT, Claude, Gemini, Copilot, DuckDuckGo, Perplexity, Mistral, Grok, DeepSeek, Meta AI.
-- **📦 ~1.8MB** — Pure JS, no WASM, strict CSP: `script-src 'self'` only (4.2MB → ~1.8MB after ML weights removal).
+- **🌐 Phase 1 provider coverage** — NotebookLM (`notebooklm.google.com` + post-rebrand host, selectors live-verified via logged-in DevTools), Qwen Chat (`chat.qwen.ai`, live-verified), Kimi (`kimi.com`, live-verified; mainland `kimi.moonshot.cn` corroborated), and Doubao (multi-source-corroborated, in-region confirmation welcome). Mainland Tongyi hosts added. **14 providers, 25 host patterns.**
+- **🔍 334 regex patterns** — PII (77), secrets (70), XSS (12), compliance (101), OT/ICS (9), attack (65). Deterministic, on-device, sub-millisecond. X in-app Grok (`x.com/i/grok`) is deliberately NOT covered in this release — it ships as an opt-in, path-gated permission in a future version rather than blanket site access.
+- **🔐 Entitlement trust anchor (v0.9.0, retained)** — Lens for Business attestation verification anchors to an embedded frozen keyset: payload-carried keys ignored, unknown/mismatched keyIds fail closed. ML-DSA-65 dual-verify with ECDSA fallback; PQC telemetry on IOC pulls.
+- **📦 ~1.8MB** — Pure JS, no WASM, strict CSP: `script-src 'self'` only.
 
 </details>
 
