@@ -4,5 +4,8 @@ ignore_paths:
   - "public/"
   - "resources/"
   - "node_modules/"
+  # cross-posts are verbatim duplicates of canonical content/blog posts —
+  # identical findings counted twice; the canonical copy stays scanned
+  - "cross-posts/"
   - ".aegisgate-baseline.json"
   - ".aegisgate.yml"
