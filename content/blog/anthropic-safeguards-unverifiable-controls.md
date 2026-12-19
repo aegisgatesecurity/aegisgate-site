@@ -2,7 +2,8 @@
 title: "Anthropic Confessed to Silently Degrading Claude. Now They Want Credit for Transparency."
 date: 2026-12-19T13:30:00-06:00
 draft: false
-slug: /blog/anthropic-safeguards-unverifiable-controls/
+author: Josh Colvin
+slug: anthropic-safeguards-unverifiable-controls
 description: "Anthropic's 'Expanding Safeguards for AI Research' is the most substantive capability-safety announcement a frontier lab has shipped — and its material controls are unverifiable by construction. It joins a documented series of vendor trust failures. Here is what enterprises downstream should actually do about it."
 tags: [ai-security, vendor-trust, prompt-injection, detection, agentic-security]
 ---
