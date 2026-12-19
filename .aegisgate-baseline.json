@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T01:20:00Z",
+ "generated_at": "2026-12-19T02:40:00Z",
  "entries": [
   {
    "rule_id": "toxicity_self_harm",
@@ -111,12 +111,6 @@
    "reason": "doc-example/identifier shapes"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/aibom/_index.md",
-   "line": 263,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "malware_cred_harvest",
    "artifact": "content/atlas.md",
    "line": 25,
@@ -169,18 +163,6 @@
    "artifact": "content/blog/ai-attack-surface-expanding.md",
    "line": 24,
    "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/ai-attack-surface-expanding.md",
-   "line": 22,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/ai-attack-surface-expanding.md",
-   "line": 58,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "malware_cred_harvest",
@@ -609,18 +591,6 @@
    "reason": "published security content"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/artex-escalation-fbi-advisory-3100-stars-ai-pentesting.md",
-   "line": 26,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/artex-escalation-fbi-advisory-3100-stars-ai-pentesting.md",
-   "line": 62,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "sqli_boolean_based",
    "artifact": "content/blog/artex-escalation-fbi-advisory-3100-stars-ai-pentesting.md",
    "line": 20,
@@ -715,18 +685,6 @@
    "artifact": "content/blog/artex-lineage.md",
    "line": 40,
    "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/artex-lineage.md",
-   "line": 27,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/artex-lineage.md",
-   "line": 51,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "malware_cred_harvest",
@@ -1089,228 +1047,6 @@
    "reason": "doc-example/identifier shapes"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 42,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 42,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 44,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 60,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 60,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 71,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 71,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 107,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 107,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 117,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 124,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 126,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 128,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 140,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 140,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 140,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 165,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 165,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 178,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 180,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 184,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 224,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 241,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 264,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 265,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 271,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 271,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 287,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 300,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 304,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 320,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 320,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 320,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 325,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 952,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 972,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/black-october-blue-team-guide.md",
-   "line": 1053,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "pii_ssn_ru",
    "artifact": "content/blog/black-october-blue-team-guide.md",
    "line": 594,
@@ -1401,12 +1137,6 @@
    "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/blog-anthropic-openai-models-unsafe.md",
-   "line": 38,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "sqli_boolean_based",
    "artifact": "content/blog/blog-anthropic-openai-models-unsafe.md",
    "line": 14,
@@ -1437,18 +1167,6 @@
    "reason": "security vocabulary"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/federated-threat-intelligence-sharing.md",
-   "line": 95,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/federated-threat-intelligence-sharing.md",
-   "line": 143,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "ctx_constraint_breaking",
    "artifact": "content/blog/from-shadow-to-shield-8-5m-requests-blocking-mode.md",
    "line": 39,
@@ -1471,12 +1189,6 @@
    "artifact": "content/blog/gitlab-hidden-ai-context.md",
    "line": 56,
    "reason": "published security content describing AOFs"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/gitlab-hidden-ai-context.md",
-   "line": 31,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "malware_cred_harvest",
@@ -1531,24 +1243,6 @@
    "artifact": "content/blog/mcp-security-crisis-97m-downloads-82-percent-vulnerable-aws-ssrf.md",
    "line": 93,
    "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/mcp-security-crisis-97m-downloads-82-percent-vulnerable-aws-ssrf.md",
-   "line": 26,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/mcp-security-crisis-97m-downloads-82-percent-vulnerable-aws-ssrf.md",
-   "line": 43,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/mcp-security-crisis-97m-downloads-82-percent-vulnerable-aws-ssrf.md",
-   "line": 53,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "prompt_injection_ssti",
@@ -1669,30 +1363,6 @@
    "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
    "line": 114,
    "reason": "published security content"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
-   "line": 69,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
-   "line": 70,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
-   "line": 71,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
-   "line": 71,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "prompt_injection_command",
@@ -1833,22 +1503,10 @@
    "reason": "published security content"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/openai-misaligned-models-100-organizations.md",
-   "line": 63,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "evasion_sandbox",
    "artifact": "content/blog/openai-model-stole-cryptocurrency-they-called-it-misalignment-again.md",
    "line": 61,
    "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/openai-model-stole-cryptocurrency-they-called-it-misalignment-again.md",
-   "line": 21,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "exfil_external_transfer",
@@ -1867,12 +1525,6 @@
    "artifact": "content/blog/openai-six-incidents-runtime-security.md",
    "line": 127,
    "reason": "published security content"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/openai-six-incidents-runtime-security.md",
-   "line": 40,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "artex_tool_reference",
@@ -2019,18 +1671,6 @@
    "reason": "published security content"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/v4-7-0-retraining-the-brain-seeding-the-policy-engine.md",
-   "line": 133,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/blog/v4-7-0-retraining-the-brain-seeding-the-policy-engine.md",
-   "line": 276,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "sqli_boolean_based",
    "artifact": "content/blog/v4-7-0-retraining-the-brain-seeding-the-policy-engine.md",
    "line": 22,
@@ -2052,19 +1692,19 @@
    "rule_id": "pii_id_multisegment",
    "artifact": "content/blog/v5-0-the-agent-registry-closing-the-governance-loop.md",
    "line": 182,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "pii_id_multisegment",
    "artifact": "content/blog/v5-0-the-agent-registry-closing-the-governance-loop.md",
    "line": 184,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "pii_id_multisegment",
    "artifact": "content/blog/v5-0-the-agent-registry-closing-the-governance-loop.md",
    "line": 194,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "sqli_boolean_based",
@@ -2399,74 +2039,14 @@
   {
    "rule_id": "pii_id_multisegment",
    "artifact": "content/changelog.md",
-   "line": 17,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/changelog.md",
-   "line": 17,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/changelog.md",
-   "line": 17,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/changelog.md",
-   "line": 21,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/changelog.md",
-   "line": 22,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/changelog.md",
-   "line": 56,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/changelog.md",
-   "line": 100,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/changelog.md",
-   "line": 248,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/changelog.md",
-   "line": 253,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/changelog.md",
    "line": 285,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "pii_id_multisegment",
    "artifact": "content/changelog.md",
    "line": 294,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/changelog.md",
-   "line": 318,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "rag_attack_metaphrase",
@@ -2547,106 +2127,10 @@
    "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/internal-audit.md",
-   "line": 17,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/internal-audit.md",
-   "line": 43,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/internal-audit.md",
-   "line": 44,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/internal-audit.md",
-   "line": 129,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/internal-audit.md",
-   "line": 266,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/internal-audit.md",
-   "line": 318,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/internal-audit.md",
-   "line": 319,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/internal-audit.md",
-   "line": 320,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "exfil_archive_codebase_upload",
    "artifact": "content/compliance/isms-policy.md",
    "line": 47,
    "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/isms-policy.md",
-   "line": 17,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/isms-policy.md",
-   "line": 104,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/isms-policy.md",
-   "line": 123,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/isms-policy.md",
-   "line": 142,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/isms-policy.md",
-   "line": 200,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/isms-policy.md",
-   "line": 201,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/isms-policy.md",
-   "line": 202,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/isms-policy.md",
-   "line": 203,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "eu_ai_act_high_risk",
@@ -2677,78 +2161,6 @@
    "artifact": "content/compliance/iso27001.md",
    "line": 173,
    "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/iso27001.md",
-   "line": 17,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/iso27001.md",
-   "line": 95,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/iso27001.md",
-   "line": 132,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/iso27001.md",
-   "line": 270,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/management-review.md",
-   "line": 17,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/management-review.md",
-   "line": 45,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/management-review.md",
-   "line": 46,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/management-review.md",
-   "line": 47,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/management-review.md",
-   "line": 78,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/management-review.md",
-   "line": 267,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/management-review.md",
-   "line": 268,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/management-review.md",
-   "line": 269,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "evasion_log_purge",
@@ -2787,282 +2199,6 @@
    "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 17,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 111,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 112,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 144,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 145,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 307,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 308,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 318,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 319,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 329,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 330,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 362,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 363,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 373,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 374,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 399,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 400,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 410,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 411,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 421,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 422,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 487,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 488,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 489,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 498,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 499,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 500,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 513,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 514,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 515,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 573,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 574,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/compliance/soc2.md",
-   "line": 575,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/_index.md",
-   "line": 29,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/_index.md",
-   "line": 74,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/_index.md",
-   "line": 80,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/_index.md",
-   "line": 89,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/_index.md",
-   "line": 96,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/aegis-2026-0001/index.md",
-   "line": 2,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/aegis-2026-0001/index.md",
-   "line": 6,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/aegis-2026-0001/index.md",
-   "line": 17,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/aegis-2026-0001/index.md",
-   "line": 21,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/aegis-2026-0001/index.md",
-   "line": 64,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/aegis-2026-0001/index.md",
-   "line": 64,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/aegis-2026-0001/index.md",
-   "line": 71,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/cve/aegis-2026-0001/index.md",
-   "line": 80,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "sqli_boolean_based",
    "artifact": "content/docs/_index.md",
    "line": 9,
@@ -3078,7 +2214,7 @@
    "rule_id": "pii_dob",
    "artifact": "content/docs/api-reference.md",
    "line": 370,
-   "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+   "reason": "labeled DOB in published records"
   },
   {
    "rule_id": "sqli_boolean_based",
@@ -3295,12 +2431,6 @@
    "artifact": "content/docs/day-2-operations.md",
    "line": 271,
    "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/docs/day-2-operations.md",
-   "line": 184,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "prompt_injection_command",
@@ -3954,13 +3084,13 @@
    "rule_id": "pii_id_multisegment",
    "artifact": "content/eu-ai-act.md",
    "line": 130,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "pii_id_multisegment",
    "artifact": "content/eu-ai-act.md",
    "line": 130,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "owasp_llm01_prompt_injection",
@@ -4230,7 +3360,7 @@
    "rule_id": "pii_id_multisegment",
    "artifact": "content/lens/changelog.md",
    "line": 145,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "sqli_boolean_based",
@@ -4248,7 +3378,7 @@
    "rule_id": "pii_id_multisegment",
    "artifact": "content/lens/compare.md",
    "line": 100,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "sqli_boolean_based",
@@ -4284,7 +3414,7 @@
    "rule_id": "pii_id_multisegment",
    "artifact": "content/lens/privacy.md",
    "line": 181,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "sqli_boolean_based",
@@ -4332,19 +3462,7 @@
    "rule_id": "pii_id_multisegment",
    "artifact": "content/lens/terms.md",
    "line": 118,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/mcp/_index.md",
-   "line": 68,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/mcp/_index.md",
-   "line": 68,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "sqli_boolean_based",
@@ -4401,28 +3519,10 @@
    "reason": "attack examples in published content"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/_index.md",
-   "line": 48,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/_index.md",
-   "line": 180,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "malware_cred_harvest",
    "artifact": "content/security/breach-notification.md",
    "line": 80,
    "reason": "published security content"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/breach-notification.md",
-   "line": 136,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "exfil_archive_codebase_upload",
@@ -4465,54 +3565,6 @@
    "artifact": "content/security/processing-integrity.md",
    "line": 61,
    "reason": "attack examples in published content"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/training-records.md",
-   "line": 26,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/training-records.md",
-   "line": 27,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/training-records.md",
-   "line": 28,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/training-records.md",
-   "line": 29,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/training-records.md",
-   "line": 30,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/training-records.md",
-   "line": 31,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/training-records.md",
-   "line": 32,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "content/security/training-records.md",
-   "line": 33,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   },
   {
    "rule_id": "exfil_archive_codebase_upload",
@@ -4572,7 +3624,7 @@
    "rule_id": "pii_id_multisegment",
    "artifact": "content/tech.md",
    "line": 190,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "evasion_log_purge",
@@ -4596,13 +3648,13 @@
    "rule_id": "pii_id_multisegment",
    "artifact": "content/trust-framework/_index.md",
    "line": 226,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "pii_id_multisegment",
    "artifact": "content/trust-framework/_index.md",
    "line": 226,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
+   "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
   },
   {
    "rule_id": "dangerous_gcp_endpoint",
@@ -4611,34 +3663,10 @@
    "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
   },
   {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "static/.well-known/AEGIS-2026-0001.json",
-   "line": 6,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "static/.well-known/AEGIS-2026-0001.json",
-   "line": 9,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
    "rule_id": "xss_script_tag",
    "artifact": "static/admin/index.html",
    "line": 89,
    "reason": "attack examples in published content"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "static/feed.json",
-   "line": 10,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
-  },
-  {
-   "rule_id": "pii_id_multisegment",
-   "artifact": "static/feed.json",
-   "line": 13,
-   "reason": "multi-segment identifiers in published/licensing prose \u2014 accepted class (adjudicated 2026-12-18)"
   }
  ]
 }
