@@ -1,6 +1,6 @@
 ---
 title: "Anthropic Confessed to Silently Degrading Claude. Now They Want Credit for Transparency."
-date: 2026-12-19T13:30:00-06:00
+date: 2026-12-19T07:30:00-06:00
 draft: false
 author: Josh Colvin
 slug: anthropic-safeguards-unverifiable-controls
