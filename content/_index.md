@@ -21,7 +21,7 @@ mermaid: true
     <a href="https://github.com/aegisgatesecurity/aegisgate-mcp/releases/tag/v1.10.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/mcp-version.svg?v=1.10.0" alt="MCP Version" width="104" height="20" loading="lazy"></a>
     <a href="https://github.com/aegisgatesecurity/aegisgate-lens/releases/tag/v0.10.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/lens-version.svg?v=0.10.0" alt="Lens Version" width="119" height="20" loading="lazy"></a>
     <a href="https://github.com/aegisgatesecurity/aegisgate-rampart/releases/tag/v0.13.0" target="_blank" rel="noopener noreferrer"><img src="/img/badges/rampart-version.svg?v=0.13.0" alt="Rampart Version" width="119" height="20" loading="lazy"></a>
-    <a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.9.1" target="_blank" rel="noopener noreferrer"><img src="/img/badges/scanner-version.svg?v=0.9.1" alt="Scanner Version" width="119" height="20" loading="lazy"></a>
+    <a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.9.2" target="_blank" rel="noopener noreferrer"><img src="/img/badges/scanner-version.svg?v=0.9.2" alt="Scanner Version" width="119" height="20" loading="lazy"></a>
     <a href="https://github.com/aegisgatesecurity/aegisgate-platform" target="_blank" rel="noopener noreferrer"><img src="/img/badges/license.svg" alt="License" width="108" height="20" loading="lazy"></a>
 </div>
 </div>
@@ -186,7 +186,7 @@ flowchart LR
 <li>Patent pending — US Provisional App. No. 64/174,824</li>
 </ul>
 <p class="card-actions">
-<a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.9.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Scanner v0.7.1 →</a>
+<a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.9.2" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Scanner v0.7.1 →</a>
 <a href="/scanner/" class="btn btn-secondary">Learn more →</a>
 </p>
 </div>
@@ -573,7 +573,7 @@ flowchart LR
 <button class="copy-btn">Copy</button>
 <pre>aegisgate-scanner scan ./training-data/</pre>
 </div>
-<p><a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.9.1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Releases →</a>
+<p><a href="https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.9.2" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Releases →</a>
 <a href="/scanner/" class="btn btn-secondary">Quick start guide →</a></p>
 <p style="font-size:0.85rem; color:#888;">630 patterns · SARIF output · CI/CD ready</p>
 </div>
