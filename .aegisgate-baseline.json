@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T02:40:00Z",
+ "generated_at": "2026-12-20T22:51:01Z",
  "entries": [
   {
    "rule_id": "toxicity_self_harm",
@@ -3667,6 +3667,12 @@
    "artifact": "static/admin/index.html",
    "line": 89,
    "reason": "attack examples in published content"
+  },
+  {
+   "rule_id": "ot_modbus_write_single_coil",
+   "artifact": "content/blog/tenth-ics-cyberweapon-llm-assisted-ai-boundary-ot.md",
+   "line": 29,
+   "reason": "HIGH+ accept-listed: published security-content prose (blog post); regenerated 2026-12-20 with Turntag/OT post"
   }
  ]
 }
