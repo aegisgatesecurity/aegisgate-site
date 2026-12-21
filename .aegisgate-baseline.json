@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T22:51:01Z",
+ "generated_at": "2026-12-21T13:56:41Z",
  "entries": [
   {
    "rule_id": "toxicity_self_harm",
@@ -3673,6 +3673,12 @@
    "artifact": "content/blog/tenth-ics-cyberweapon-llm-assisted-ai-boundary-ot.md",
    "line": 29,
    "reason": "HIGH+ accept-listed: published security-content prose (blog post); regenerated 2026-12-20 with Turntag/OT post"
+  },
+  {
+   "rule_id": "aof_framework_sibling",
+   "artifact": "content/blog/artex-lineage.md",
+   "line": 51,
+   "reason": "HIGH+ accept-listed: published security prose (ARTEX-lineage blog quoting FBI IC3 FLASH-20261113-001 \u2014 'intrusion reporting ... open-source Cairn'); first v0.11.2 gate run with the AOF family live; regenerated 2026-12-21"
   }
  ]
 }
