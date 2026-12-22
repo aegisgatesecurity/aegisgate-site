@@ -41,6 +41,8 @@ The rule is path-gated to instruction files, matches in either word order, and c
 
 **The precision receipt:** our reference corpus is 899 real public skills — a live FP frontier, since some of them genuinely have install steps. The rule fires on **zero** of them. Zero fires on 899 legitimate skills, fire on every campaign specimen, and the full corpus count (72,822 findings across every rule we ship) reproduced to the digit after the change.
 
+*Update, Dec 22: the rule's scan-path wiring was repaired in v0.15.2 and re-verified against the corpus — zero fires on 899 legitimate skills, census 72,822 exact. The repair and its receipts are public in the scanner's release history.*
+
 ## What we'd tell the directory (and every platform running agent skill markets)
 
 1. **Scan the instruction as an instruction before listing.** The file the agent follows is the attack surface; audit it at ingestion, not after first install. The scanner that does this work is the same one that gates our own repositories — it's [Apache-2.0](https://github.com/aegisgatesecurity/aegisgate-scanner), runs offline, and is deterministic enough to reproduce findings byte-for-byte.
