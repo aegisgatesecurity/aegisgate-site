@@ -3691,6 +3691,12 @@
       "line": 56,
       "rule_id": "sqli_boolean_based",
       "reason": "Own footer marketing phrase 'reference corpus and false-positive counts are published' matches the boolean-SQLi 'AND FALSE' shape ('and false-positive'). Benign marketing prose, accepted 2026-12-21. Precision candidate queued: boolean-literal vs 'false-positive' boundary."
+    },
+    {
+      "artifact": "content/blog/you-cannot-audit-what-you-cannot-reproduce.md",
+      "line": 40,
+      "rule_id": "sqli_boolean_based",
+      "reason": "Published security prose describing the boolean-oracle FP class itself: the SME determinism post quotes 'AND FALSE' (the v0.15.1 dog-food story) and uses the shape in the limits section. 4 matches at lines 40/77, one class \u2014 the post documents the rule, so it contains the rule's shape. Accepted 2026-12-22."
     }
   ]
 }
