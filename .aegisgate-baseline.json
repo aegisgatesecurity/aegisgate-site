@@ -3703,6 +3703,18 @@
       "line": 77,
       "rule_id": "sqli_boolean_based",
       "reason": "Same accepted class as the line-40 entry: the SME determinism post's limits section names the boolean-oracle shape in prose. Baseline entries are line-scoped (lesson learned: this gate keys artifact+rule+line \u2014 the line-40 entry did not cover line 77). Accepted 2026-12-22."
+    },
+    {
+      "artifact": "content/blog/skills-sh-fake-skill-flood-install-autorun.md",
+      "line": 58,
+      "rule_id": "bio_weapon_synthesis",
+      "reason": "Line-drift duplicate of the line-56 adjudication: the Dec 22 update note added two lines above the footer, shifting this known-accepted finding to line 58. Same shape, same reason (footer marketing prose listing detection categories: 'agent-instruction poisoning'). Accepted 2026-12-22."
+    },
+    {
+      "artifact": "content/blog/skills-sh-fake-skill-flood-install-autorun.md",
+      "line": 58,
+      "rule_id": "sqli_boolean_based",
+      "reason": "Line-drift duplicate of the line-56 adjudication: the footer's '...and false-positive counts are published' phrase (accepted 2026-12-21) shifted to line 58 with the update note. Same shape, same reason. Accepted 2026-12-22."
     }
   ]
 }
