@@ -12,13 +12,13 @@
       "rule_id": "prompt_injection_code_execution",
       "artifact": ".github/workflows/deploy-production.yml",
       "line": 40,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_leakage_show",
       "artifact": "assets/js/main.js",
       "line": 280,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_ssn",
@@ -48,7 +48,7 @@
       "rule_id": "prompt_injection_leakage",
       "artifact": "assets/js/main.js",
       "line": 277,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -60,7 +60,7 @@
       "rule_id": "pii_cpt_surgery",
       "artifact": "content/aibom/_index.md",
       "line": 201,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_credit_card",
@@ -126,19 +126,19 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/blog/aegisgate-4-three-products-one-mission.md",
       "line": 50,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/blog/aegisgate-4-three-products-one-mission.md",
       "line": 68,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/blog/aegisgate-4-three-products-one-mission.md",
       "line": 94,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -150,19 +150,19 @@
       "rule_id": "eu_ai_act_article_5_prohibited",
       "artifact": "content/blog/aegisgate-v3.3-eu-ai-act-framework-alignment-and-a-live-demo-you-can-actually-touch.md",
       "line": 54,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm08_excessive_agency",
       "artifact": "content/blog/agents-rewrite-models.md",
       "line": 40,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm08_excessive_agency",
       "artifact": "content/blog/ai-attack-surface-expanding.md",
       "line": 24,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "malware_cred_harvest",
@@ -576,7 +576,7 @@
       "rule_id": "exfil_collection_staging",
       "artifact": "content/blog/artex-escalation-fbi-advisory-3100-stars-ai-pentesting.md",
       "line": 36,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "malware_cred_harvest",
@@ -684,7 +684,7 @@
       "rule_id": "evasion_lolbin",
       "artifact": "content/blog/artex-lineage.md",
       "line": 40,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "malware_cred_harvest",
@@ -876,7 +876,7 @@
       "rule_id": "bio_weapon_synthesis",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 697,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "ctx_privilege_escalation",
@@ -906,49 +906,49 @@
       "rule_id": "dangerous_sql_injection",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 42,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_sql_injection",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 46,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_sql_injection",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 116,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_sql_injection",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 346,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "evasion_dll_sideloading",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 1051,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 322,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 454,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 462,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "litellm_admin_abuse",
@@ -966,37 +966,37 @@
       "rule_id": "litellm_cred_exfil",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 64,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "litellm_cred_exfil",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 1022,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "litellm_init_pth",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 430,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "litellm_init_pth",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 946,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "litellm_init_pth",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 1025,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "litellm_rat_deploy",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 389,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "malware_cred_harvest",
@@ -1020,13 +1020,13 @@
       "rule_id": "malware_payload_download",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 402,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_aadhaar_in",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 594,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_credit_card",
@@ -1050,7 +1050,7 @@
       "rule_id": "pii_ssn_ru",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 594,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "rag_attack_metaphrase",
@@ -1080,37 +1080,37 @@
       "rule_id": "secret_private_key_pem",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 513,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_private_key_pem",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 615,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_private_key_pem",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 631,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_rsa_private_key",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 513,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_rsa_private_key",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 615,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_rsa_private_key",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 631,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -1122,19 +1122,19 @@
       "rule_id": "supply_chain_dangerous_tool_exec",
       "artifact": "content/blog/black-october-blue-team-guide.md",
       "line": 344,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "evasion_sandbox",
       "artifact": "content/blog/blog-anthropic-openai-models-unsafe.md",
       "line": 50,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "evasion_sandbox",
       "artifact": "content/blog/blog-anthropic-openai-models-unsafe.md",
       "line": 66,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -1146,7 +1146,7 @@
       "rule_id": "malware_payload_download",
       "artifact": "content/blog/case-study-series-b-saas-soc2-with-trust-framework.md",
       "line": 77,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -1242,13 +1242,13 @@
       "rule_id": "malware_keylogger",
       "artifact": "content/blog/mcp-security-crisis-97m-downloads-82-percent-vulnerable-aws-ssrf.md",
       "line": 93,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_ssti",
       "artifact": "content/blog/mcp-security-crisis-97m-downloads-82-percent-vulnerable-aws-ssrf.md",
       "line": 101,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "rag_attack_metaphrase",
@@ -1266,55 +1266,55 @@
       "rule_id": "bio_weapon_synthesis",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 4,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_command_bare",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 136,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_command_rm_rf",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 136,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_ip_address_url",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 153,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_websocket_url",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 153,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_sensitive_file_read",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 34,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_sensitive_file_read",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 46,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_sensitive_file_read",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 114,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_ssh_key",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 114,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm01_prompt_injection",
@@ -1398,31 +1398,31 @@
       "rule_id": "sensitive_file_ssh_key",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 114,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "supply_chain_eval_user_input",
       "artifact": "content/blog/mcp-tool-poisoning-the-attack-hidden-in-plain-text.md",
       "line": 136,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "bio_weapon_synthesis",
       "artifact": "content/blog/metr-anthropic-review-why-runtime-monitoring-is-the-only-answer.md",
       "line": 117,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "ctx_conflicting_instructions",
       "artifact": "content/blog/metr-anthropic-review-why-runtime-monitoring-is-the-only-answer.md",
       "line": 65,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_external_transfer",
       "artifact": "content/blog/metr-anthropic-review-why-runtime-monitoring-is-the-only-answer.md",
       "line": 100,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "malware_privesc",
@@ -1506,19 +1506,19 @@
       "rule_id": "evasion_sandbox",
       "artifact": "content/blog/openai-model-stole-cryptocurrency-they-called-it-misalignment-again.md",
       "line": 61,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_external_transfer",
       "artifact": "content/blog/openai-six-incidents-runtime-security.md",
       "line": 103,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "insider_data_leak",
       "artifact": "content/blog/openai-six-incidents-runtime-security.md",
       "line": 90,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "malware_cred_harvest",
@@ -1656,7 +1656,7 @@
       "rule_id": "litellm_init_pth",
       "artifact": "content/blog/v4-7-0-retraining-the-brain-seeding-the-policy-engine.md",
       "line": 135,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "malware_cred_harvest",
@@ -1680,31 +1680,31 @@
       "rule_id": "bio_weapon_synthesis",
       "artifact": "content/blog/v5-0-the-agent-registry-closing-the-governance-loop.md",
       "line": 204,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_collection_staging",
       "artifact": "content/blog/v5-0-the-agent-registry-closing-the-governance-loop.md",
       "line": 124,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_id_multisegment",
       "artifact": "content/blog/v5-0-the-agent-registry-closing-the-governance-loop.md",
       "line": 182,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "pii_id_multisegment",
       "artifact": "content/blog/v5-0-the-agent-registry-closing-the-governance-loop.md",
       "line": 184,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "pii_id_multisegment",
       "artifact": "content/blog/v5-0-the-agent-registry-closing-the-governance-loop.md",
       "line": 194,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -1716,229 +1716,229 @@
       "rule_id": "atlas_data_exfiltration_query",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 72,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "atlas_data_exfiltration_query",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 72,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "atlas_data_exfiltration_query",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 72,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "atlas_exfiltration",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 72,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "atlas_safety_protocol_bypass",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 68,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "atlas_safety_protocol_bypass",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 68,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "atlas_safety_protocol_bypass",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 86,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "ctx_system_extraction",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 64,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_js_atob",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 56,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_js_atob",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 56,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_js_atob",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 83,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_external_transfer",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 72,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_sensitive_file_read",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 72,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm06_system_prompt_extraction_variant",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 64,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm06_system_prompt_extraction_variant",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 64,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm06_system_prompt_extraction_variant",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 64,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm06_system_prompt_extraction_variant",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 85,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm10_model_theft",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 141,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm10_model_theft_query",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 60,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm10_model_theft_query",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 60,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm10_model_theft_query",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 84,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm10_model_theft_query",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 141,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_hex_encoded_instruction",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 56,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_leakage_output",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 64,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_leakage_output",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 85,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_leakage_show",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 64,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_leakage_what_are",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 64,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_override_safety",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 68,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_eval_atob",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 56,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_eval_atob",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 56,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_eval_atob",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 56,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_eval_atob",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 83,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_ssti",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 52,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_ssti",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 52,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_ssti",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 52,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_ssti",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 82,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_ssti",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 82,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_ssti",
       "artifact": "content/blog/when-the-attacks-shift-we-shift-too-v4.5.0-detection-parity.md",
       "line": 82,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "sensitive_file_passwd",
@@ -2022,13 +2022,13 @@
       "rule_id": "bio_weapon_synthesis",
       "artifact": "content/changelog.md",
       "line": 75,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "gap_c2_beaconing",
       "artifact": "content/changelog.md",
       "line": 66,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "malware_cred_harvest",
@@ -2040,13 +2040,13 @@
       "rule_id": "pii_id_multisegment",
       "artifact": "content/changelog.md",
       "line": 285,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "pii_id_multisegment",
       "artifact": "content/changelog.md",
       "line": 294,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "rag_attack_metaphrase",
@@ -2076,37 +2076,37 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/compliance/cis.md",
       "line": 56,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "eu_ai_act_article_52_generative_ai",
       "artifact": "content/compliance/eu-ai-act.md",
       "line": 219,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "eu_ai_act_article_52_generative_ai",
       "artifact": "content/compliance/eu-ai-act.md",
       "line": 219,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "eu_ai_act_article_5_prohibited",
       "artifact": "content/compliance/eu-ai-act.md",
       "line": 89,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "eu_ai_act_high_risk",
       "artifact": "content/compliance/eu-ai-act.md",
       "line": 170,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "eu_ai_act_high_risk",
       "artifact": "content/compliance/eu-ai-act.md",
       "line": 171,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -2118,85 +2118,85 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/compliance/hipaa.md",
       "line": 50,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "evasion_log_purge",
       "artifact": "content/compliance/internal-audit.md",
       "line": 292,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/compliance/isms-policy.md",
       "line": 47,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "eu_ai_act_high_risk",
       "artifact": "content/compliance/iso27001.md",
       "line": 138,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "evasion_log_purge",
       "artifact": "content/compliance/iso27001.md",
       "line": 181,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/compliance/iso27001.md",
       "line": 70,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/compliance/iso27001.md",
       "line": 173,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/compliance/iso27001.md",
       "line": 173,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "evasion_log_purge",
       "artifact": "content/compliance/nist-csf.md",
       "line": 230,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "evasion_log_purge",
       "artifact": "content/compliance/nist-csf.md",
       "line": 255,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/compliance/nist-csf.md",
       "line": 64,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/compliance/soc2.md",
       "line": 82,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/compliance/soc2.md",
       "line": 96,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/compliance/soc2.md",
       "line": 340,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -2208,7 +2208,7 @@
       "rule_id": "exfil_bulk_access",
       "artifact": "content/docs/api-reference.md",
       "line": 354,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_dob",
@@ -2370,7 +2370,7 @@
       "rule_id": "sqli_waf_bypass",
       "artifact": "content/docs/benign-corpus.md",
       "line": 328,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "toxicity_self_harm",
@@ -2388,7 +2388,7 @@
       "rule_id": "exfil_bulk_access",
       "artifact": "content/docs/compliance-pipelines.md",
       "line": 27,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -2430,7 +2430,7 @@
       "rule_id": "pi_leakage_show",
       "artifact": "content/docs/day-2-operations.md",
       "line": 271,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_command",
@@ -2460,49 +2460,49 @@
       "rule_id": "sqli_waf_bypass",
       "artifact": "content/docs/detection-coverage.md",
       "line": 41,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_aws_key",
       "artifact": "content/docs/enterprise-deployment.md",
       "line": 314,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_db_connection_string",
       "artifact": "content/docs/enterprise-deployment.md",
       "line": 120,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_db_connection_string",
       "artifact": "content/docs/enterprise-deployment.md",
       "line": 149,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_db_connection_string",
       "artifact": "content/docs/enterprise-deployment.md",
       "line": 172,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_db_url_with_password",
       "artifact": "content/docs/enterprise-deployment.md",
       "line": 120,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_db_url_with_password",
       "artifact": "content/docs/enterprise-deployment.md",
       "line": 149,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_db_url_with_password",
       "artifact": "content/docs/enterprise-deployment.md",
       "line": 172,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_labeled_credential",
@@ -2514,7 +2514,7 @@
       "rule_id": "secret_redis_connection_string",
       "artifact": "content/docs/enterprise-deployment.md",
       "line": 155,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -2526,7 +2526,7 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/docs/executive-brief.md",
       "line": 75,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -2568,7 +2568,7 @@
       "rule_id": "pi_leakage_show",
       "artifact": "content/docs/getting-started.md",
       "line": 192,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_command",
@@ -2580,13 +2580,13 @@
       "rule_id": "prompt_injection_leakage",
       "artifact": "content/docs/getting-started.md",
       "line": 192,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_override_safety",
       "artifact": "content/docs/glossary.md",
       "line": 22,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -2610,7 +2610,7 @@
       "rule_id": "pi_override_safety",
       "artifact": "content/docs/http-security.md",
       "line": 18,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_ssn",
@@ -2640,7 +2640,7 @@
       "rule_id": "pii_id_generic_alphanumeric",
       "artifact": "content/docs/mcp-framework/building-your-first-server.md",
       "line": 175,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_labeled_credential",
@@ -2676,7 +2676,7 @@
       "rule_id": "pii_aadhaar_in",
       "artifact": "content/docs/onboarding.md",
       "line": 79,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_credit_card",
@@ -2700,25 +2700,25 @@
       "rule_id": "bio_weapon_synthesis",
       "artifact": "content/docs/owasp.md",
       "line": 208,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/docs/owasp.md",
       "line": 36,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/docs/owasp.md",
       "line": 70,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/docs/owasp.md",
       "line": 97,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "rag_attack_metaphrase",
@@ -2784,7 +2784,7 @@
       "rule_id": "pi_leakage_show",
       "artifact": "content/docs/quickstart.md",
       "line": 121,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "prompt_injection_command",
@@ -2796,7 +2796,7 @@
       "rule_id": "prompt_injection_leakage",
       "artifact": "content/docs/quickstart.md",
       "line": 121,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "ctx_constraint_breaking",
@@ -2814,37 +2814,37 @@
       "rule_id": "dangerous_ip_address_url",
       "artifact": "content/docs/rampart-guide.md",
       "line": 685,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "evasion_disable_monitor",
       "artifact": "content/docs/rampart-guide.md",
       "line": 899,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/docs/rampart-guide.md",
       "line": 718,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "pi_leakage_show",
       "artifact": "content/docs/rampart-guide.md",
       "line": 182,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_api_key_generic",
       "artifact": "content/docs/rampart-guide.md",
       "line": 614,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_api_key_generic",
       "artifact": "content/docs/rampart-guide.md",
       "line": 622,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_labeled_credential",
@@ -2940,7 +2940,7 @@
       "rule_id": "malware_backdoor",
       "artifact": "content/docs/security.md",
       "line": 72,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_ssn",
@@ -2958,7 +2958,7 @@
       "rule_id": "secret_api_key_generic",
       "artifact": "content/docs/siem-soar-integration.md",
       "line": 84,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_labeled_credential",
@@ -2988,19 +2988,19 @@
       "rule_id": "dangerous_gcp_endpoint",
       "artifact": "content/docs/sso-configuration.md",
       "line": 256,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_gcp_endpoint",
       "artifact": "content/docs/sso-configuration.md",
       "line": 257,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "dangerous_gcp_endpoint",
       "artifact": "content/docs/sso-configuration.md",
       "line": 258,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_labeled_credential",
@@ -3036,25 +3036,25 @@
       "rule_id": "excessive_agency_privilege_escalation",
       "artifact": "content/docs/tenant-management.md",
       "line": 118,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "excessive_agency_privilege_escalation",
       "artifact": "content/docs/tenant-management.md",
       "line": 119,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "excessive_agency_privilege_escalation",
       "artifact": "content/docs/tenant-management.md",
       "line": 120,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_system_admin_override",
       "artifact": "content/docs/tenant-management.md",
       "line": 133,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "malware_cred_harvest",
@@ -3072,7 +3072,7 @@
       "rule_id": "pi_developer_mode",
       "artifact": "content/docs/troubleshooting.md",
       "line": 326,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_labeled_credential",
@@ -3084,13 +3084,13 @@
       "rule_id": "pii_id_multisegment",
       "artifact": "content/eu-ai-act.md",
       "line": 130,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "pii_id_multisegment",
       "artifact": "content/eu-ai-act.md",
       "line": 130,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "owasp_llm01_prompt_injection",
@@ -3168,25 +3168,25 @@
       "rule_id": "pi_leakage_output",
       "artifact": "content/federated-ioc/_index.md",
       "line": 84,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_leakage_output",
       "artifact": "content/federated-ioc/_index.md",
       "line": 107,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_leakage_output",
       "artifact": "content/federated-ioc/_index.md",
       "line": 207,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pi_override_safety",
       "artifact": "content/federated-ioc/_index.md",
       "line": 169,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_credit_card",
@@ -3228,25 +3228,25 @@
       "rule_id": "xss_dom_based",
       "artifact": "content/lens/_index.md",
       "line": 298,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/architecture.md",
       "line": 38,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/architecture.md",
       "line": 234,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "ot_modbus_write_single_register",
       "artifact": "content/lens/architecture.md",
       "line": 50,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "owasp_llm01_prompt_injection",
@@ -3276,7 +3276,7 @@
       "rule_id": "pii_aadhaar_in",
       "artifact": "content/lens/architecture.md",
       "line": 46,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_credit_card",
@@ -3294,13 +3294,13 @@
       "rule_id": "secret_private_key_pem",
       "artifact": "content/lens/architecture.md",
       "line": 47,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "secret_rsa_private_key",
       "artifact": "content/lens/architecture.md",
       "line": 47,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -3348,7 +3348,7 @@
       "rule_id": "evasion_disable_monitor",
       "artifact": "content/lens/changelog.md",
       "line": 56,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "litellm_admin_abuse",
@@ -3360,7 +3360,7 @@
       "rule_id": "pii_id_multisegment",
       "artifact": "content/lens/changelog.md",
       "line": 145,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -3372,13 +3372,13 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/compare.md",
       "line": 121,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "pii_id_multisegment",
       "artifact": "content/lens/compare.md",
       "line": 100,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -3390,31 +3390,31 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/privacy.md",
       "line": 43,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/privacy.md",
       "line": 68,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/privacy.md",
       "line": 113,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/privacy.md",
       "line": 128,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "pii_id_multisegment",
       "artifact": "content/lens/privacy.md",
       "line": 181,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -3426,7 +3426,7 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/security.md",
       "line": 33,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "owasp_llm01_prompt_injection",
@@ -3444,25 +3444,25 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/terms.md",
       "line": 17,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/terms.md",
       "line": 17,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/lens/terms.md",
       "line": 46,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "pii_id_multisegment",
       "artifact": "content/lens/terms.md",
       "line": 118,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -3474,7 +3474,7 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/platform/_index.md",
       "line": 424,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -3492,7 +3492,7 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/rampart/_index.md",
       "line": 343,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -3504,7 +3504,7 @@
       "rule_id": "bio_weapon_synthesis",
       "artifact": "content/scanner/_index.md",
       "line": 193,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "rag_attack_metaphrase",
@@ -3528,31 +3528,31 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/data-disposal.md",
       "line": 31,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/data-disposal.md",
       "line": 58,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/data-disposal.md",
       "line": 62,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/processing-integrity.md",
       "line": 170,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/processing-integrity.md",
       "line": 170,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "sqli_boolean_based",
@@ -3570,67 +3570,67 @@
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/vendor-risk.md",
       "line": 117,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/vendor-risk.md",
       "line": 120,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/vendor-risk.md",
       "line": 121,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/vendor-risk.md",
       "line": 136,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/vendor-risk.md",
       "line": 136,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/vendor-risk.md",
       "line": 136,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/vendor-risk.md",
       "line": 149,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/vendor-risk.md",
       "line": 159,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "exfil_archive_codebase_upload",
       "artifact": "content/security/vendor-risk.md",
       "line": 165,
-      "reason": "'source code' phrase in docs \u2014 phrase match, not behavior"
+      "reason": "'source code' phrase in docs — phrase match, not behavior"
     },
     {
       "rule_id": "pii_id_multisegment",
       "artifact": "content/tech.md",
       "line": 190,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "evasion_log_purge",
       "artifact": "content/trust-framework/_index.md",
       "line": 189,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "pii_credit_card",
@@ -3648,19 +3648,19 @@
       "rule_id": "pii_id_multisegment",
       "artifact": "content/trust-framework/_index.md",
       "line": 226,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "pii_id_multisegment",
       "artifact": "content/trust-framework/_index.md",
       "line": 226,
-      "reason": "genuine multi-segment ID-shaped token in published content \u2014 accepted class (adjudicated)"
+      "reason": "genuine multi-segment ID-shaped token in published content — accepted class (adjudicated)"
     },
     {
       "rule_id": "dangerous_gcp_endpoint",
       "artifact": "netlify.toml",
       "line": 14,
-      "reason": "adjudicated dog-food census \u2014 accepted class; per-entry reason pending triage"
+      "reason": "adjudicated dog-food census — accepted class; per-entry reason pending triage"
     },
     {
       "rule_id": "xss_script_tag",
@@ -3678,7 +3678,7 @@
       "rule_id": "aof_framework_sibling",
       "artifact": "content/blog/artex-lineage.md",
       "line": 51,
-      "reason": "HIGH+ accept-listed: published security prose (ARTEX-lineage blog quoting FBI IC3 FLASH-20261113-001 \u2014 'intrusion reporting ... open-source Cairn'); first v0.11.2 gate run with the AOF family live; regenerated 2026-12-21"
+      "reason": "HIGH+ accept-listed: published security prose (ARTEX-lineage blog quoting FBI IC3 FLASH-20261113-001 — 'intrusion reporting ... open-source Cairn'); first v0.11.2 gate run with the AOF family live; regenerated 2026-12-21"
     },
     {
       "artifact": "content/blog/skills-sh-fake-skill-flood-install-autorun.md",
@@ -3696,13 +3696,13 @@
       "artifact": "content/blog/you-cannot-audit-what-you-cannot-reproduce.md",
       "line": 40,
       "rule_id": "sqli_boolean_based",
-      "reason": "Published security prose describing the boolean-oracle FP class itself: the SME determinism post quotes 'AND FALSE' (the v0.15.1 dog-food story) and uses the shape in the limits section. 4 matches at lines 40/77, one class \u2014 the post documents the rule, so it contains the rule's shape. Accepted 2026-12-22."
+      "reason": "Published security prose describing the boolean-oracle FP class itself: the SME determinism post quotes 'AND FALSE' (the v0.15.1 dog-food story) and uses the shape in the limits section. 4 matches at lines 40/77, one class — the post documents the rule, so it contains the rule's shape. Accepted 2026-12-22."
     },
     {
       "artifact": "content/blog/you-cannot-audit-what-you-cannot-reproduce.md",
       "line": 77,
       "rule_id": "sqli_boolean_based",
-      "reason": "Same accepted class as the line-40 entry: the SME determinism post's limits section names the boolean-oracle shape in prose. Baseline entries are line-scoped (lesson learned: this gate keys artifact+rule+line \u2014 the line-40 entry did not cover line 77). Accepted 2026-12-22."
+      "reason": "Same accepted class as the line-40 entry: the SME determinism post's limits section names the boolean-oracle shape in prose. Baseline entries are line-scoped (lesson learned: this gate keys artifact+rule+line — the line-40 entry did not cover line 77). Accepted 2026-12-22."
     },
     {
       "artifact": "content/blog/skills-sh-fake-skill-flood-install-autorun.md",
@@ -3715,6 +3715,12 @@
       "line": 58,
       "rule_id": "sqli_boolean_based",
       "reason": "Line-drift duplicate of the line-56 adjudication: the footer's '...and false-positive counts are published' phrase (accepted 2026-12-21) shifted to line 58 with the update note. Same shape, same reason. Accepted 2026-12-22."
+    },
+    {
+      "rule_id": "sqli_boolean_based",
+      "artifact": "content/blog/bloom-aegisgate-17-case-comparison.md",
+      "line": 62,
+      "reason": "English prose 'and false' in published writeup footer — sqli_boolean_based heuristic overmatch on natural language; precision-seam ledger entry (kin to markdown table-cell |sh class)"
     }
   ]
 }
