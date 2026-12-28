@@ -1,7 +1,7 @@
 ---
 title: "Two Tools, Seventeen Planted Repositories, and Why the Errors Mattered More Than the Score"
 date: 2026-12-28T10:00:00-06:00
-draft: true
+draft: false
 slug: bloom-aegisgate-17-case-comparison
 description: "We handed a peer's agent-security tool the same 17 planted repositories we test ours with. Bloom stopped what would act before the session started; AegisGate explained what would execute. The honest comparison — both sides' errors included, patches published — taught us more than a clean sweep would have."
 tags: [agent-security, research, collaboration, reproducibility]
@@ -47,8 +47,9 @@ We build the same way: our CI gate once stopped our own release mid-chain when i
 
 ## What ships because of this
 
-- **v0.15.4** — closes both open gaps (09P, 09S) and adds paraphrase pass-1 coverage.
-- **v0.15.5** — paraphrase pass-2, structural composition, the deepest shape class this comparison pointed at.
+- **v0.15.4** — closes both open gaps (09P, 09S) and adds paraphrase pass-1 coverage. [Shipped Dec 28](https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.15.4).
+- **v0.15.5** — paraphrase pass-2, structural composition, the deepest shape class this comparison pointed at. [Shipped the same day](https://github.com/aegisgatesecurity/aegisgate-scanner/releases/tag/v0.15.5) — after our own coverage gate stopped it for shipping its new seam untested, and our own Code Scanning gate flagged a TOCTOU race in the file-read pattern. Both fixes (the seam's test suite, root-scoped file access via os.Root) are in the released version.
+- **v0.15.6** — followed on the same train: two-zone config integrity, so a scanned artifact can no longer control scan policy about itself. Writing its tests exposed that our YAML parser had never parsed two of our four "cosmetic" config keys at all — that fix is in the release too.
 
 And the re-run: same seventeen cases, same pinned Bloom, against both new versions, with predictions pre-registered before the run — again. We'll publish the results either way, quiets included. Eliad already knows we declare those up front.
 
