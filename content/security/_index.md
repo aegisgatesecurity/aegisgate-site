@@ -135,15 +135,15 @@ AegisGate Security, LLC considers research conducted under this policy to be **a
 
 ---
 
-## Bounty Program
+## Researcher Recognition
 
-AegisGate Security, LLC does not currently operate a paid bug bounty program. However, we are committed to:
+AegisGate Security, LLC does not currently operate a paid bug bounty program. What we offer researchers instead costs nothing we don't already have:
 
-- **Public credit** in our security advisories and CVE disclosures
-- **Swag** (AegisGate-branded merchandise) for confirmed vulnerabilities
-- **Early access** to new features for researchers who find significant vulnerabilities
+- **Public credit** in our security advisories and CVE disclosures — and in the repository itself: your handle ships in the regression test that pins your finding, in every release after it
+- **The Security Receipt** — a printed, signed record of your confirmed finding (advisory ID, CVE, affected endpoints, fixed version, your name as reporter), mailed to you on request
+- **Evaluator-cohort eligibility** — researchers whose reports meet the bar are invited to our platform evaluation program
 
-If you are interested in a paid bounty program, please contact security@aegisgatesecurity.io. We are exploring options for a formal program.
+If we ever launch a formal bounty program, its terms will be published here first. We don't put promises on this page that cost us surprises later.
 
 ---
 
