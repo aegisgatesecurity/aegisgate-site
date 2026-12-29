@@ -86,48 +86,6 @@
         <p>Loading Sveltia CMS...</p>
     </div>
 
-    <script>
-        // ============================================
-        // Error reporter — shows errors visibly on page
-        // ============================================
-        window.__sveltiaErrors = [];
-        function reportError(title, message, details) {
-            var errEl = document.getElementById('sveltia-error');
-            var msgEl = document.getElementById('sveltia-error-message');
-            var detEl = document.getElementById('sveltia-error-details');
-            if (errEl && msgEl && detEl) {
-                errEl.classList.add('show');
-                msgEl.textContent = ' ' + (message || '');
-                detEl.textContent = details || '';
-            }
-            window.__sveltiaErrors.push({title: title, message: message, details: details});
-            console.error('[Sveltia Debug]', title, message, details || '');
-        }
-        window.addEventListener('error', function(event) {
-            reportError(
-                'JavaScript error',
-                event.message,
-                'File: ' + (event.filename || 'unknown') + '\n' +
-                'Line: ' + (event.lineno || '?') + ':' + (event.colno || '?') + '\n' +
-                'Error: ' + (event.error ? event.error.stack : 'unknown')
-            );
-        });
-        window.addEventListener('unhandledrejection', function(event) {
-            reportError(
-                'Unhandled promise rejection',
-                String(event.reason),
-                event.reason && event.reason.stack ? event.reason.stack : ''
-            );
-        });
-        document.addEventListener('securitypolicyviolation', function(event) {
-            reportError(
-                'Content Security Policy violation',
-                'A CSP rule blocked a resource from loading.',
-                'Blocked URI: ' + event.blockedURI + '\n' +
-                'Violated directive: ' + event.violatedDirective
-            );
-        });
-    </script>
 
     <!--
         Sveltia CMS — A modern, actively-maintained fork of Decap CMS (formerly Netlify CMS).
@@ -147,32 +105,6 @@
         this page, Sveltia will prompt for a Personal Access Token (PAT).
         See config.yml for instructions on how to generate one.
     -->
-    <script>
-        // Load Sveltia as a classic script (not ES module).
-        // Sveltia will self-execute and mount the UI to the DOM.
-        var script = document.createElement('script');
-        script.src = 'https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js';
-        script.onload = function() {
-            // Sveltia has loaded. It should auto-initialize.
-            // The "Loading..." spinner will be replaced by the Sveltia UI.
-            // If we see this message in the error reporter, it means
-            // Sveltia's auto-init is working.
-            console.log('[Sveltia] Script loaded successfully');
-        };
-        script.onerror = function() {
-            reportError(
-                'Sveltia script failed to load',
-                'The Sveltia CMS script could not be loaded from unpkg.com.',
-                'URL: https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js\n\n' +
-                'Common causes:\n' +
-                '1. CSP blocking unpkg.com (check netlify.toml)\n' +
-                '2. Network error (check internet connection)\n' +
-                '3. unpkg.com is down (check https://status.unpkg.com)'
-            );
-            var loader = document.getElementById('sveltia-loader');
-            if (loader) loader.style.display = 'none';
-        };
-        document.head.appendChild(script);
-    </script>
+    <script src="/admin/loader.js"></script>
 </body>
 </html>

@@ -10,8 +10,11 @@
 [[headers]]
   for = "/*"
   [headers.values]
-    # Content Security Policy
-    Content-Security-Policy = "default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; video-src 'self'; connect-src 'self' https://api.github.com https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+    # Content Security Policy (2026-12-29: fonts.googleapis.com removed from
+    # style-src and fonts.gstatic.com from font-src — fonts are self-hosted at
+    # /fonts/ per the Ryvx finding #4 fix; the duplicate meta CSP in baseof.html
+    # was removed the same day, so THIS header is the single policy.)
+    Content-Security-Policy = "default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; video-src 'self'; connect-src 'self' https://api.github.com https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
     
     # HSTS - 1 year with subdomains
     Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
