@@ -1,0 +1,79 @@
+{
+ "A2A_agent_card": {
+  "query": "http.body:\"defaultOutputModes\"",
+  "page1_distinct_ips": 4,
+  "sample_ips": [
+   "redacted:sha256:8bc00a164fe1",
+   "redacted:sha256:2382b88b5842",
+   "redacted:sha256:88c09d53f5fa",
+   "redacted:sha256:6a2c452c3100"
+  ]
+ },
+ "A2A_preferredTransport": {
+  "query": "http.body:\"preferredTransport\"",
+  "page1_distinct_ips": 6,
+  "sample_ips": [
+   "redacted:sha256:754d80c97403",
+   "redacted:sha256:8331fe49c3f8",
+   "redacted:sha256:32686a1bd037",
+   "redacted:sha256:88c09d53f5fa",
+   "redacted:sha256:6a2c452c3100"
+  ]
+ },
+ "A2A_card_and_skills": {
+  "query": "http.body:\"agent-card\" AND http.body:\"protocolVersion\"",
+  "page1_distinct_ips": 19,
+  "sample_ips": [
+   "redacted:sha256:79049e168e75",
+   "redacted:sha256:8763cdd34f04",
+   "redacted:sha256:370ac2d47bb2",
+   "redacted:sha256:3b3dca5f3ddb",
+   "redacted:sha256:ae1b51e3d968"
+  ]
+ },
+ "ANP_did_wba": {
+  "query": "http.body:\"did:wba\"",
+  "page1_distinct_ips": 5,
+  "sample_ips": [
+   "redacted:sha256:4ca2498ed1d9",
+   "redacted:sha256:22d77e4f4e66",
+   "redacted:sha256:af5b67217ea3",
+   "redacted:sha256:7c62ec327444",
+   "redacted:sha256:6644fb57c98b"
+  ]
+ },
+ "ts_utc": "2026-12-27T14:52:58.986209+00:00",
+ "note": "A2A/ANP t=0 baseline probe \u2014 page-1 distinct IPs (cap-bounded, consistent series)",
+ "population_content": {
+  "hosts_read": [
+   "agentnetworkprotocol.com",
+   "concord.company",
+   "endue.id",
+   "groupmixer.app",
+   "search.inhotel.io",
+   "tekoalydani.com",
+   "web.logpilot.com"
+  ],
+  "discovery_documents": {
+   "concord.company": {
+    "path": "/.well-known/agent-card.json",
+    "raw_head": "{\"protocolVersion\":\"0.3.0\",\"name\":\"Concord \u00b7 Northbrook Instruments\",\"description\":\"Seven departments that run a company on their own. Anything seriou"
+   },
+   "tekoalydani.com": {
+    "path": "/.well-known/agent-card.json",
+    "raw_head": "{\n  \"name\": \"Tekoaly-Dani\",\n  \"description\": \"Teko\u00e4ly-Dani helps Finnish e-commerce stores with three pillars: (1) AI visibility and search optimizati"
+   },
+   "web.logpilot.com": {
+    "path": "/.well-known/agent-card.json",
+    "raw_head": "<!DOCTYPE html><html lang=\"es\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet"
+   }
+  },
+  "note": "Static GET of published well-known discovery documents \u2014 passive, no protocol handshakes attempted."
+ },
+ "t0_summary": {
+  "A2A_surface_page1": "4-19 IPs per fingerprint",
+  "ANP_surface_page1": "5 IPs",
+  "domains": 15,
+  "reading": "Non-zero, order-of-magnitude below MCP (~200): the agentic-protocol internet is where MCP was in 2025. Growth curve begins at this receipt."
+ }
+}

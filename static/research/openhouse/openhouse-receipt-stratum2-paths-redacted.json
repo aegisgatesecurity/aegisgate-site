@@ -1,0 +1,613 @@
+{
+ "date": "2026-12-30",
+ "pass": "path refinement over root-mismatch hosts",
+ "hosts": 36,
+ "paths_probed": 72,
+ "recovered_handshakes": 5,
+ "catalog_exposed": 5,
+ "rails": "two-request anonymous; /mcp and /sse; nothing invoked",
+ "results": [
+  {
+   "uri": "http://redacted:sha256:0a1bc1d85e04:10000/mcp",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:18.315685+00:00",
+   "result": {
+    "http_error": 307
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:0a1bc1d85e04:10000/sse",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:20.336999+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:e92497ee3a6d:80/mcp",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:22.285510+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:e92497ee3a6d:80/sse",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:23.930473+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://www.yunoc.com:443/mcp",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:25.572605+00:00",
+   "server_info": "com.yunoc/site 2.0.0",
+   "catalog_exposed": 3,
+   "tool_names": [
+    "list_plans",
+    "list_pages",
+    "get_page"
+   ]
+  },
+  {
+   "uri": "https://www.yunoc.com:443/sse",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:27.647329+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://mcp2026.guagua-alvin.top:80/mcp",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:29.317883+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "http://mcp2026.guagua-alvin.top:80/sse",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:31.033313+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "http://help.hoptodesk.com:80/mcp",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:32.652847+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://help.hoptodesk.com:80/sse",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:34.261094+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://mcp2026.guagua-alvin.top:443/mcp",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:35.858494+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "https://mcp2026.guagua-alvin.top:443/sse",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:37.494455+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "https://mcp-nexus.com:443/mcp",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:39.182885+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "https://mcp-nexus.com:443/sse",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:40.889617+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "https://help.hoptodesk.com:443/mcp",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:42.626133+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://help.hoptodesk.com:443/sse",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:44.264033+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://jq.craftsmanfounder.com:443/mcp",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:45.898891+00:00",
+   "server_info": "jq-api 2.5.0",
+   "catalog_exposed": 6,
+   "tool_names": [
+    "process_json",
+    "upload_json",
+    "delete_upload",
+    "get_upload",
+    "get_quota",
+    "purchase_access"
+   ]
+  },
+  {
+   "uri": "https://jq.craftsmanfounder.com:443/sse",
+   "orig_fp": "F1_conformant_header",
+   "ts": "2026-12-30T00:34:48.243025+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://labs.davlgd.com:443/mcp",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:34:49.954787+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "https://labs.davlgd.com:443/sse",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:34:52.439209+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:a79d1baa8263:80/mcp",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:34:54.604223+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:a79d1baa8263:80/sse",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:34:56.599398+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:b29a0d91c983:80/mcp",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:34:58.582075+00:00",
+   "server_info": "DASCOM Printer MCP Server | \u5f97\u5b9e\u6253\u5370\u673a\u667a\u80fd\u670d\u52a1\u5e73\u53f0 1.0.0",
+   "catalog_exposed": 2,
+   "tool_names": [
+    "dascom_device_detect",
+    "dascom_device_verify"
+   ]
+  },
+  {
+   "uri": "http://redacted:sha256:b29a0d91c983:80/sse",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:35:01.143230+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:b29a0d91c983:8000/mcp",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:35:03.151842+00:00",
+   "server_info": "DASCOM Printer MCP Server | \u5f97\u5b9e\u6253\u5370\u673a\u667a\u80fd\u670d\u52a1\u5e73\u53f0 1.0.0",
+   "catalog_exposed": 2,
+   "tool_names": [
+    "dascom_device_detect",
+    "dascom_device_verify"
+   ]
+  },
+  {
+   "uri": "http://redacted:sha256:b29a0d91c983:8000/sse",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:35:05.731101+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://xrpworld.org:443/mcp",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:35:07.756337+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://xrpworld.org:443/sse",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:35:09.515874+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://www.volkanpaksoy.com:443/mcp",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:35:11.383940+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "https://www.volkanpaksoy.com:443/sse",
+   "orig_fp": "F2_capability_json",
+   "ts": "2026-12-30T00:35:13.153665+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "https://thermalabs.com:443/mcp",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:14.826343+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://thermalabs.com:443/sse",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:16.615339+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://github.com:443/measure-sh/measure/mcp",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:18.342637+00:00",
+   "result": {
+    "http_error": 422
+   }
+  },
+  {
+   "uri": "https://github.com:443/measure-sh/measure/sse",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:20.129053+00:00",
+   "result": {
+    "http_error": 422
+   }
+  },
+  {
+   "uri": "https://albato.com:443/mcp",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:21.911521+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://albato.com:443/sse",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:23.653728+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://evilmartians.com:443/mcp",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:25.380621+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://evilmartians.com:443/sse",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:27.183798+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://www.naturalfarmpet.com.au:443/mcp",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:28.858322+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://www.naturalfarmpet.com.au:443/sse",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:30.586654+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://www.kasheerorganics.com:443/mcp",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:32.311386+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://www.kasheerorganics.com:443/sse",
+   "orig_fp": "F3_sse_legacy",
+   "ts": "2026-12-30T00:35:34.099826+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:3364addf8024:8000/mcp",
+   "orig_fp": "F4_eventstream",
+   "ts": "2026-12-30T00:35:35.886764+00:00",
+   "result": {
+    "http_error": 400
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:3364addf8024:8000/sse",
+   "orig_fp": "F4_eventstream",
+   "ts": "2026-12-30T00:35:37.732109+00:00",
+   "result": {
+    "http_error": 400
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:76485a2f9b40:80/mcp",
+   "orig_fp": "F4_eventstream",
+   "ts": "2026-12-30T00:35:39.593180+00:00",
+   "result": {
+    "http_error": 401
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:76485a2f9b40:80/sse",
+   "orig_fp": "F4_eventstream",
+   "ts": "2026-12-30T00:35:41.641223+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://mays.co:443/mcp",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:35:43.657352+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://mays.co:443/sse",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:35:45.467439+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:f64d6c11fa04:80/mcp",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:35:47.242647+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:f64d6c11fa04:80/sse",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:35:49.069692+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://verifable.eu:443/mcp",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:35:50.891286+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "https://verifable.eu:443/sse",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:35:52.571859+00:00",
+   "result": {
+    "http_error": 405
+   }
+  },
+  {
+   "uri": "https://dns.enhost.uk:443/mcp",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:35:54.171902+00:00",
+   "server_info": "enhost-tools 1.0.0",
+   "catalog_exposed": 8,
+   "tool_names": [
+    "dns_lookup",
+    "whois_lookup",
+    "ssl_check",
+    "http_headers",
+    "domain_availability",
+    "mail_check",
+    "ip_lookup",
+    "current_time"
+   ]
+  },
+  {
+   "uri": "https://dns.enhost.uk:443/sse",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:35:56.902645+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://aisystem.cloud:443/mcp",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:35:58.804820+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://aisystem.cloud:443/sse",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:36:00.970109+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:52bcd695e156:80/mcp",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:36:03.125898+00:00",
+   "result": {
+    "http_error": 400
+   }
+  },
+  {
+   "uri": "http://redacted:sha256:52bcd695e156:80/sse",
+   "orig_fp": "F5_mcp_server_jsonrpc",
+   "ts": "2026-12-30T00:36:04.909976+00:00",
+   "result": {
+    "http_error": 400
+   }
+  },
+  {
+   "uri": "https://jaspnerd.dev:443/mcp",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:06.680642+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://jaspnerd.dev:443/sse",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:08.781701+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://adalar.dev:443/mcp",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:10.869274+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://adalar.dev:443/sse",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:13.114979+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://dietz.codes:443/mcp",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:15.309157+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://dietz.codes:443/sse",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:17.488545+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://jyflow.cloud:443/mcp",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:19.504517+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://jyflow.cloud:443/sse",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:21.806340+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://www.jyflow.cloud:443/mcp",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:23.998536+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://www.jyflow.cloud:443/sse",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:26.295600+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://ypjlink.com:443/mcp",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:28.548276+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://ypjlink.com:443/sse",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:30.819347+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://pratham.app:443/mcp",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:33.146996+00:00",
+   "result": {
+    "http_error": 404
+   }
+  },
+  {
+   "uri": "https://pratham.app:443/sse",
+   "orig_fp": "F6_fastmcp_banner",
+   "ts": "2026-12-30T00:36:34.983749+00:00",
+   "result": {
+    "http_error": 404
+   }
+  }
+ ]
+}

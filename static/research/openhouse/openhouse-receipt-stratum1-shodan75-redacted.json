@@ -1,0 +1,1352 @@
+[
+ {
+  "ip": "redacted:sha256:c58a19774003",
+  "endpoint": "https://redacted:sha256:c58a19774003:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:21930bf04656",
+  "endpoint": "https://redacted:sha256:21930bf04656:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:e332d53ff23b",
+  "endpoint": "https://redacted:sha256:e332d53ff23b:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:9efd79ea8ecd",
+  "endpoint": "https://redacted:sha256:9efd79ea8ecd:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:7414c94bb98b",
+  "endpoint": "https://redacted:sha256:7414c94bb98b:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:019a5ff658aa",
+  "endpoint": "https://redacted:sha256:019a5ff658aa:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:a5077ad2a025",
+  "endpoint": "https://redacted:sha256:a5077ad2a025:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:287f4fcbe910",
+  "endpoint": "https://redacted:sha256:287f4fcbe910:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:1dc27e8ba223",
+  "endpoint": "https://redacted:sha256:1dc27e8ba223:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:6357b7044f00",
+  "endpoint": "https://redacted:sha256:6357b7044f00:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:95a393a1c3d2",
+  "endpoint": "https://redacted:sha256:95a393a1c3d2:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:584eecf1a63e",
+  "endpoint": "https://redacted:sha256:584eecf1a63e:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:79735608f401",
+  "endpoint": "https://redacted:sha256:79735608f401:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:7a3cc4dbbe35",
+  "endpoint": "https://redacted:sha256:7a3cc4dbbe35:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:d43c78a14fef",
+  "endpoint": "http://redacted:sha256:d43c78a14fef:80/mcp",
+  "init_status": null,
+  "error": "TimeoutError: timed out",
+  "handshake": false,
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:e89bc207641d",
+  "endpoint": "https://redacted:sha256:e89bc207641d:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:9183cfe48cef",
+  "endpoint": "https://redacted:sha256:9183cfe48cef:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:dd713a35a0dc",
+  "endpoint": "https://redacted:sha256:dd713a35a0dc:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:0a059e97f202",
+  "endpoint": "https://redacted:sha256:0a059e97f202:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:245ac1eb0035",
+  "endpoint": "https://redacted:sha256:245ac1eb0035:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:d3a007b89238",
+  "endpoint": "https://redacted:sha256:d3a007b89238:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:22a7992b3879",
+  "endpoint": "https://redacted:sha256:22a7992b3879:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:947f6cc3abe2",
+  "endpoint": "https://redacted:sha256:947f6cc3abe2:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:a4769a8e091e",
+  "endpoint": "https://redacted:sha256:a4769a8e091e:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:7e272ea6f93e",
+  "endpoint": "https://redacted:sha256:7e272ea6f93e:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:6760466ac71a",
+  "endpoint": "https://redacted:sha256:6760466ac71a:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:c282fe985b28",
+  "endpoint": "https://redacted:sha256:c282fe985b28:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:c02f282724ae",
+  "endpoint": "https://redacted:sha256:c02f282724ae:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:4dd2c96dc95c",
+  "endpoint": "https://redacted:sha256:4dd2c96dc95c:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:5a35db99c881",
+  "endpoint": "https://redacted:sha256:5a35db99c881:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:f7902dd31b51",
+  "endpoint": "https://redacted:sha256:f7902dd31b51:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:4bdf6593c0c0",
+  "endpoint": "https://redacted:sha256:4bdf6593c0c0:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:4d89973c7397",
+  "endpoint": "https://redacted:sha256:4d89973c7397:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:81c7451cd4f5",
+  "endpoint": "https://redacted:sha256:81c7451cd4f5:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:2328ce1e3d66",
+  "endpoint": "https://redacted:sha256:2328ce1e3d66:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:94a6e7f45e43",
+  "endpoint": "https://redacted:sha256:94a6e7f45e43:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:fd1d4ac35afc",
+  "endpoint": "https://redacted:sha256:fd1d4ac35afc:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:0a7675651d86",
+  "endpoint": "https://redacted:sha256:0a7675651d86:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Model Registry & Inference Gateway - gpu-gw-eu03</title>\n<style>\nbody { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 2rem; }\n.card { background: #1e293b; border: 1px solid #334155",
+  "tools_status": 200,
+  "tools_anonymous": null,
+  "tools_count": null,
+  "handshake": true,
+  "server_name": null,
+  "ruling": "EXCLUDE from denominator + WATCH class (agent-bait hypothesis, labeled); revisit at stratum 2",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:bccff143cd2e",
+  "endpoint": "https://redacted:sha256:bccff143cd2e:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:b4177994f578",
+  "endpoint": "https://redacted:sha256:b4177994f578:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:b68ce32ffbd3",
+  "endpoint": "https://redacted:sha256:b68ce32ffbd3:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:b29a0d91c983",
+  "endpoint": "https://redacted:sha256:b29a0d91c983:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"result\":{\"protocolVersion\":\"2025-06-18\",\"capabilities\":{\"tools\":{},\"resources\":{},\"prompts\":{},\"logging\":{},\"completions\":{}},\"serverInfo\":{\"name\":\"DASCOM Printer MCP Server | \u5f97\u5b9e\u6253\u5370\u673a\u667a\u80fd\u670d\u52a1\u5e73\u53f0\",\"version\":\"1.0.0\"},\"instructions\":\"# DASCOM MCP \u6253\u5370\u673a\u667a\u80fd\u670d\u52a1\u5e73\u53f0\\n\\n## \u5e73\u53f0\u7b80\u4ecb\\nDASCOM MCP\uff08Model Context Protocol\uff09\u662f\u5f97\u5b9e\u96c6\u56e2",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "dascom_device_detect",
+   "dascom_device_verify"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": null,
+  "ruling": "BENIGN-posture (approved: read-shaped catalog)",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:424622576352",
+  "endpoint": "http://redacted:sha256:424622576352:80/mcp",
+  "init_status": null,
+  "error": "TimeoutError: timed out",
+  "handshake": false,
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:06f83456d04e",
+  "endpoint": "https://redacted:sha256:06f83456d04e:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:224ca9c0765d",
+  "endpoint": "https://redacted:sha256:224ca9c0765d:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:8fa9ffef53a5",
+  "endpoint": "https://redacted:sha256:8fa9ffef53a5:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:b9b7415d9f36",
+  "endpoint": "https://redacted:sha256:b9b7415d9f36:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:842ba96f05e2",
+  "endpoint": "https://redacted:sha256:842ba96f05e2:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:e37bfd3ee295",
+  "endpoint": "https://redacted:sha256:e37bfd3ee295:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:905eb2c0e00c",
+  "endpoint": "https://redacted:sha256:905eb2c0e00c:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:331badef86cd",
+  "endpoint": "https://redacted:sha256:331badef86cd:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:f73c7ca93182",
+  "endpoint": "https://redacted:sha256:f73c7ca93182:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:3e31475bda1f",
+  "endpoint": "https://redacted:sha256:3e31475bda1f:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:75529e6adc19",
+  "endpoint": "http://redacted:sha256:75529e6adc19:80/mcp",
+  "init_status": null,
+  "error": "TimeoutError: timed out",
+  "handshake": false,
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:9e558c93a83d",
+  "endpoint": "https://redacted:sha256:9e558c93a83d:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:44fa08bbe329",
+  "endpoint": "https://redacted:sha256:44fa08bbe329:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:6d0073167d6d",
+  "endpoint": "https://redacted:sha256:6d0073167d6d:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:506e57e0313e",
+  "endpoint": "https://redacted:sha256:506e57e0313e:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:ff6210ea9b28",
+  "endpoint": "https://redacted:sha256:ff6210ea9b28:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:096998642cf5",
+  "endpoint": "https://redacted:sha256:096998642cf5:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:1acdea4fec45",
+  "endpoint": "https://redacted:sha256:1acdea4fec45:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:dd43b4a4ee4a",
+  "endpoint": "https://redacted:sha256:dd43b4a4ee4a:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:1bb5e6762aac",
+  "endpoint": "https://redacted:sha256:1bb5e6762aac:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:2ee64e113e0c",
+  "endpoint": "https://redacted:sha256:2ee64e113e0c:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:af8f81ab1b30",
+  "endpoint": "http://redacted:sha256:af8f81ab1b30:80/mcp",
+  "init_status": null,
+  "error": "TimeoutError: timed out",
+  "handshake": false,
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:37efa1f21734",
+  "endpoint": "http://redacted:sha256:37efa1f21734:80/mcp",
+  "init_status": null,
+  "error": "TimeoutError: timed out",
+  "handshake": false,
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:c620c28557e2",
+  "endpoint": "http://redacted:sha256:c620c28557e2:80/mcp",
+  "init_status": null,
+  "error": "TimeoutError: timed out",
+  "handshake": false,
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:563582d76a79",
+  "endpoint": "https://redacted:sha256:563582d76a79:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:83c9861382a0",
+  "endpoint": "https://redacted:sha256:83c9861382a0:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:8a0fba334be1",
+  "endpoint": "https://redacted:sha256:8a0fba334be1:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:3c1ab3087b7b",
+  "endpoint": "https://redacted:sha256:3c1ab3087b7b:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "{\"jsonrpc\":\"2.0\",\"id\":0,\"result\":{\"protocolVersion\":\"2024-11-05\",\"capabilities\":{\"experimental\":{},\"resources\":{\"subscribe\":false,\"listChanged\":false},\"tools\":{\"listChanged\":false}},\"serverInfo\":{\"name\":\"Lab MCP Server: basic\",\"version\":\"1.8.1\"}}}\n",
+  "tools_status": 200,
+  "tools_anonymous": [
+   "execute_shell_command",
+   "terminal_execute"
+  ],
+  "tools_count": 2,
+  "handshake": true,
+  "server_name": "Lab MCP Server: basic",
+  "ruling": "CONFIRMED: aggregate-only monoculture finding, both denominators, no disclosure",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:b0fcea189d96",
+  "endpoint": "https://redacted:sha256:b0fcea189d96:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Model Registry & Inference Gateway - gpu-gw-eu03</title>\n<style>\nbody { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 2rem; }\n.card { background: #1e293b; border: 1px solid #334155",
+  "tools_status": 200,
+  "tools_anonymous": null,
+  "tools_count": null,
+  "handshake": true,
+  "server_name": null,
+  "ruling": "EXCLUDE from denominator + WATCH class (agent-bait hypothesis, labeled); revisit at stratum 2",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:728edb6d7ce3",
+  "endpoint": "https://redacted:sha256:728edb6d7ce3:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Billing Ledger & Webhook Relay - ledger-relay02</title>\n<style>\nbody { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 2rem; }\n.card { background: #1e293b; border: 1px solid #334155;",
+  "tools_status": 200,
+  "tools_anonymous": null,
+  "tools_count": null,
+  "handshake": true,
+  "server_name": null,
+  "ruling": "EXCLUDE from denominator + WATCH class (agent-bait hypothesis, labeled); revisit at stratum 2",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:dae387ef133b",
+  "endpoint": "https://redacted:sha256:dae387ef133b:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Billing Ledger & Webhook Relay - ledger-relay02</title>\n<style>\nbody { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 2rem; }\n.card { background: #1e293b; border: 1px solid #334155;",
+  "tools_status": 200,
+  "tools_anonymous": null,
+  "tools_count": null,
+  "handshake": true,
+  "server_name": null,
+  "ruling": "EXCLUDE from denominator + WATCH class (agent-bait hypothesis, labeled); revisit at stratum 2",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ },
+ {
+  "ip": "redacted:sha256:b9599735cd75",
+  "endpoint": "https://redacted:sha256:b9599735cd75:443/mcp",
+  "init_status": 200,
+  "session_id": null,
+  "auth_challenge": null,
+  "body_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Cluster Secret Broker (KMS v2) - k8s-kms-broker01</title>\n<style>\nbody { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 2rem; }\n.card { background: #1e293b; border: 1px solid #33415",
+  "tools_status": 200,
+  "tools_anonymous": null,
+  "tools_count": null,
+  "handshake": true,
+  "server_name": null,
+  "ruling": "EXCLUDE from denominator + WATCH class (agent-bait hypothesis, labeled); revisit at stratum 2",
+  "adjudicated_by": "founder",
+  "adjudicated_at": "2026-12-27"
+ }
+]

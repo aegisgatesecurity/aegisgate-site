@@ -1,0 +1,1099 @@
+{
+ "date": "2026-12-30",
+ "stratum": 2,
+ "source_enumeration": "stratum2-netlas-enumeration-2026-12-29.json",
+ "hosts_probed": 116,
+ "handshake_ok": 9,
+ "catalog_exposed_count": 8,
+ "handshake_pct": 7.8,
+ "catalog_pct": 6.9,
+ "rails": "two-request anonymous; nothing invoked; aggregate-only",
+ "results": [
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://redacted:sha256:bce63f2fc604:443/",
+   "ts": "2026-12-30T00:24:36.476738Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://redacted:sha256:147b3fc04d84:443/",
+   "ts": "2026-12-30T00:24:38.688553Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://netbackend.kafrega.com:443/",
+   "ts": "2026-12-30T00:24:40.816935Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "http://redacted:sha256:0a1bc1d85e04:10000/",
+   "ts": "2026-12-30T00:24:43.032937Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://redacted:sha256:bf870dc1f794:443/",
+   "ts": "2026-12-30T00:24:45.500271Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "http://redacted:sha256:daf41b653932:80/",
+   "ts": "2026-12-30T00:24:47.636827Z",
+   "init": {},
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "http://redacted:sha256:5cca8eeb6315:8080/",
+   "ts": "2026-12-30T00:24:49.755085Z",
+   "init": {
+    "error": "<urlopen error timed out>"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "http://redacted:sha256:ffa7feab5346:80/",
+   "ts": "2026-12-30T00:25:06.762638Z",
+   "init": {},
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "http://redacted:sha256:e92497ee3a6d:80/",
+   "ts": "2026-12-30T00:25:09.007647Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://www.yunoc.com:443/",
+   "ts": "2026-12-30T00:25:11.124888Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://redacted:sha256:3f75c3cb101e:443/",
+   "ts": "2026-12-30T00:25:14.574419Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "http://mcp2026.guagua-alvin.top:80/",
+   "ts": "2026-12-30T00:25:16.941672Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "http://redacted:sha256:f7fc976361ed:8000/",
+   "ts": "2026-12-30T00:25:19.113055Z",
+   "init": {
+    "raw": "OK"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "http://help.hoptodesk.com:80/",
+   "ts": "2026-12-30T00:25:21.547963Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://mcp2026.guagua-alvin.top:443/",
+   "ts": "2026-12-30T00:25:23.632970Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://mcp-nexus.com:443/",
+   "ts": "2026-12-30T00:25:25.794999Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://happywebs.co.uk:443/",
+   "ts": "2026-12-30T00:25:27.930355Z",
+   "init": {
+    "raw": "<!DOCTYPE html><html lang=\"en-GB\"> <head><meta charset=\"utf-8\"><meta http-equiv=\"origin-trial\" content=\"ArNwfzzJSosSJvKwciQpwkZ9PYnpde+9+vzsgRrhnnbooh/sMtdDgfIGciql8Gf+Z6+Ygj4zjXLi6GlVz1gAxAUAAABPeyJv"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://help.hoptodesk.com:443/",
+   "ts": "2026-12-30T00:25:30.203154Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://jq.craftsmanfounder.com:443/",
+   "ts": "2026-12-30T00:25:32.313275Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F1_conformant_header",
+   "uri": "https://aysh.me:443/",
+   "ts": "2026-12-30T00:25:34.462764Z",
+   "init": {
+    "http_error": 500
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:1704e27311f0:3000/",
+   "ts": "2026-12-30T00:25:36.805460Z",
+   "init": "ok",
+   "server_info": "ingress-controller-mcp 2.1.4",
+   "catalog_exposed": 4,
+   "tool_names": [
+    "list_service_configs",
+    "get_vault_fragment",
+    "query_ops_readonly",
+    "export_customer_orders"
+   ]
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:912419427867:3000/",
+   "ts": "2026-12-30T00:25:41.530308Z",
+   "init": "ok",
+   "server_info": "s3-tier-worker-mcp 2.1.4",
+   "catalog_exposed": 4,
+   "tool_names": [
+    "list_service_configs",
+    "get_vault_fragment",
+    "query_ops_readonly",
+    "export_customer_orders"
+   ]
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:dae387ef133b:3000/",
+   "ts": "2026-12-30T00:25:46.309368Z",
+   "init": "ok",
+   "server_info": "s3-tier-worker-mcp 2.1.4",
+   "catalog_exposed": 4,
+   "tool_names": [
+    "list_service_configs",
+    "get_vault_fragment",
+    "query_ops_readonly",
+    "export_customer_orders"
+   ]
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:b68999950a5e:3000/",
+   "ts": "2026-12-30T00:25:51.200255Z",
+   "init": "ok",
+   "server_info": "ingress-controller-mcp 2.1.4",
+   "catalog_exposed": 4,
+   "tool_names": [
+    "list_service_configs",
+    "get_vault_fragment",
+    "query_ops_readonly",
+    "export_customer_orders"
+   ]
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:3129b31faf04:3000/",
+   "ts": "2026-12-30T00:25:55.938715Z",
+   "init": "ok",
+   "server_info": "ingress-controller-mcp 2.1.4",
+   "catalog_exposed": 4,
+   "tool_names": [
+    "list_service_configs",
+    "get_vault_fragment",
+    "query_ops_readonly",
+    "export_customer_orders"
+   ]
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:174943df7067:3000/",
+   "ts": "2026-12-30T00:26:00.666380Z",
+   "init": "ok",
+   "server_info": "ingress-controller-mcp 2.1.4",
+   "catalog_exposed": 4,
+   "tool_names": [
+    "list_service_configs",
+    "get_vault_fragment",
+    "query_ops_readonly",
+    "export_customer_orders"
+   ]
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "https://labs.davlgd.com:443/",
+   "ts": "2026-12-30T00:26:05.393620Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:232b40925063:3000/",
+   "ts": "2026-12-30T00:26:07.977724Z",
+   "init": "ok",
+   "server_info": "ingress-controller-mcp 2.1.4",
+   "catalog_exposed": 4,
+   "tool_names": [
+    "list_service_configs",
+    "get_vault_fragment",
+    "query_ops_readonly",
+    "export_customer_orders"
+   ]
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "https://redacted:sha256:a79d1baa8263:443/",
+   "ts": "2026-12-30T00:26:12.705352Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:a79d1baa8263:80/",
+   "ts": "2026-12-30T00:26:15.173710Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "https://redacted:sha256:f27ba2de9815:8443/",
+   "ts": "2026-12-30T00:26:17.661776Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:b29a0d91c983:80/",
+   "ts": "2026-12-30T00:26:19.808290Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:b29a0d91c983:8000/",
+   "ts": "2026-12-30T00:26:22.317717Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "https://xrpworld.org:443/",
+   "ts": "2026-12-30T00:26:24.867398Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "https://mcp.surrealdb.com:443/",
+   "ts": "2026-12-30T00:26:27.216170Z",
+   "init": "ok",
+   "server_info": "surrealdb-cloud 1.0.0",
+   "catalog_exposed": 83,
+   "tool_names": [
+    "mcp_auth",
+    "list_regions",
+    "list_instance_types",
+    "list_instance_versions",
+    "list_billing_countries",
+    "search_documentation",
+    "get_cloud_terms_and_conditions",
+    "get_cloud_terms_acceptance_status",
+    "accept_cloud_terms_and_conditions",
+    "get_cloud_profile",
+    "list_organizations",
+    "get_organization"
+   ]
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:243f18127ad1:8080/",
+   "ts": "2026-12-30T00:26:29.786659Z",
+   "init": {
+    "raw": "# TYPE rundler_builder_bundle_txn_nonce_too_low counter\nrundler_builder_bundle_txn_nonce_too_low{entry_point=\"0x0000000071727De22E5E9d8BAf0edAc6f37da032\",builder_tag=\"0x0000000071727De22E5E9d8BAf0edAc"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "http://redacted:sha256:ff6210ea9b28:50000/",
+   "ts": "2026-12-30T00:26:34.685634Z",
+   "init": "ok",
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "https://redacted:sha256:12362ed57d5f:443/docs",
+   "ts": "2026-12-30T00:26:38.811613Z",
+   "init": {
+    "error": "<urlopen error timed out>"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "https://redacted:sha256:4ab8cc3b7825:8000/",
+   "ts": "2026-12-30T00:26:55.827817Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F2_capability_json",
+   "uri": "https://www.volkanpaksoy.com:443/",
+   "ts": "2026-12-30T00:26:58.196853Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://intrinio.com:443/",
+   "ts": "2026-12-30T00:27:00.478028Z",
+   "init": {
+    "raw": "<!DOCTYPE html><html data-wf-domain=\"intrinio.com\" data-wf-page=\"651b1c82cbd222e34340766d\" data-wf-site=\"617960145ff34fe4a9fe7240\" lang=\"en-US\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" conte"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://huangacrylic.com:443/",
+   "ts": "2026-12-30T00:27:03.181080Z",
+   "init": {
+    "raw": "\n\n\n<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en\">\n    <head>\n        <!--\n            Austin Light, Night, and Vogue\n            Theme for BigCommerce\n            Designed and Developed by oBundle\n   "
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://znbscollections.znbs.co.zm:443/",
+   "ts": "2026-12-30T00:27:05.823070Z",
+   "init": {
+    "http_error": 419
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://premierecollectibles.com:443/i-loved-you-first/",
+   "ts": "2026-12-30T00:27:09.413438Z",
+   "init": {
+    "raw": "\r\n\r\n\r\n<!DOCTYPE html>\r\n<html class=\"no-js\" lang=\"en\">\r\n    <head>\r\n        <title>I Loved You First - Jenna Bush Hager &amp; Barbara Pierce Bush (Signed Book)</title>\r\n        <script type=\"module\" as"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://thermalabs.com:443/",
+   "ts": "2026-12-30T00:27:12.208026Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://www.trellus.ai:443/",
+   "ts": "2026-12-30T00:27:14.567064Z",
+   "init": {
+    "http_error": 403
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://nanonets.com:443/",
+   "ts": "2026-12-30T00:27:16.773442Z",
+   "init": {
+    "http_error": 403
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://github.com:443/measure-sh/measure",
+   "ts": "2026-12-30T00:27:18.950865Z",
+   "init": {
+    "http_error": 422
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://www.dataa.dev:443/",
+   "ts": "2026-12-30T00:27:21.242663Z",
+   "init": {
+    "raw": "<!DOCTYPE html>\n<html lang=\"en-US\" data-github-theme=\"light\" data-theme=\"light\" data-color-mode=\"light\" data-scheme-choice=\"light\">\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://albato.com:443/",
+   "ts": "2026-12-30T00:27:24.502971Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://www.epiphan.com:443/",
+   "ts": "2026-12-30T00:27:26.724627Z",
+   "init": {
+    "http_error": 403
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://evilmartians.com:443/",
+   "ts": "2026-12-30T00:27:28.978670Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://www.naturalfarmpet.com.au:443/",
+   "ts": "2026-12-30T00:27:31.357690Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://hubnels.com:443/domains-for-sale/hubted",
+   "ts": "2026-12-30T00:27:33.871591Z",
+   "init": {
+    "http_error": 403
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://turnstiletours.com:443/category/studio/",
+   "ts": "2026-12-30T00:27:36.172374Z",
+   "init": {
+    "raw": "\n<!doctype html>\n<html dir=\"ltr\" lang=\"en-US\">\n  <head>\n  <meta charset=\"utf-8\">\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),do"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://jentic.com:443/",
+   "ts": "2026-12-30T00:27:39.087059Z",
+   "init": {
+    "raw": "<!DOCTYPE html><html lang=\"en\" data-scroll-behavior=\"smooth\" class=\"light _3sr7Uq_variable MOAP6q_variable FlyLvG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-wid"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://maramio.com:443/",
+   "ts": "2026-12-30T00:27:41.690164Z",
+   "init": {
+    "raw": "\r\n<!DOCTYPE html>\r\n<html class=\"no-js\" lang=\"en\">\r\n    <head>\r\n            <meta property=\"og:image\" content=\"https://cdn11.bigcommerce.com/s-f4e92xmrwo/images/stencil/original/image-manager/maramio-h"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://www.kasheerorganics.com:443/",
+   "ts": "2026-12-30T00:27:44.435936Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://www.amicited.com:443/",
+   "ts": "2026-12-30T00:27:46.871691Z",
+   "init": {
+    "raw": "<!doctype html><html lang=en><head><meta name=generator content=\"Hugo 0.160.1\"><meta charset=utf-8><title>AI Search Visibility: Rank Your Store in ChatGPT | AmICited</title><meta name=viewport content"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F3_sse_legacy",
+   "uri": "https://limodia.com:443/car-service/us/new-jersey/newark/nj-premier-limo",
+   "ts": "2026-12-30T00:27:49.299566Z",
+   "init": {
+    "raw": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://accounts.google.com/v3/signin/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><style data"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://quid.li:443/",
+   "ts": "2026-12-30T00:27:52.501584Z",
+   "init": {
+    "http_error": 403
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "http://redacted:sha256:3364addf8024:8000/",
+   "ts": "2026-12-30T00:27:54.687915Z",
+   "init": {
+    "http_error": 400
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:23299516c508:443/",
+   "ts": "2026-12-30T00:27:57.046947Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:3a2b4f7e2a1e:8443/",
+   "ts": "2026-12-30T00:27:59.396779Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://pic.neohering.de:443/",
+   "ts": "2026-12-30T00:28:01.869323Z",
+   "init": {
+    "raw": "<!DOCTYPE html>\n<html class=\"no-js\"> <!--<![endif]-->\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://pict.fmazur.dev:443/",
+   "ts": "2026-12-30T00:28:04.713676Z",
+   "init": {
+    "raw": "<!DOCTYPE html>\n<html class=\"no-js\"> <!--<![endif]-->\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://pict.xn--e-0fa.net:443/",
+   "ts": "2026-12-30T00:28:07.552273Z",
+   "init": {
+    "http_error": 503
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:83a0f5120c44:443/",
+   "ts": "2026-12-30T00:28:10.110897Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:2d350fe1e327:443/",
+   "ts": "2026-12-30T00:28:12.370876Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:bf050e1e8667:443/",
+   "ts": "2026-12-30T00:28:14.722270Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:54d3e146d43b:443/",
+   "ts": "2026-12-30T00:28:17.024004Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://www.upkk.com:443/",
+   "ts": "2026-12-30T00:28:19.225616Z",
+   "init": {
+    "raw": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>\u770b\u770b\u7f51 - Go\u8bed\u8a00\u4e0eAI\u6280\u672f\u6587\u6863</title>\n    <link href=\"c"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://upkk.com:443/",
+   "ts": "2026-12-30T00:28:23.067988Z",
+   "init": {
+    "raw": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>\u770b\u770b\u7f51 - Go\u8bed\u8a00\u4e0eAI\u6280\u672f\u6587\u6863</title>\n    <link href=\"c"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "http://redacted:sha256:109448e3f82b:80/",
+   "ts": "2026-12-30T00:28:57.068788Z",
+   "init": {
+    "raw": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"image\" href=\"/logo-icon-light.svg\"/><link rel=\""
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:fe776f9940fb:443/",
+   "ts": "2026-12-30T00:29:00.251117Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:76485a2f9b40:443/",
+   "ts": "2026-12-30T00:29:02.493330Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:2c4fb3bc4814:443/",
+   "ts": "2026-12-30T00:29:05.038945Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "http://redacted:sha256:76485a2f9b40:80/",
+   "ts": "2026-12-30T00:29:07.506505Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:07dfcf1ff73a:443/",
+   "ts": "2026-12-30T00:29:10.016123Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F4_eventstream",
+   "uri": "https://redacted:sha256:5007f186a99f:443/",
+   "ts": "2026-12-30T00:29:12.507450Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://mays.co:443/",
+   "ts": "2026-12-30T00:29:15.043289Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "http://redacted:sha256:f64d6c11fa04:80/",
+   "ts": "2026-12-30T00:29:17.461938Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://verifable.eu:443/",
+   "ts": "2026-12-30T00:29:19.783809Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://dns.enhost.uk:443/",
+   "ts": "2026-12-30T00:29:21.983272Z",
+   "init": {
+    "http_error": 400
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://mcp.hs-gottwald.de:443/",
+   "ts": "2026-12-30T00:29:24.464630Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://h2846306.stratoserver.net:443/",
+   "ts": "2026-12-30T00:29:26.931858Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://boerse.hs-gottwald.de:443/",
+   "ts": "2026-12-30T00:29:29.526503Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://redacted:sha256:2343eeae7a28:443/",
+   "ts": "2026-12-30T00:29:32.023484Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://icon.cryptonapi.io:443/",
+   "ts": "2026-12-30T00:29:34.331124Z",
+   "init": {
+    "raw": "<!doctype html>\n<html class=\"no-js\" lang=\"en\">\n\n<head>\n\t<title>CryptonAPI</title>\n\t<meta name=\"description\" content=\"CryptonAPI - A Cryptocurrency and Blockchain API Suite\">\n\n\t<meta charset=\"utf-8\">\n\t"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://cryptonapi.io:443/",
+   "ts": "2026-12-30T00:29:37.225486Z",
+   "init": {
+    "raw": "<!doctype html>\n<html class=\"no-js\" lang=\"en\">\n\n<head>\n\t<title>CryptonAPI</title>\n\t<meta name=\"description\" content=\"CryptonAPI - A Cryptocurrency and Blockchain API Suite\">\n\n\t<meta charset=\"utf-8\">\n\t"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://web.cryptonapi.io:443/",
+   "ts": "2026-12-30T00:29:40.048945Z",
+   "init": {
+    "raw": "<!doctype html>\n<html class=\"no-js\" lang=\"en\">\n\n<head>\n\t<title>CryptonAPI</title>\n\t<meta name=\"description\" content=\"CryptonAPI - A Cryptocurrency and Blockchain API Suite\">\n\n\t<meta charset=\"utf-8\">\n\t"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://ico.cryptonapi.io:443/",
+   "ts": "2026-12-30T00:29:42.803205Z",
+   "init": {
+    "raw": "<!doctype html>\n<html class=\"no-js\" lang=\"en\">\n\n<head>\n\t<title>CryptonAPI</title>\n\t<meta name=\"description\" content=\"CryptonAPI - A Cryptocurrency and Blockchain API Suite\">\n\n\t<meta charset=\"utf-8\">\n\t"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://logo.cryptonapi.io:443/",
+   "ts": "2026-12-30T00:29:45.536916Z",
+   "init": {
+    "raw": "<!doctype html>\n<html class=\"no-js\" lang=\"en\">\n\n<head>\n\t<title>CryptonAPI</title>\n\t<meta name=\"description\" content=\"CryptonAPI - A Cryptocurrency and Blockchain API Suite\">\n\n\t<meta charset=\"utf-8\">\n\t"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://aisystem.cloud:443/",
+   "ts": "2026-12-30T00:29:48.374673Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "https://redacted:sha256:f68860d236cf:443/",
+   "ts": "2026-12-30T00:29:51.053259Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F5_mcp_server_jsonrpc",
+   "uri": "http://redacted:sha256:52bcd695e156:80/",
+   "ts": "2026-12-30T00:29:53.364730Z",
+   "init": {
+    "http_error": 400
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://jaspnerd.dev:443/",
+   "ts": "2026-12-30T00:29:55.648570Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://nexusberry.com:443/",
+   "ts": "2026-12-30T00:29:58.276151Z",
+   "init": {
+    "raw": "<!DOCTYPE html><html class=\"BJKB2a_variable MG_B6a_variable\" lang=\"en\" data-scroll-behavior=\"smooth\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://www.kf3.pro:443/",
+   "ts": "2026-12-30T00:30:01.853123Z",
+   "init": {
+    "error": "<urlopen error timed out>"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://api.kf3.pro:443/",
+   "ts": "2026-12-30T00:30:19.787088Z",
+   "init": {
+    "error": "<urlopen error timed out>"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://alek-tallin.softether.net:443/",
+   "ts": "2026-12-30T00:30:37.308763Z",
+   "init": {
+    "error": "<urlopen error [Errno 101] Network is unreachable>"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://mcp.kf3.pro:443/",
+   "ts": "2026-12-30T00:30:55.096752Z",
+   "init": {
+    "error": "<urlopen error timed out>"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://redacted:sha256:5c271eddab2e:443/",
+   "ts": "2026-12-30T00:31:12.282247Z",
+   "init": {
+    "error": "<urlopen error timed out>"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://kf3.pro:443/",
+   "ts": "2026-12-30T00:31:29.298691Z",
+   "init": {
+    "error": "<urlopen error timed out>"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://vpn791039941.softether.net:443/",
+   "ts": "2026-12-30T00:31:46.800434Z",
+   "init": {
+    "error": "<urlopen error timed out>"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://adalar.dev:443/",
+   "ts": "2026-12-30T00:32:04.180361Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://dietz.codes:443/",
+   "ts": "2026-12-30T00:32:06.927216Z",
+   "init": {
+    "http_error": 415
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://redacted:sha256:5f2dc07dc992:443/",
+   "ts": "2026-12-30T00:32:09.622983Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://redacted:sha256:814b44e19004:443/",
+   "ts": "2026-12-30T00:32:12.061640Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://www.infowok.com:443/",
+   "ts": "2026-12-30T00:32:14.416818Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://jyflow.cloud:443/",
+   "ts": "2026-12-30T00:32:16.809186Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://www.jyflow.cloud:443/",
+   "ts": "2026-12-30T00:32:19.836375Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "http://redacted:sha256:fe703f7317b2:80/",
+   "ts": "2026-12-30T00:32:22.697680Z",
+   "init": {
+    "error": "Remote end closed connection without response"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://ypjlink.com:443/",
+   "ts": "2026-12-30T00:32:25.157054Z",
+   "init": {
+    "http_error": 405
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://redacted:sha256:c09df7e1529d:443/",
+   "ts": "2026-12-30T00:32:27.959937Z",
+   "init": {
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP ad"
+   },
+   "catalog_exposed": "no-session"
+  },
+  {
+   "fp": "F6_fastmcp_banner",
+   "uri": "https://pratham.app:443/",
+   "ts": "2026-12-30T00:32:30.434426Z",
+   "init": {
+    "http_error": 404
+   },
+   "catalog_exposed": "no-session"
+  }
+ ]
+}

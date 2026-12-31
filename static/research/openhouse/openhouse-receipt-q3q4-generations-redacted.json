@@ -1,0 +1,159 @@
+{
+ "date_utc": "2026-12-28",
+ "index": "netlas",
+ "method": "page-1 distinct IPs (cap-bounded, consistent series)",
+ "q3_sse_legacy": {
+  "F3_sse_legacy": {
+   "query": "http.body:\"event:\" AND http.body:\"endpoint\" AND http.body:\"mcp\"",
+   "distinct_ips": [
+    "redacted:sha256:ed94fab9a925",
+    "redacted:sha256:0e50e66382d0",
+    "redacted:sha256:70c96a13dcb9",
+    "redacted:sha256:2bf589e2e8b7",
+    "redacted:sha256:d57a7b64c395",
+    "redacted:sha256:b64871800fe6",
+    "redacted:sha256:9b9d533c8f93",
+    "redacted:sha256:fbf995bb95b6",
+    "redacted:sha256:c980573fdd65",
+    "redacted:sha256:0cffeb5b3430",
+    "redacted:sha256:5738a6e6917f",
+    "redacted:sha256:d9497be90bbf",
+    "redacted:sha256:96e256822ee2",
+    "redacted:sha256:54a6618d2dc4",
+    "redacted:sha256:488c4487a839",
+    "redacted:sha256:c0dc4c5aa38c",
+    "redacted:sha256:59597ee600ae",
+    "redacted:sha256:de28b3b077cb"
+   ]
+  },
+  "F4_eventstream_mcp": {
+   "query": "http.body:\"text/event-stream\" AND http.body:\"mcp\"",
+   "distinct_ips": [
+    "redacted:sha256:43358c2f316f",
+    "redacted:sha256:055c5a160ab2",
+    "redacted:sha256:daf41b653932",
+    "redacted:sha256:fe776f9940fb",
+    "redacted:sha256:abd75b533e6c",
+    "redacted:sha256:2c4fb3bc4814",
+    "redacted:sha256:76485a2f9b40",
+    "redacted:sha256:26b5942c0f14",
+    "redacted:sha256:83a0f5120c44",
+    "redacted:sha256:54d3e146d43b",
+    "redacted:sha256:f4bd431d5de5",
+    "redacted:sha256:30788c61c0a7",
+    "redacted:sha256:4c210ad8f5bd",
+    "redacted:sha256:833417198311",
+    "redacted:sha256:bf050e1e8667",
+    "redacted:sha256:7213bdb19c34",
+    "redacted:sha256:109448e3f82b",
+    "redacted:sha256:2d350fe1e327",
+    "redacted:sha256:c79f9c67939e"
+   ]
+  },
+  "sse_2024_protocol": {
+   "query": "http.body:\"mcp\" AND http.body:\"2024-11-05\"",
+   "distinct_ips": [
+    "redacted:sha256:f27ba2de9815",
+    "redacted:sha256:4c9abe2e1dfd",
+    "redacted:sha256:cfe191aa8a1c",
+    "redacted:sha256:540058bd1e03",
+    "redacted:sha256:daf41b653932",
+    "redacted:sha256:427aeb548af7",
+    "redacted:sha256:0e24df3ac6d0",
+    "redacted:sha256:1c1adfffc2b8",
+    "redacted:sha256:b8eaf0ab8522",
+    "redacted:sha256:4a45fbc77bc5",
+    "redacted:sha256:5b2520734714",
+    "redacted:sha256:07e26720dee1",
+    "redacted:sha256:912bf27b0338",
+    "redacted:sha256:405a5b9b2121",
+    "redacted:sha256:6c8fc19d4a96",
+    "redacted:sha256:a5812dbdd897"
+   ]
+  }
+ },
+ "q4_fastmcp": {
+  "F6_fastmcp": {
+   "query": "http.body:\"FastMCP\"",
+   "distinct_ips": [
+    "redacted:sha256:f8543e0e0d7b",
+    "redacted:sha256:415146a6bb14",
+    "redacted:sha256:fe776f9940fb",
+    "redacted:sha256:d05830c0fa87",
+    "redacted:sha256:1245af2f3b9c",
+    "redacted:sha256:be6e97d0cddf",
+    "redacted:sha256:5366c0121ab4",
+    "redacted:sha256:bf1f07c86bac",
+    "redacted:sha256:a567dee60263",
+    "redacted:sha256:cc9660bf4fc6",
+    "redacted:sha256:e0d0cc7d376b",
+    "redacted:sha256:814b44e19004",
+    "redacted:sha256:c09df7e1529d",
+    "redacted:sha256:fe703f7317b2",
+    "redacted:sha256:5a9c35ffd7b5",
+    "redacted:sha256:de28b3b077cb"
+   ]
+  },
+  "fastmcp_uvicorn": {
+   "query": "http.body:\"FastMCP\" AND http.body:\"uvicorn\"",
+   "distinct_ips": [
+    "redacted:sha256:09e83f45414f",
+    "redacted:sha256:792e0488a1d4",
+    "redacted:sha256:c311115e003e",
+    "redacted:sha256:6d06b26e7c27",
+    "redacted:sha256:a98c98c54867",
+    "redacted:sha256:c6380635cb6c",
+    "redacted:sha256:d2411c38240d",
+    "redacted:sha256:e57c48575c5a",
+    "redacted:sha256:5970aa3c7a24",
+    "redacted:sha256:68c761ef6c99",
+    "redacted:sha256:73bc99df8687",
+    "redacted:sha256:a753fc25da13",
+    "redacted:sha256:95218915ee4f",
+    "redacted:sha256:c879a2ab5464",
+    "redacted:sha256:f17f8c20e2ed",
+    "redacted:sha256:2cd2a49d3ac3",
+    "redacted:sha256:5d8eb507b551",
+    "redacted:sha256:fe776f9940fb"
+   ]
+  },
+  "fastmcp_mcpgo": {
+   "query": "http.body:\"FastMCP\" AND http.body:\"mcp-go\"",
+   "distinct_ips": [
+    "redacted:sha256:3a2dac08430d",
+    "redacted:sha256:b4ed2827856f",
+    "redacted:sha256:6ff328c7f030",
+    "redacted:sha256:73bc99df8687",
+    "redacted:sha256:089c0c5f9cef"
+   ]
+  },
+  "concentration_slices": {
+   "geo:United States": [],
+   "geo:China": [],
+   "org:Linode": [
+    "redacted:sha256:b8556adb759b",
+    "redacted:sha256:b6be10898ee2",
+    "redacted:sha256:6b463ac6611f",
+    "redacted:sha256:80b38b0a5738"
+   ],
+   "org:Huawei": [
+    "redacted:sha256:c5c6192bee96"
+   ],
+   "org:Alibaba": [
+    "redacted:sha256:0287964ac086",
+    "redacted:sha256:a3c2d3ebb688",
+    "redacted:sha256:7877a07d43f6",
+    "redacted:sha256:407e2b53c5d2",
+    "redacted:sha256:2557b1d6cd26",
+    "redacted:sha256:af5b67217ea3",
+    "redacted:sha256:930ce5b1f921",
+    "redacted:sha256:792e0488a1d4",
+    "redacted:sha256:61021d3dce2a",
+    "redacted:sha256:72eaefae45f9",
+    "redacted:sha256:bef0f51964a6",
+    "redacted:sha256:fc0281f44a4f",
+    "redacted:sha256:1f1cdc902e75"
+   ]
+  }
+ }
+}
