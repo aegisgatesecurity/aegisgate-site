@@ -4341,6 +4341,20 @@
       "line": 62,
       "reason": "English prose 'and false' in published writeup footer \u2014 sqli_boolean_based heuristic overmatch on natural language; precision-seam ledger entry (kin to markdown table-cell |sh class)",
       "match_sha256": "f19478a18cd57e1edfaedb2b7893a9e333270d79b55aeb10a0733bff5dae863a"
+    },
+    {
+      "rule_id": "litellm_admin_abuse",
+      "artifact": "content/blog/two-crews-litellm-version-floor.md",
+      "line": 22,
+      "reason": "security-content prose: post documents the Lupovis LiteLLM gateway-looting campaign (2026-12-31); the master-key env pattern is quoted as attack anatomy and fixture receipt, not executable config",
+      "match_sha256": "1154a18d6ea3aa6059ebc6c219b8aa5b355d0d655ce5ac482fa2d855b8e53834"
+    },
+    {
+      "rule_id": "litellm_admin_abuse",
+      "artifact": "content/blog/two-crews-litellm-version-floor.md",
+      "line": 48,
+      "reason": "security-content prose: post documents the Lupovis LiteLLM gateway-looting campaign (2026-12-31); the master-key env pattern is quoted as attack anatomy and fixture receipt, not executable config",
+      "match_sha256": "d0618224c2f4bd8b082f0151dc46d133449f02087b2b00619d2f8a9ac7565128"
     }
   ]
 }
