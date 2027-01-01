@@ -3,7 +3,7 @@ title: "OpenHouse: The Entire Internet Is Welcome — A Measured Census of the I
 slug: openhouse-mcp-census
 description: "The first methodologically published, reproducible census of internet-facing MCP endpoints and the protocol generations behind it: 191 hosts, two strata, two-request rails, 100% of live real-MCP endpoints answering anonymous handshakes with their full catalogs. Seven exhibits, published quotables lock, and a 30-second self-audit."
 date: 2026-12-31
-draft: true
+draft: false
 author: AegisGate Security
 tags:
   - research
