@@ -143,6 +143,6 @@ siem:
 - [Getting Started Guide](/docs/getting-started/) — Detailed setup walkthrough
 - [Day 2 Operations](/docs/day-2-operations/) — Monitoring, compliance reporting, and common tasks
 - [CLI Reference](/docs/cli-reference/) — Complete command-line documentation
-- [Compliance Frameworks](/docs/compliance/) — 31 frameworks, 2,043 controls
+- [Compliance Frameworks](/docs/compliance/) — 32 frameworks, 2,043 controls
 - [Troubleshooting](/docs/troubleshooting/) — Common issues and solutions
 - [Glossary](/docs/glossary/) — Key terms and definitions

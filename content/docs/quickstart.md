@@ -185,5 +185,5 @@ When you ran `aegisgate setup --non-interactive`:
 - [Configuration](/docs/configuration/) — YAML config reference and environment variable overrides
 - [CLI Reference](/docs/cli-reference/) — All flags and subcommands
 - [Deployment](/docs/deployment/) — Production deployment guide (Docker, Kubernetes, bare metal)
-- [Compliance](/docs/compliance/) — 31 frameworks, 2,043 controls, 1,457 automated
+- [Compliance](/docs/compliance/) — 32 frameworks, 2,043 controls, 1,457 automated (ATT&CK reuses existing controls — zero new hubs by design)
 - [Maintenance Windows](/docs/maintenance-windows/) — Schedule planned downtime with 503 + Retry-After

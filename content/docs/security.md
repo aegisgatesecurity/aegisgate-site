@@ -125,7 +125,7 @@ A2A guardrails map directly to MITRE ATLAS adversarial techniques:
 
 ## Compliance Frameworks
 
-AegisGate provides automated compliance mapping across **31 security and AI governance frameworks** (2,043 total controls, 1,457 automated). No competitor covers more than 5.
+AegisGate provides automated compliance mapping across **32 security and AI governance frameworks** (2,043 total controls, 1,457 automated). No competitor covers more than 5.
 
 ### Core Frameworks (Free, Apache 2.0) — 4 frameworks
 

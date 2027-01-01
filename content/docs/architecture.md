@@ -29,7 +29,7 @@ AegisGate is a six-pillar AI security gateway built in Go with zero external run
 │        (Regex + ATLAS Pipeline; ML withdrawn)        │
 ├─────────────────────────────────────────────────────┤
 │            Trust & Compliance Engine                  │
-│         (31 Frameworks · 2,043 controls)              │
+│         (32 Frameworks · 2,043 controls)              │
 ├─────────────────────────────────────────────────────┤
 │              Audit & Evidence Engine                  │
 │        (ATLAS-Mapped · SOC 2 Evidence)              │

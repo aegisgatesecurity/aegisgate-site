@@ -53,7 +53,7 @@ AegisGate is the only platform that secures every AI interaction surface — bro
 
 | Capability | AegisGate | Nightfall | Prompt Security | Cisco | Purview | Lakera | Rebuff |
 |-----------|-----------|-----------|----------------|-------|---------|--------|--------|
-| **Compliance Frameworks** | **31** | 1 (SOC 2) | 0 | 5 | 20+ | 1-2 | 0 |
+| **Compliance Frameworks** | **32** | 1 (SOC 2) | 0 | 5 | 20+ | 1-2 | 0 |
 | **SOC 2** | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |
 | **HIPAA** | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
 | **PCI-DSS** | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |
@@ -114,7 +114,7 @@ AegisGate is the only platform that secures every AI interaction surface — bro
 2. **Only multi-protocol gateway** — HTTP API + MCP + A2A + ACP + ANP + Response scanning. All competitors are HTTP-only.
 3. **Deterministic detection** — regex/ATLAS engine with no ML false positives by construction. (ML-based FPR figures withdrawn 2026-11-23.)
 4. **Deterministic evasion-resistant patterns** — transposition, vowel deletion, word reversal, obfuscation. (ML-based 100/100 evasion figure withdrawn 2026-11-23.)
-5. **31 compliance frameworks** — Including EU AI Act (120 controls), NIST AI RMF, ISO 42001, CMMC L2, FERPA, CJIS, NERC CIP. No competitor has more than 5.
+5. **32 compliance frameworks** — Including EU AI Act (120 controls), NIST AI RMF, ISO 42001, CMMC L2, FERPA, CJIS, NERC CIP. No competitor has more than 5.
 6. **Air-gapped deployment** — Full capability (UI, SOAR, SIEM, evidence) with zero outbound connectivity. No competitor offers this.
 7. **SOAR integration** — PagerDuty, Jira, ServiceNow out of the box. No competitor offers SOAR.
 8. **IDE integration** — VS Code, Cursor, JetBrains, Neovim, Emacs, Helix, Sublime. No competitor offers IDE integration.

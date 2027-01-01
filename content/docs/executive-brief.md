@@ -26,7 +26,7 @@ AegisGate is the only full-suite, open-source AI security platform that protects
 
 | Product | What It Does | Where It Runs | License |
 |---------|-------------|---------------|---------|
-| **Platform** | Enterprise AI gateway — inspects all AI API traffic, 40 guardrails across 6 attack surfaces, 31 compliance frameworks | Server / cloud / on-prem / air-gapped | Apache 2.0 |
+| **Platform** | Enterprise AI gateway — inspects all AI API traffic, 40 guardrails across 6 attack surfaces, 32 compliance frameworks | Server / cloud / on-prem / air-gapped | Apache 2.0 |
 | **Lens** | Browser extension — real-time PII/secrets/XSS/prompt injection detection in AI chat inputs | Chrome / Edge | Apache 2.0 |
 | **Rampart** | Local proxy — MITM interception of AI API calls, block mode, encrypted audit log | Desktop (macOS, Windows, Linux) | Apache 2.0 |
 
@@ -38,7 +38,7 @@ AegisGate is the only full-suite, open-source AI security platform that protects
 | **False positive rate** | WITHDRAWN 2026-11-23 (ML model withdrawn) | 1-7% (estimated) |
 | **Detection latency** | <1ms per scan (regex) | Not published |
 | **Scale (verified)** | 5,000 concurrent users, 28,000 RPS, 0% errors | Not published |
-| **Compliance frameworks** | 31 | 1-5 |
+| **Compliance frameworks** | 32 | 1-5 |
 | **AI protocols secured** | 5 (HTTP, MCP, A2A, ACP, ANP) | 1 (HTTP only) |
 | **Deployment** | Single 19.1MB binary, zero-config, air-gapped | SaaS-only or appliance |
 | **Open source** | Apache 2.0, full code audit | Proprietary |
@@ -74,7 +74,7 @@ AegisGate runs fully air-gapped with no outbound connectivity:
 - Signed evidence packages generated locally
 - Apache 2.0 = full source code audit
 
-### Compliance Coverage (31 Frameworks)
+### Compliance Coverage (32 Frameworks)
 
 SOC 2 · ISO 27001 · ISO 42001 · NIST CSF · NIST AI RMF · NIST 800-171 · NIST AI 600-1 · FedRAMP · HIPAA · PCI-DSS · EU AI Act (120 controls) · CMMC L2 · CIS Controls · HITRUST · FIPS 140-2/3 · CCPA/CPRA · GDPR · SOX · GLBA · FERPA · CJIS · NERC CIP · TISAX · CSA STAR · OWASP Web · MITRE ATLAS · HITECH · FFIEC · TSA SD · ISO 21434
 

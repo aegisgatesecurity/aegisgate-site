@@ -1,12 +1,12 @@
 ---
 title: Compliance Frameworks
-description: AegisGate compliance coverage across 31 frameworks — SOC 2, ISO 27001, NIST AI RMF, EU AI Act, FedRAMP, HIPAA, PCI-DSS, and more.
+description: AegisGate compliance coverage across 32 frameworks — SOC 2, ISO 27001, NIST AI RMF, EU AI Act, FedRAMP, HIPAA, PCI-DSS, and more.
 weight: 320
 ---
 
 ## Compliance Frameworks
 
-AegisGate provides automated compliance mapping across **31 security and AI governance frameworks** (2,043 total controls, 1,457 automated). Every framework has a full Go implementation with automated control checking, evidence generation, and ATLAS cross-referencing. No competitor covers more than 5.
+AegisGate provides automated compliance mapping across **32 security and AI governance frameworks** (2,043 total controls, 1,457 automated). Every framework has a full Go implementation with automated control checking, evidence generation, and ATLAS cross-referencing. No competitor covers more than 5.
 
 ### Core Frameworks (Free, Apache 2.0) — 4 frameworks
 

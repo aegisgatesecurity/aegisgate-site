@@ -193,7 +193,7 @@ docker run --rm -v $(pwd):/data aegisgatesecurity/scanner:lite scan /data/
 | **RAG Pipeline Builders** | Scan documents before indexing. Prevent prompt injection from poisoned knowledge bases. |
 | **AI Agent Developers** | Scan agent skills, tool descriptions, and prompts before deployment. |
 | **DevSecOps Teams** | Integrate into CI/CD pipelines. Gate builds on security findings. SARIF for GitHub Code Scanning. |
-| **Compliance Teams** | Map findings to 31 compliance frameworks. Generate audit-ready reports. |
+| **Compliance Teams** | Map findings to 32 compliance frameworks. Generate audit-ready reports. |
 | **MLOps Teams** | Scan model configs, weights metadata, and artifacts before model deployment. |
 
 ---

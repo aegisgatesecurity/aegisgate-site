@@ -153,7 +153,7 @@ POST /api/v1/maintenance     # Enable/disable/schedule
 - [Deploy Profiles](/docs/deploy-profiles/) - 5 configuration presets for every deployment scenario
 - [Getting Started Guide](/docs/getting-started/) - Step-by-step setup, configuration, and first-request walkthrough
 - [Configuration Reference](/docs/configuration/) - Full config file format, environment variables, and precedence rules
-- [Compliance Frameworks](/docs/compliance/) - 31 frameworks, 2,043 controls, 1,457 automated
+- [Compliance Frameworks](/docs/compliance/) - 32 frameworks, 2,043 controls, 1,457 automated
 - [Enterprise Deployment](/docs/enterprise-deployment/) - Enterprise deployment guides, compliance modules, and custom integrations
 - [Detection Coverage Matrix](/docs/detection-coverage/) - Per-category detection rates and evasion resistance scores
 - [Graceful Degradation](/docs/graceful-degradation/) - How AegisGate maintains security with deterministic detection (ML withdrawn 2026-11-23)

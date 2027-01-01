@@ -41,7 +41,7 @@ A reference for terms used throughout AegisGate documentation. Organized by cate
 | **Detection Engine State** | One of 4 automation methods. Checks that detection rules and scanners are active and covering required patterns. |
 | **EU AI Act** | European Union AI Act. First comprehensive AI regulation. Professional-tier, 120 controls across 8 risk categories. |
 | **FedRAMP** | Federal Risk and Authorization Management Program. U.S. government cloud security authorization. Enterprise-tier, 170 controls. |
-| **Framework** | A compliance framework (HIPAA, SOC 2, EU AI Act, etc.). AegisGate supports 31 frameworks with full Go implementations. |
+| **Framework** | A compliance framework (HIPAA, SOC 2, EU AI Act, etc.). AegisGate supports 32 frameworks with full Go implementations. |
 | **HITRUST CSF** | HITRUST Common Security Framework. Enterprise-tier framework for healthcare and regulated industries. |
 | **Manual Control** | A compliance control that requires human processes (organizational policies, legal agreements, physical security, HR training). 586 of 2,043 controls are manual (28.7%). |
 | **NIST AI RMF** | NIST AI Risk Management Framework 1.0. Community-tier framework with 50 controls across 4 functions: GOVERN, MAP, MEASURE, MANAGE. |

@@ -288,7 +288,7 @@ Your AI tool (Copilot/Cursor/API) → Rampart proxy (localhost:8443) → AI mode
 | **Protects API calls** | — | ✅ | ✅ |
 | **Protects server-to-server AI** | — | — | ✅ |
 | **Real-time editor detection** | — | ✅ | — |
-| **Compliance frameworks** | 5 facets | 5 facets | 31 frameworks |
+| **Compliance frameworks** | 5 facets | 5 facets | 32 frameworks |
 | **SIEM/SOAR integration** | — | — | ✅ |
 | **Multi-tenant** | — | — | ✅ |
 | **Air-gapped deployment** | — | — | ✅ |
@@ -310,7 +310,7 @@ Your AI tool (Copilot/Cursor/API) → Rampart proxy (localhost:8443) → AI mode
 
 - **Individual developer**: Lens (browser) + Rampart (IDE) → full local protection, zero cost
 - **Developer team (2-10)**: Rampart (IDE) for each dev + [Platform](/platform/) (server) for centralized policy, audit logs, and compliance reporting
-- **Enterprise**: Platform (server) + Lens (browser) for non-technical staff + Rampart (IDE) for developers + SIEM/SOAR integration + 31 compliance frameworks
+- **Enterprise**: Platform (server) + Lens (browser) for non-technical staff + Rampart (IDE) for developers + SIEM/SOAR integration + 32 compliance frameworks
 
 ### Privacy & Security (for compliance teams)
 

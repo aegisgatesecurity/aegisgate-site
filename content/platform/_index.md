@@ -1,6 +1,6 @@
 ---
 title: "AegisGate Platform — Enterprise AI Security Gateway"
-description: "Self-hosted AI security gateway. Eight pillars of protection: HTTP API, MCP, A2A, ACP, ANP, Response scanning, Trust Framework, and Agent Registry. 31 compliance frameworks, 11 SIEM integrations, 4 SOAR integrations. Single 19.1MB Go binary. Deploy in 60 seconds."
+description: "Self-hosted AI security gateway. Eight pillars of protection: HTTP API, MCP, A2A, ACP, ANP, Response scanning, Trust Framework, and Agent Registry. 32 compliance frameworks, 11 SIEM integrations, 4 SOAR integrations. Single 19.1MB Go binary. Deploy in 60 seconds."
 type: "landing"
 mermaid: true
 ---
@@ -234,7 +234,7 @@ sequenceDiagram
 
 ## Compliance Frameworks
 
-Platform includes 31 compliance frameworks (2,043 total controls, 1,457 automated) — the most comprehensive AI compliance coverage available:
+Platform includes 32 compliance frameworks (2,043 total controls, 1,457 automated) — the most comprehensive AI compliance coverage available:
 
 | Framework | Coverage |
 |-----------|----------|
@@ -402,7 +402,7 @@ Platform runs fully offline. No external dependencies. No phone-home. No telemet
 | Trust attestation | ✅ | ❌ | ❌ | ❌ |
 | Agent Registry & dormancy detection | ✅ | ❌ | ❌ | ❌ |
 | ML threat detection | Withdrawn 2026-11-23 | ⚠️ | ❌ | ⚠️ |
-| 31 compliance frameworks | ✅ | ❌ | ❌ | ⚠️ |
+| 32 compliance frameworks | ✅ | ❌ | ❌ | ⚠️ |
 | 11 SIEM integrations | ✅ | ❌ | ❌ | ⚠️ |
 | 4 SOAR integrations | ✅ | ❌ | ❌ | ❌ |
 | Air-gapped deployment | ✅ | ❌ | ❌ | ❌ |

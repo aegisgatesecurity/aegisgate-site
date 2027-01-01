@@ -59,11 +59,11 @@ AegisGate Security is featured in the CSA Startup Showcase, highlighting our sol
 
 ## Automated Compliance Engine
 
-AegisGate's compliance posture is reinforced by our automated compliance engine, which provides continuous enforcement across 31 frameworks:
+AegisGate's compliance posture is reinforced by our automated compliance engine, which provides continuous enforcement across 32 frameworks:
 
 - **1,457 automated controls** validate controls at runtime
 - **216 detection patterns** scan for threats in real time
-- **31 compliance frameworks** including HIPAA, PCI-DSS, GDPR, SOC 2, FedRAMP, ISO 27001, NIST CSF, CIS, and more
+- **32 compliance frameworks** including HIPAA, PCI-DSS, GDPR, SOC 2, FedRAMP, ISO 27001, NIST CSF, CIS, and more
 - **Hash-chained audit logs** provide tamper-evident compliance records
 
 ---

@@ -144,7 +144,7 @@ curl http://localhost:8443/health
 Open `http://localhost:8443/` in your browser. You'll see:
 - **Dashboard** — real-time stats (requests blocked, threats detected, compliance status)
 - **Audit Logs** — every request/response with threat details
-- **Compliance** — coverage across 31 frameworks
+- **Compliance** — coverage across 32 frameworks
 - **Settings** — platform configuration
 
 ---
@@ -267,7 +267,7 @@ You now have a running AI security gateway that:
 - ✅ Blocks prompt injections, PII leaks, and secret exposure
 - ✅ Logs all activity for compliance audit trails
 - ✅ Provides a web dashboard for monitoring
-- ✅ Supports 31 compliance frameworks with 1,457 automated controls
+- ✅ Supports 32 compliance frameworks with 1,457 automated controls
 
 **Next steps:**
 - [Deploy Profiles](/docs/deploy-profiles/) — Learn about the 5 profiles and when to use each

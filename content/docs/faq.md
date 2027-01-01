@@ -19,7 +19,7 @@ AegisGate is an AI security platform that acts as a gateway for your AI infrastr
 - **MCP protocol protection** for AI agent tool execution
 - **A2A protocol protection** for agent-to-agent communication
 - **Threat detection** across 630 deterministic regex/ATLAS patterns
-- **Compliance reporting** for 31 frameworks (SOC 2, HIPAA, EU AI Act, FedRAMP, and more)
+- **Compliance reporting** for 32 frameworks (SOC 2, HIPAA, EU AI Act, FedRAMP, and more)
 - **Trust Framework** with per-session trust scoring and signed attestations
 
 ### How does AegisGate work?
@@ -122,7 +122,7 @@ This checks port conflicts, TLS certificate paths, log levels, rate limits, SIEM
 
 ### How many compliance frameworks does AegisGate support?
 
-**31 compliance frameworks** with **2,043 total controls** — **1,457 automated** (71.3%) and **586 manual** (28.7%). The manual controls are genuinely human-process controls: organizational policies, legal agreements, physical security, HR training, governance, and supply chain management.
+**32 compliance frameworks** with **2,043 total controls** — **1,457 automated** (71.3%) and **586 manual** (28.7%). The manual controls are genuinely human-process controls: organizational policies, legal agreements, physical security, HR training, governance, and supply chain management.
 
 ### What are the 4 automation methods?
 

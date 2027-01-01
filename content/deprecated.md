@@ -25,7 +25,7 @@ a ground-up rewrite with significant improvements:
 | v1.x (legacy) | v4.x (current) |
 |----------------|----------------|
 | Single-process proxy | Modular platform with dashboard, analytics, MCP support |
-| Basic pattern matching | 31 compliance frameworks, 2,043 controls, 1,457 automated |
+| Basic pattern matching | 32 compliance frameworks, 2,043 controls, 1,457 automated |
 | CLI-only configuration | Guided Setup wizard, deploy profiles, config validation |
 | No UI | Full web dashboard with compliance, maintenance, and system health |
 | Limited framework support | Community (4) + Developer (6) + Professional (16) + Enterprise (5) |

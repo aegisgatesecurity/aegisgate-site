@@ -83,7 +83,7 @@ flowchart LR
         C[Security Gateway]
         C1[Platform]
         C2[6 Attack Surfaces]
-        C3[31 Frameworks]
+        C3[32 Frameworks]
     end
 
     subgraph Core["🔐 Core Detection Engine"]
@@ -195,11 +195,11 @@ flowchart LR
 <div class="card" style="border-color:#10b981;">
 <h3>🏢 Platform — For Teams & Organizations</h3>
 <p><strong>You need to secure AI usage across your entire organization.</strong></p>
-<p>Platform is a self-hosted AI security gateway that sits between your users and any AI service. It scans all AI traffic — HTTP APIs, MCP, agent-to-agent protocols, and AI responses — with 31 compliance frameworks, SIEM/SOAR integration, and a web UI.</p>
+<p>Platform is a self-hosted AI security gateway that sits between your users and any AI service. It scans all AI traffic — HTTP APIs, MCP, agent-to-agent protocols, and AI responses — with 32 compliance frameworks, SIEM/SOAR integration, and a web UI.</p>
 <ul>
 <li>6 attack surfaces: HTTP API, MCP, A2A, ACP, Response, Trust Framework</li>
 <li>Ships the 2,224-indicator founder-adjudicated IOC bundle as first-class platform data (2026-12-11)</li>
-<li>31 compliance frameworks (HIPAA, SOC 2, EU AI Act, FedRAMP, and more)</li>
+<li>32 compliance frameworks (HIPAA, SOC 2, EU AI Act, FedRAMP, and more)</li>
 <li>SIEM integration (11 platforms), SOAR integration (4 platforms)</li>
 <li>Web UI, multi-tenant, air-gapped deployment, single 19.1MB Go binary</li>
 </ul>
@@ -377,7 +377,7 @@ flowchart LR
 <td>Same detection engine</td>
 <td>23 security layers</td>
 <td>630 patterns (21 categories)</td>
-<td>31 frameworks</td>
+<td>32 frameworks</td>
 </tr>
 <tr>
 <td class="metric-label"><strong>Data collection</strong></td>
@@ -423,7 +423,7 @@ flowchart LR
 
 <div class="card">
 <h3>📊 Proven at Scale</h3>
-<p>5,000 concurrent virtual users, 28,000 requests per second, 0% errors. 11,654+ tests passing. 31 compliance frameworks. 11 SIEM platforms. 4 SOAR integrations.</p>
+<p>5,000 concurrent virtual users, 28,000 requests per second, 0% errors. 11,654+ tests passing. 32 compliance frameworks. 11 SIEM platforms. 4 SOAR integrations.</p>
 </div>
 
 </div>
@@ -608,7 +608,7 @@ flowchart LR
 <li><a href="/mcp/">MCP</a> — secure MCP server framework with 23 security layers</li>
 <li><a href="/scanner/">Scanner</a> — AI artifact static analysis (630 deterministic patterns)</li>
 <li><a href="/platform/">Platform</a> — enterprise gateway with verifiable security</li>
-<li><a href="/docs/comparison/">Competitive comparison</a> — 7 competitors, 31 frameworks</li>
+<li><a href="/docs/comparison/">Competitive comparison</a> — 7 competitors, 32 frameworks</li>
 </ul>
 </div>
 

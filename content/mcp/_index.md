@@ -119,7 +119,7 @@ See [full comparison](https://github.com/aegisgatesecurity/aegisgate-mcp/blob/ma
 
 ## When to Upgrade to Platform
 
-AegisGate MCP is free and standalone. When you need broader coverage (OAuth/SAML/SSO, SIEM integration, 31 compliance frameworks, multi-protocol support), see [AegisGate Platform](/platform).
+AegisGate MCP is free and standalone. When you need broader coverage (OAuth/SAML/SSO, SIEM integration, 32 compliance frameworks, multi-protocol support), see [AegisGate Platform](/platform).
 
 | Need | AegisGate MCP (free) | AegisGate Platform |
 |------|---------------------|-------------------|
@@ -127,5 +127,5 @@ AegisGate MCP is free and standalone. When you need broader coverage (OAuth/SAML
 | ML threat detection | Withdrawn 2026-11-23 | Withdrawn 2026-11-23 |
 | OAuth/SAML/SSO | ❌ Bearer tokens | ✅ Full SSO |
 | SIEM integration | ❌ File + Prometheus | ✅ 11 platforms |
-| Compliance | ❌ | ✅ 31 frameworks |
+| Compliance | ❌ | ✅ 32 frameworks |
 | Scale | 250 connections | Unlimited |
