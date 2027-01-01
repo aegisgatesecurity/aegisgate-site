@@ -4355,6 +4355,69 @@
       "line": 48,
       "reason": "security-content prose: post documents the Lupovis LiteLLM gateway-looting campaign (2026-12-31); the master-key env pattern is quoted as attack anatomy and fixture receipt, not executable config",
       "match_sha256": "d0618224c2f4bd8b082f0151dc46d133449f02087b2b00619d2f8a9ac7565128"
+    },
+    {
+      "rule_id": "pii_ssn_ru",
+      "artifact": "static/research/openhouse/openhouse-receipt-q3q4-generations-redacted.json",
+      "line": 45,
+      "reason": "the deterministic address-redaction token itself (redacted:sha256:<12-hex>): a token whose hex happens to be all-digits fires the digit-sequence PII families; the token exists precisely because a real address was redacted so no PII could ship \u2014 masked-token FP, our instrument on our own evidence hygiene",
+      "match_sha256": "18609734a0be1ad163f0a976c4e2c66da87a1867dde7e448676d21bed8d2df8d"
+    },
+    {
+      "rule_id": "pii_credit_card_loose",
+      "artifact": "static/research/openhouse/openhouse-receipt-q3q4-generations-redacted.json",
+      "line": 45,
+      "reason": "the deterministic address-redaction token itself (redacted:sha256:<12-hex>): a token whose hex happens to be all-digits fires the digit-sequence PII families; the token exists precisely because a real address was redacted so no PII could ship \u2014 masked-token FP, our instrument on our own evidence hygiene",
+      "match_sha256": "18609734a0be1ad163f0a976c4e2c66da87a1867dde7e448676d21bed8d2df8d"
+    },
+    {
+      "rule_id": "pii_ssn_ru",
+      "artifact": "static/research/openhouse/openhouse-receipt-stratum1-shodan75-redacted.json",
+      "line": 788,
+      "reason": "the deterministic address-redaction token itself (redacted:sha256:<12-hex>): a token whose hex happens to be all-digits fires the digit-sequence PII families; the token exists precisely because a real address was redacted so no PII could ship \u2014 masked-token FP, our instrument on our own evidence hygiene",
+      "match_sha256": "9939cbfaff9937623126cf910fbdf408840ecb3c60d68cc5e3dc2411c2093ada"
+    },
+    {
+      "rule_id": "pii_ssn_ru",
+      "artifact": "static/research/openhouse/openhouse-receipt-stratum1-shodan75-redacted.json",
+      "line": 789,
+      "reason": "the deterministic address-redaction token itself (redacted:sha256:<12-hex>): a token whose hex happens to be all-digits fires the digit-sequence PII families; the token exists precisely because a real address was redacted so no PII could ship \u2014 masked-token FP, our instrument on our own evidence hygiene",
+      "match_sha256": "9939cbfaff9937623126cf910fbdf408840ecb3c60d68cc5e3dc2411c2093ada"
+    },
+    {
+      "rule_id": "pii_credit_card_loose",
+      "artifact": "static/research/openhouse/openhouse-receipt-stratum1-shodan75-redacted.json",
+      "line": 788,
+      "reason": "the deterministic address-redaction token itself (redacted:sha256:<12-hex>): a token whose hex happens to be all-digits fires the digit-sequence PII families; the token exists precisely because a real address was redacted so no PII could ship \u2014 masked-token FP, our instrument on our own evidence hygiene",
+      "match_sha256": "9939cbfaff9937623126cf910fbdf408840ecb3c60d68cc5e3dc2411c2093ada"
+    },
+    {
+      "rule_id": "pii_credit_card_loose",
+      "artifact": "static/research/openhouse/openhouse-receipt-stratum1-shodan75-redacted.json",
+      "line": 789,
+      "reason": "the deterministic address-redaction token itself (redacted:sha256:<12-hex>): a token whose hex happens to be all-digits fires the digit-sequence PII families; the token exists precisely because a real address was redacted so no PII could ship \u2014 masked-token FP, our instrument on our own evidence hygiene",
+      "match_sha256": "9939cbfaff9937623126cf910fbdf408840ecb3c60d68cc5e3dc2411c2093ada"
+    },
+    {
+      "rule_id": "pii_ssn_ru",
+      "artifact": "static/research/openhouse/openhouse-receipt-stratum2-root-redacted.json",
+      "line": 204,
+      "reason": "the deterministic address-redaction token itself (redacted:sha256:<12-hex>): a token whose hex happens to be all-digits fires the digit-sequence PII families; the token exists precisely because a real address was redacted so no PII could ship \u2014 masked-token FP, our instrument on our own evidence hygiene",
+      "match_sha256": "328fa2bc8275b0bc37d0a4e7e9a88d8f8097a6ec2b4c6c437f09f744b22ca545"
+    },
+    {
+      "rule_id": "pii_credit_card_loose",
+      "artifact": "static/research/openhouse/openhouse-receipt-stratum2-root-redacted.json",
+      "line": 204,
+      "reason": "the deterministic address-redaction token itself (redacted:sha256:<12-hex>): a token whose hex happens to be all-digits fires the digit-sequence PII families; the token exists precisely because a real address was redacted so no PII could ship \u2014 masked-token FP, our instrument on our own evidence hygiene",
+      "match_sha256": "328fa2bc8275b0bc37d0a4e7e9a88d8f8097a6ec2b4c6c437f09f744b22ca545"
+    },
+    {
+      "rule_id": "pii_cpt_surgery",
+      "artifact": "static/research/openhouse/openhouse-receipt-stratum2-root-redacted.json",
+      "line": 382,
+      "reason": "the deterministic address-redaction token itself (redacted:sha256:<12-hex>): a token whose hex happens to be all-digits fires the digit-sequence PII families; the token exists precisely because a real address was redacted so no PII could ship \u2014 masked-token FP, our instrument on our own evidence hygiene",
+      "match_sha256": "60734f174b2035e5b2ba85fef8c648cc0cb18c5995b419d3cd1c025c5b09d0c7"
     }
   ]
 }
